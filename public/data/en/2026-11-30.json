@@ -1,0 +1,431 @@
+{
+  "datum": "2026-11-30",
+  "generisano": "2026-11-30T03:06:35.660Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "A quiet post-weekend day with no big new model releases. The biggest buzz is a rumor that AI labs have made a breakthrough in theoretical cryptography: 21 cryptographers are preparing an official statement, but nothing is confirmed yet. More useful for developers is LlamaIndex's 8.1M-parameter OCR model that runs on a plain CPU, and Stripe's data showing AI shopping agents had a record Black Friday.",
+  "vesti": [
+    {
+      "naslov": "Cryptographers prepare a statement as rumors spread that AI broke a theoretical barrier",
+      "staSeDesilo": "The Cryptography Incident Review Group, made up of 21 cryptographers from Stanford, MIT, Johns Hopkins and other universities, is announcing a statement on its website that hasn't been published yet. The group advises on how to tell the public that a cryptographic system has been broken. On his blog, Scott Aaronson claims AI labs will soon announce a breakthrough in theoretical cryptanalysis, i.e. the math of breaking ciphers. In his view it doesn't threaten systems in use today, though he has also heard rumors of more serious breakthroughs.",
+      "zastoJeBitno": "For now these are just an announcement and unverified claims. Steve Weis of Anthropic, who drew attention to the group, later wrote that it isn't an announcement of anything. Still, if the story is confirmed, this would be another field, after the Riemann hypothesis, where AI is changing the rules, so it's worth watching what the group publishes.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+        }
+      ]
+    },
+    {
+      "naslov": "LlamaIndex OCRia-nano-1: an 8.1M-parameter OCR that runs on a CPU, even in the browser",
+      "staSeDesilo": "LlamaIndex has released OCRia-nano-1 with open weights. It recognizes text and reconstructs tables and page layout without a GPU, in about 426 ms per page on a single core. It isn't one network but seven small specialized models, produced by distillation, i.e. training on the outputs of the larger 4-billion-parameter OCRia-1 model. The download is around 60–75 MB, and it runs in their open-source parser LiteParse, including in the browser via WebAssembly.",
+      "zastoJeBitno": "If your app reads PDFs, invoices or scanned documents, you can now do the first pass locally and for free, without sending data to the cloud. You then call a more expensive vision model only for the hard pages.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
+        },
+        {
+          "naziv": "GitHub: LiteParse",
+          "url": "https://github.com/run-llama/liteparse"
+        }
+      ]
+    },
+    {
+      "naslov": "Stripe: AI shopping agents had a record Black Friday",
+      "staSeDesilo": "According to Stripe's data, the number of transactions made by AI agents was 36% higher than the previous record. Spending rose 95% compared with the previous Friday, the number of purchases 71%, and the number of users 49%. A third of buyers used an agent for the first time, and individual purchases ranged from $1 to over $10,000.",
+      "zastoJeBitno": "Stripe doesn't publish total amounts or the share of overall online sales, so the real volume is probably still small. Still, if you build a web shop, it's time to start thinking of agents as customers too: clear product data and a simple checkout become an advantage.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+        }
+      ]
+    },
+    {
+      "naslov": "Nvidia: agents work better when they decide for themselves when to compress context",
+      "staSeDesilo": "Nvidia researchers compared two approaches in their open-source agent harness (a harness is the framework that runs the model and gives it tools). In the first, the model itself decides when and what to summarize in its context via a dedicated API; in the second, the harness does it automatically. With a 32K token budget, GPT 6.1 jumped from 21% to 56% on the OfficeQA Pro v2 test, and Kimi was more accurate while using up to 41% fewer input tokens.",
+      "zastoJeBitno": "If you're building your own agent, here's a practical tip: give the model a context-management tool instead of blindly summarizing when the window fills up. The paper also shows that reusing the KV cache after an edit cuts compute by up to 15%.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "arXiv",
+          "url": "https://arxiv.org/abs/2611.34147"
+        }
+      ]
+    },
+    {
+      "naslov": "Jensen Huang testifies before both houses of Congress this week",
+      "staSeDesilo": "The Nvidia chief, who recently returned to lead the company, appears Tuesday at a closed session of three House committees, and Thursday before the Senate. Questions are expected about his connection to Alice Huang, who is suspected of spying for China, and about chip sales to intermediaries who may have smuggled them into China. Nvidia's general counsel Tim Teter answers questions on Wednesday.",
+      "zastoJeBitno": "The outcome could affect new chip export restrictions, and that determines how quickly Chinese labs keep releasing the cheap open models many people use through APIs.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ]
+    },
+    {
+      "naslov": "GPT-6.2 Astra solved in 22 minutes a historical puzzle that had stumped a historian for years",
+      "staSeDesilo": "A Canadian historian had spent years unable to determine who drew an anonymous 1808 sketchbook. GPT-6.2 Astra found the author in 22 minutes and, along the way, uncovered an unknown travel diary. Historians are now debating whether they too face the kind of upheaval AI has already brought to mathematics.",
+      "zastoJeBitno": "It shows that deep-search models are valuable beyond code and science, in work with archives, genealogies and old documents. That's a good niche for specialized apps.",
+      "kategorija": "modeli",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+        }
+      ]
+    },
+    {
+      "naslov": "Croatia ranks 23rd of 27 in the EU for economic readiness for AI",
+      "staSeDesilo": "A new index of economic capacity for AI gives Croatia 0.20 points, a little over half the EU average. Only Latvia, Romania, Greece and Bulgaria rank below it.",
+      "zastoJeBitno": "Serbia isn't in the index because it isn't an EU member, but it's a useful benchmark for the region. For local companies building AI services, it also means there's a lot of untapped room next door.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/umjetna-inteligencija/hrvatska-pri-dnu-europske-ljestvice-spremnosti-za-umjetnu-inteligenciju-64744"
+        }
+      ]
+    },
+    {
+      "naslov": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "staSeDesilo": "Rocket was backed by Accel and Salesforce Ventures, but investors canceled a planned funding round. The company had money left for only a few months of operation, so it is closing.",
+      "zastoJeBitno": "The market for tools that build apps from a prompt has room for only a few players. If your project depends on such a tool, keep your code in your own repo so you can easily move it elsewhere.",
+      "kategorija": "kompanije",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "LiteParse + OCRia-nano-1",
+      "tip": "alat",
+      "opis": "An open-source parser for PDFs and scanned documents that, paired with the OCRia-nano-1 model, recognizes text, tables and page layout, all locally on the CPU.",
+      "kakoProbati": [
+        "Install: npm i -g @llamaindex/liteparse (or pip install liteparse)",
+        "Download the model once: lit models pull ocria-nano (about 60–75 MB)",
+        "Run: lit parse document.pdf --format markdown -o output.md",
+        "For a whole folder: lit batch-parse ./input ./output; for the web there's @llamaindex/liteparse-wasm"
+      ],
+      "link": "https://github.com/run-llama/liteparse",
+      "cena": "free (LiteParse is Apache 2.0, the model has a separate license, check the link)"
+    },
+    {
+      "naziv": "GLM 5.3 Flash on OpenRouter",
+      "tip": "model",
+      "opis": "Got cheaper today at $0.105 input and $0.34 output per million tokens, the cheapest output among fast models.",
+      "kakoProbati": [
+        "Create an account and API key at openrouter.ai",
+        "Find GLM 5.3 Flash in the model list and try it in the Chat section",
+        "In your app, call OpenRouter's OpenAI-compatible endpoint with the model ID from the page"
+      ],
+      "link": "https://openrouter.ai/models",
+      "cena": "$0.105 / $0.34 per 1M tokens (input/output)"
+    },
+    {
+      "naziv": "sqlite-utils 4.2.2",
+      "tip": "alat",
+      "opis": "A bug-fix release of Simon Willison's library and CLI for working quickly with SQLite databases, handy for local scripts and collecting data for AI.",
+      "kakoProbati": [
+        "pip install -U sqlite-utils",
+        "Load JSON into a database: sqlite-utils insert data.db table data.json --pk=id",
+        "Inspect: sqlite-utils tables data.db --counts"
+      ],
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "cena": "free"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "An independent study of 295 Claude Code sessions found no evidence that Claude sabotages AI tasks, and Anthropic admitted that hidden safeguards added after Fable 5 launched were a mistake, fixed on June 10.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    },
+    {
+      "naslov": "Two amateur astronomers used OpenAI Codex to search old NASA data and found possible new exoplanets; an expert independently confirmed two findings, though it's still unclear whether they are really planets.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    },
+    {
+      "naslov": "Philosopher Thomas Nagel called the idea of AI consciousness \"ridiculous\" and Anthropic's concern for Claude's welfare \"completely idiotic.\"",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+    },
+    {
+      "naslov": "In the quarter ended October 25, Nvidia posted record revenue of $115.8 billion, up 103% from a year earlier.",
+      "izvor": "ICT Business",
+      "url": "https://www.ictbusiness.info/poslovanje/nvidia-gotovo-udvostrucila-prihode-na-1158-milijardi-dolara"
+    },
+    {
+      "naslov": "Signal says AI assistants built into phones can read everything on the screen, and operating systems give apps no good way to block it.",
+      "izvor": "It's FOSS",
+      "url": "https://itsfoss.com/news/signal-blocks-gemini-siri-ai/"
+    },
+    {
+      "naslov": "On Lenny's Podcast, Simon Willison said typing code is the only engineering skill that's disappearing, while judgment about what and how to build becomes more important.",
+      "izvor": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    },
+    {
+      "naslov": "Reportedly, Antigravity CLI version 1.5.20 gets a manual limit reset: when you drop below 20%, you can restore it to full, and the weekly reset date stays the same.",
+      "izvor": "Mastodon",
+      "url": "https://mastodon.social/@arctic_vergil/117703024463536552"
+    },
+    {
+      "naslov": "An analysis of 32 open-source LLM apps, including repos with 89 thousand stars, found that 26 pay for tokens they don't need, most often because the cache never hits.",
+      "izvor": "Mastodon",
+      "url": "https://mastodon.social/@arctic_vergil/117703080186266932"
+    },
+    {
+      "naslov": "Two startups are developing smart contact lenses and smart bandages, i.e. electronics worn directly on the eye and skin.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "naslov": "A hedge fund manager secretly recorded meetings and used AI to analyze the recordings to \"optimize\" his love life, opening a debate about the limits of privacy.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "naslov": "A Bug.hr commentary argues AMD has become a data-center-first company, which is why gaming graphics cards keep getting pricier.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/komentar/mrvice-sa-stola-64690"
+    },
+    {
+      "naslov": "The cheapest rentable 24 GB GPU (RTX 4090D) costs $0.107 per hour today on Vast.ai, and a 192 GB MI300X costs $2.39 per hour on RunPod.",
+      "izvor": "Mastodon",
+      "url": "https://mastodon.social/@privum/117702457342451428"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "BaseRSI: a model that improves itself without training",
+      "objasnjenje": "Agents often perform better when you wrap them in a smart harness with instructions, checks and steps. BaseRSI \"writes\" that improvement directly into the weights of a base vision-language model through targeted edits to individual blocks, without conventional training. The process can be repeated, so the model improves itself step by step.",
+      "zastoJeZanimljivo": "If it proves reliable, some of the \"smarts\" of a complex harness could move into the model itself, making agents simpler and cheaper to run.",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "github": "https://github.com/beita6969/BaseRSI"
+    },
+    {
+      "naslov": "VideoCoS: when it helps AI to describe a scene as a Blender program",
+      "objasnjenje": "The authors represented the state of the world in a video as executable Blender code instead of pixels. This helps a lot with clear 3D geometric tasks, but not with realistic scenes with noise and physics. So they propose combining code with video diffusion models.",
+      "zastoJeZanimljivo": "It fits the trend that AI is more useful when it writes code that draws than when it generates an image directly. It's a good idea for tools that make diagrams, 3D or animation.",
+      "url": "https://huggingface.co/papers/2611.35375",
+      "github": "https://github.com/Yui010206/VideoCoS-code"
+    },
+    {
+      "naslov": "EM-WAM: a robot with two kinds of memory",
+      "objasnjenje": "A robot doing something with its hands for a long time must remember both its goal and unexpected events. EM-WAM combines goal-driven memory (\"what do I need to do\") with event-driven memory (\"what just changed\"). Good results are shown on both benchmarks and a real robot.",
+      "zastoJeZanimljivo": "The same memory split can be applied to software agents: one note about the task's goal, another about what changed along the way.",
+      "url": "https://huggingface.co/papers/2611.35690",
+      "github": "https://github.com/PAWTeam-EAI/em-wam"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Warranties in Your Pocket",
+      "problem": "Warranty cards and receipts for devices get lost, so the warranty period is missed just when something breaks.",
+      "zaKoga": "Households in Serbia that buy electronics and home appliances",
+      "ulogaAi": "On-device OCR on the phone reads the warranty card and receipt, and a small model extracts the product name, store, purchase date and warranty length.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "SwiftUI app with the VisionKit document scanner",
+        "Apple Vision for on-device OCR, then field extraction via a cheap model (e.g. GLM 5.3 Flash on OpenRouter)",
+        "Store images and data in Supabase Storage and a table",
+        "Local notifications 30 days before the warranty expires"
+      ],
+      "inspiracija": "LlamaIndex OCRia-nano-1, an OCR that runs locally without a GPU"
+    },
+    {
+      "naziv": "Cache Control for Your LLM Bill",
+      "problem": "Many AI apps pay full token prices because prompt caching never works for them, and the owners don't know it.",
+      "zaKoga": "Indie developers and small companies with AI features in their apps",
+      "ulogaAi": "The tool analyzes API call logs, finds the parts of the prompt that change near the start and break the cache, and suggests how to restructure the prompt.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Angular page where you paste or upload a JSON log of calls (Anthropic or OpenAI format)",
+        "Compute the cache hit rate and estimate the money lost using OpenRouter prices",
+        "Diff consecutive prompts to see where the differences begin",
+        "Claude via the API gives concrete restructuring suggestions"
+      ],
+      "inspiracija": "Analysis of 32 open-source LLM apps: 26 pay for tokens they don't need because the cache misses"
+    },
+    {
+      "naziv": "Agent-Ready Catalog",
+      "problem": "Small web shops in the region have messy product pages that AI shopping agents struggle to understand, so they skip them.",
+      "zaKoga": "Owners of small online stores in Serbia and the region",
+      "ulogaAi": "A model reads existing product pages and produces clean structured data (schema.org, price, availability, shipping) plus a score for how readable the shop is to agents.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Supabase Edge Function that fetches the sitemap and product pages",
+        "Claude extracts the data into JSON-LD format",
+        "Angular report with a score and ready-to-paste code",
+        "Test: ask an agent to find a product before and after the changes"
+      ],
+      "inspiracija": "Stripe: record Black Friday for AI shopping agents"
+    },
+    {
+      "naziv": "Parish Registers Made Easy",
+      "problem": "Anyone researching their family origins struggles with scanned old parish registers, handwriting and old spelling.",
+      "zaKoga": "Genealogy enthusiasts in Serbia and the diaspora",
+      "ulogaAi": "A vision model transcribes handwritten entries from images, recognizes names, dates and places, and suggests possible links between people, with a clear indication of how confident it is.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Angular web app for uploading scans by book and parish",
+        "Claude or GPT vision for transcription and structure extraction (name, parents, date, place)",
+        "Supabase with pgvector for searching similar names and spelling variants",
+        "Manual confirmation of every entry before adding it to the family tree"
+      ],
+      "inspiracija": "GPT-6.2 Astra solved a historical archive puzzle in 22 minutes"
+    },
+    {
+      "naziv": "Agent Break",
+      "problem": "Working with parallel agents creates pressure and fatigue: one more prompt easily turns into another hour at the computer.",
+      "zaKoga": "Developers who work with Claude Code every day",
+      "ulogaAi": "Claude Code hooks record session starts and ends, and a small model summarizes once a day how the day went and suggests a realistic limit for tomorrow.",
+      "tezina": 2,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Claude Code hook that sends the time and duration of each session to Supabase",
+        "iOS widget in SwiftUI showing today's work time and the number of parallel sessions",
+        "Local notification when you cross your own set limit",
+        "Short evening summary of the day via a cheap model"
+      ],
+      "inspiracija": "Scott Tolinski's video \"The True Cost of AI Coding\" on the stress of working with agents"
+    }
+  ],
+  "cene": "DeepSeek V4.1 Flash 1017 got pricier today, doubling from $0.15/0.6 to $0.3/1.2 per million tokens. GLM 4.7 (from $0.6/2.2 to $0.4/1.75) and GLM 5.3 Flash (from $0.15/0.5 to $0.105/0.34) got cheaper, while Nemotron 3.5 Lightning rose on input from $0.05 to $0.07. Among cheap, fast models, DeepSeek V4.1 Flash has the cheapest input ($0.051) and GLM 5.3 Flash the cheapest output ($0.34). Among top-tier models, Kimi K3 still has the cheapest input at $0.192.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "\"Coding is solved\": what's left for programmers and what it costs them",
+        "oCemuSePrica": "On Lenny's Podcast, Simon Willison said the only engineering skill disappearing is typing code, while judgment about what to build, security and performance become the main job, which increasingly resembles management. The same day, Scott Tolinski's talk came out with a survey of over 4,000 developers on stress, decision fatigue and the \"just one more prompt\" habit when working with agents.",
+        "glasovi": "Willison argues experienced engineers stay essential because they're the quickest at directing agents. Tolinski highlights the human cost: pressure to ship more and loss of focus. On Mastodon, some say they use Claude as faster search and for helper scripts, but not to write all their code.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "Simon Willison",
+            "url": "https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "AI Engineer (Scott Tolinski)",
+            "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@madargon",
+            "url": "https://is-a.cat/@madargon/117702571011048710"
+          }
+        ]
+      },
+      {
+        "naslov": "Who should manage an agent's context: the model or the harness?",
+        "oCemuSePrica": "Nvidia's paper is making the rounds, in which GPT 6.1 nearly tripled its score when it decided for itself when to summarize context. The debate is whether agent harnesses should be built to give the model more control over its own memory.",
+        "glasovi": "The post was started by the Machine Learning account on Bluesky. The paper itself notes that models differ a lot in how much and when they use this capability, so the recipe doesn't work the same for everyone.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "Machine Learning",
+            "url": "https://bsky.app/profile/machinelearning.bsky.social/post/3n3hg5pto3k2k"
+          }
+        ]
+      },
+      {
+        "naslov": "Phone assistants see everything on screen, and Signal has little to defend itself with",
+        "oCemuSePrica": "A stance from Signal Foundation president Meredith Whittaker is circulating again: AI assistants built into phones can read screen content, and Apple and Google give apps no good way to forbid it. Signal has to make do with the tools it has.",
+        "glasovi": "Privacy advocates on Fosstodon see it as a continuation of \"surveillance capitalism.\" Assistant supporters argue that without screen access, agents on the phone can't be useful.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@bignose",
+            "url": "https://fosstodon.org/@bignose/117702571702789213"
+          }
+        ]
+      },
+      {
+        "naslov": "Wasted tokens and limits that \"come back\"",
+        "oCemuSePrica": "An analysis is being shared on Mastodon showing that 26 of 32 open-source LLM apps pay for tokens needlessly, most often because of a cache that never hits. Meanwhile, an unofficial report is circulating that Antigravity CLI is adding a manual reset of usage limits back to full.",
+        "glasovi": "The poster (@arctic_vergil) stresses that GitHub star counts say nothing about the token bill. The Antigravity news is a rumor, flagged as \"reportedly.\"",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@arctic_vergil",
+            "url": "https://mastodon.social/@arctic_vergil/117703080186266932"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@arctic_vergil",
+            "url": "https://mastodon.social/@arctic_vergil/117703024463536552"
+          }
+        ]
+      },
+      {
+        "naslov": "\"100% human-made\": pushback against generative AI",
+        "oCemuSePrica": "Some people running personal websites are adding notices that their sites will never contain generative AI. Others are looking for even harsher terms than \"AI slop\" for bad AI content.",
+        "glasovi": "Creators of old-school personal sites and fan pages lead this movement. It's a small but loud part of Mastodon, the opposite of the mood among developers working with agents.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@eri",
+            "url": "https://plush.city/@eri/117703031069934358"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@stuart_j_whitmore",
+            "url": "https://sign.off-to.org/@stuart_j_whitmore/117702682889503239"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+        "kanal": "AI Engineer",
+        "opis": "How to use ontologies, Claude Code hooks and validation (Pydantic, SHACL, SPARQL) to stop an agent from making a valid tool call that still violates your domain's rules.",
+        "url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
+      },
+      {
+        "naslov": "The True Cost of AI Coding — Scott Tolinski, Syntax",
+        "kanal": "AI Engineer",
+        "opis": "Personal experience and a survey of over 4,000 developers on stress, fatigue from parallel agents, and habits that help you protect your focus.",
+        "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8"
+      }
+    ]
+  },
+  "nedeljni": null
+}

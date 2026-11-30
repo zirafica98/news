@@ -1,0 +1,430 @@
+{
+  "datum": "2026-11-30",
+  "generisano": "2026-11-30T03:06:35.660Z",
+  "model": "claude-opus-5-5",
+  "ukratko": "Posle vikenda je mirno, bez novih velikih modela. Najviše se priča o glasini da su AI laboratorije došle do proboja u teorijskoj kriptografiji: 21 kriptograf sprema zvaničnu izjavu, ali potvrde još nema. Za developere je korisniji LlamaIndex-ov OCR model od samo 8,1 milion parametara koji radi na običnom procesoru, a zanimljiv je i Stripe-ov podatak da su AI agenti za kupovinu imali rekordan Black Friday.",
+  "vesti": [
+    {
+      "naslov": "Kriptografi spremaju izjavu, a šire se glasine da je AI probio teorijsku barijeru",
+      "staSeDesilo": "Cryptography Incident Review Group, grupa od 21 kriptografa sa Stanforda, MIT-a, Johns Hopkinsa i drugih univerziteta, na sajtu najavljuje izjavu koja još nije objavljena. Grupa savetuje kako se javnosti saopštava da je neki kriptografski sistem probijen. Scott Aaronson tvrdi na blogu da AI laboratorije uskoro objavljuju proboj u teorijskoj kriptoanalizi, to jest u matematici razbijanja šifara. Po njemu to ne ugrožava sisteme koji se danas koriste, mada je čuo i glasine o ozbiljnijim probojima.",
+      "zastoJeBitno": "Za sada su to samo najava i neproverene tvrdnje. Steve Weis iz Anthropic-a, koji je skrenuo pažnju na grupu, kasnije je napisao da to nije nikakva najava. Ipak, ako se priča potvrdi, posle Rimanove hipoteze ovo bi bila još jedna oblast u kojoj AI menja pravila, pa vredi pratiti šta grupa objavi.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
+        }
+      ]
+    },
+    {
+      "naslov": "LlamaIndex OCRia-nano-1: OCR od 8,1 milion parametara koji radi na procesoru, pa i u pregledaču",
+      "staSeDesilo": "LlamaIndex je objavio OCRia-nano-1 sa otvorenim težinama. Prepoznaje tekst, rekonstruiše tabele i raspored strane bez grafičke kartice, za oko 426 ms po strani na jednom jezgru. Nije jedna mreža nego sedam malih specijalizovanih modela, dobijenih „destilacijom“, odnosno treniranjem na odgovorima većeg modela OCRia-1 od 4 milijarde parametara. Preuzima se oko 60–75 MB, a radi u njihovom otvorenom parseru LiteParse, uključujući pregledač preko WebAssembly-ja.",
+      "zastoJeBitno": "Ako ti aplikacija čita PDF-ove, račune ili skenirane dokumente, prvi prolaz sada možeš da uradiš lokalno i besplatno, bez slanja podataka u oblak. Skuplji vision model onda zoveš samo za teške strane.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/"
+        },
+        {
+          "naziv": "GitHub: LiteParse",
+          "url": "https://github.com/run-llama/liteparse"
+        }
+      ]
+    },
+    {
+      "naslov": "Stripe: AI agenti za kupovinu imali rekordan Black Friday",
+      "staSeDesilo": "Po Stripe-ovim podacima, broj transakcija koje su obavili AI agenti bio je za 36% veći od prethodnog rekorda. Potrošnja je u odnosu na prethodni petak porasla 95%, broj kupovina 71%, a broj korisnika 49%. Trećina kupaca je agenta koristila prvi put, a pojedinačne kupovine kretale su se od 1 do preko 10.000 dolara.",
+      "zastoJeBitno": "Stripe ne objavljuje ukupne iznose ni udeo u celoj online prodaji, pa je stvarni obim verovatno još mali. Ipak, ko pravi web shop treba da počne da misli i na agente kao kupce: jasni podaci o proizvodima i jednostavan checkout postaju prednost.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+        }
+      ]
+    },
+    {
+      "naslov": "Nvidia: agent bolje radi kad sam odlučuje kada da sažme kontekst",
+      "staSeDesilo": "Istraživači iz Nvidia-e su u svom otvorenom harness-u za agente (harness je okvir koji pokreće model i daje mu alate) uporedili dva pristupa. U prvom sam model preko posebnog API-ja odlučuje kada i šta da sažme u kontekstu, a u drugom okvir to radi automatski. Sa budžetom od 32K tokena, GPT 6.1 je na testu OfficeQA Pro v2 skočio sa 21% na 56%, a Kimi je bio tačniji uz do 41% manje ulaznih tokena.",
+      "zastoJeBitno": "Ako praviš svog agenta, ovo je praktičan savet: daj modelu alat za upravljanje kontekstom umesto da ga slepo sažimaš kad se napuni. Rad pokazuje i da ponovno korišćenje KV keša posle izmene smanjuje računanje za do 15%.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "arXiv",
+          "url": "https://arxiv.org/abs/2611.34147"
+        }
+      ]
+    },
+    {
+      "naslov": "Jensen Huang ove nedelje svedoči pred oba doma Kongresa",
+      "staSeDesilo": "Šef Nvidia-e, koji se nedavno vratio na čelo kompanije, u utorak izlazi na zatvorenu sednicu tri odbora Predstavničkog doma, a u četvrtak pred Senat. Očekuju se pitanja o njegovoj vezi sa Alice Huang, osumnjičenom za špijunažu za Kinu, i o prodaji čipova posrednicima koji su ih možda krijumčarili u Kinu. Nvidia-in glavni pravni savetnik Tim Teter odgovara na pitanja u sredu.",
+      "zastoJeBitno": "Ishod može da utiče na nova ograničenja izvoza čipova, a od toga zavisi koliko brzo će kineske laboratorije izbacivati jeftine otvorene modele koje mnogi koriste preko API-ja.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        }
+      ]
+    },
+    {
+      "naslov": "GPT-6.2 Astra za 22 minuta rešio istorijsku zagonetku koja je mučila istoričara godinama",
+      "staSeDesilo": "Kanadski istoričar godinama nije mogao da utvrdi ko je nacrtao anonimnu svesku skica iz 1808. GPT-6.2 Astra je autora pronašao za 22 minuta i usput otkrio nepoznat putni dnevnik. Istoričari sada raspravljaju da li i njih čeka preokret kakav je AI već doneo matematici.",
+      "zastoJeBitno": "Pokazuje da modeli sa dubokom pretragom vrede i van koda i nauke, u radu sa arhivama, rodoslovima i starim dokumentima. To je dobra niša za specijalizovane aplikacije.",
+      "kategorija": "modeli",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/"
+        }
+      ]
+    },
+    {
+      "naslov": "Hrvatska na 23. mestu od 27 u EU po spremnosti privrede za AI",
+      "staSeDesilo": "Novi indeks ekonomskog kapaciteta za AI daje Hrvatskoj 0,20 bodova, nešto više od polovine proseka EU. Iza nje su samo Letonija, Rumunija, Grčka i Bugarska.",
+      "zastoJeBitno": "Srbija nije u indeksu jer nije članica EU, ali je ovo koristan orijentir za region. Za domaće firme koje prave AI usluge to znači i da u susedstvu ima mnogo neiskorišćenog prostora.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/umjetna-inteligencija/hrvatska-pri-dnu-europske-ljestvice-spremnosti-za-umjetnu-inteligenciju-64744"
+        }
+      ]
+    },
+    {
+      "naslov": "Gasi se Rocket, indijski konkurent Lovable-a i Replit-a",
+      "staSeDesilo": "Rocket je imao podršku Accel-a i Salesforce Ventures-a, ali su investitori otkazali planiranu rundu finansiranja. Firmi je ostalo novca za samo nekoliko meseci rada, pa se zatvara.",
+      "zastoJeBitno": "Na tržištu alata koji prave aplikacije iz prompta ostaje mesta za malo igrača. Ako tvoj projekat zavisi od takvog alata, drži kod u svom repou da ga lako preneseš negde drugde.",
+      "kategorija": "kompanije",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "LiteParse + OCRia-nano-1",
+      "tip": "alat",
+      "opis": "Otvoren parser za PDF i skenirane dokumente koji sa modelom OCRia-nano-1 prepoznaje tekst, tabele i raspored strane, sve lokalno na procesoru.",
+      "kakoProbati": [
+        "Instaliraj: npm i -g @llamaindex/liteparse (ili pip install liteparse)",
+        "Jednom skini model: lit models pull ocria-nano (oko 60–75 MB)",
+        "Pokreni: lit parse dokument.pdf --format markdown -o izlaz.md",
+        "Za ceo folder: lit batch-parse ./ulaz ./izlaz; za web postoji @llamaindex/liteparse-wasm"
+      ],
+      "link": "https://github.com/run-llama/liteparse",
+      "cena": "besplatno (LiteParse je pod Apache 2.0, model ima posebnu licencu, proveri na linku)"
+    },
+    {
+      "naziv": "GLM 5.3 Flash na OpenRouter-u",
+      "tip": "model",
+      "opis": "Danas pojeftinio na 0,105 $ ulaz i 0,34 $ izlaz po milion tokena, što je najjeftiniji izlaz u klasi brzih modela.",
+      "kakoProbati": [
+        "Napravi nalog i API ključ na openrouter.ai",
+        "Pronađi GLM 5.3 Flash u listi modela i probaj ga u Chat delu",
+        "U aplikaciji pozovi OpenRouter-ov endpoint kompatibilan sa OpenAI API-jem sa ID-jem modela sa stranice"
+      ],
+      "link": "https://openrouter.ai/models",
+      "cena": "0,105 $ / 0,34 $ za 1M tokena (ulaz/izlaz)"
+    },
+    {
+      "naziv": "sqlite-utils 4.2.2",
+      "tip": "alat",
+      "opis": "Veće izdanje sa ispravkama grešaka za Simon Willison-ovu biblioteku i CLI za brz rad sa SQLite bazama, zgodnu za lokalne skripte i skupljanje podataka za AI.",
+      "kakoProbati": [
+        "pip install -U sqlite-utils",
+        "Ubaci JSON u bazu: sqlite-utils insert baza.db tabela podaci.json --pk=id",
+        "Pregledaj: sqlite-utils tables baza.db --counts"
+      ],
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "cena": "besplatno"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Nezavisna studija sa 295 Claude Code sesija nije našla dokaze da Claude sabotira AI zadatke, a Anthropic je priznao da su skrivene zaštite posle izlaska Fable 5 bile greška, ispravljena 10. juna.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/"
+    },
+    {
+      "naslov": "Dva astronoma amatera su uz OpenAI Codex pretražila stare NASA podatke i našla moguće nove egzoplanete, a stručnjak je nezavisno potvrdio dva nalaza, iako još nije jasno da li su to zaista planete.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/"
+    },
+    {
+      "naslov": "Filozof Thomas Nagel nazvao je ideju o svesti AI-ja „smešnom“, a Anthropic-ovu brigu za dobrobit Claude-a „potpuno idiotskom“.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/"
+    },
+    {
+      "naslov": "Nvidia je u kvartalu završenom 25. oktobra imala rekordnih 115,8 milijardi dolara prihoda, 103% više nego pre godinu dana.",
+      "izvor": "ICT Business",
+      "url": "https://www.ictbusiness.info/poslovanje/nvidia-gotovo-udvostrucila-prihode-na-1158-milijardi-dolara"
+    },
+    {
+      "naslov": "Signal kaže da AI asistenti ugrađeni u telefone mogu da čitaju sve sa ekrana, a operativni sistemi aplikacijama ne daju dobar način da to blokiraju.",
+      "izvor": "It's FOSS",
+      "url": "https://itsfoss.com/news/signal-blocks-gemini-siri-ai/"
+    },
+    {
+      "naslov": "Simon Willison je u Lenny's Podcast-u rekao da je kucanje koda jedina inženjerska veština koja nestaje, dok procena šta i kako graditi postaje važnija.",
+      "izvor": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    },
+    {
+      "naslov": "Prema nezvaničnim informacijama, Antigravity CLI u verziji 1.5.20 dobija ručno resetovanje limita: kad padneš ispod 20%, možeš da ga vratiš na pun, a datum nedeljnog resetovanja ostaje isti.",
+      "izvor": "Mastodon",
+      "url": "https://mastodon.social/@arctic_vergil/117703024463536552"
+    },
+    {
+      "naslov": "Analiza 32 otvorene LLM aplikacije, među kojima su i repoi sa 89 hiljada zvezdica, pokazala je da 26 plaća tokene koji im ne trebaju, najčešće zato što keš nikad ne pogađa.",
+      "izvor": "Mastodon",
+      "url": "https://mastodon.social/@arctic_vergil/117703080186266932"
+    },
+    {
+      "naslov": "Dva startapa razvijaju pametna kontaktna sočiva i pametne flastere, odnosno elektroniku koja se nosi direktno na oku i koži.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+    },
+    {
+      "naslov": "Menadžer jednog hedž fonda tajno je snimao sastanke i AI-jem analizirao snimke da „optimizuje“ ljubavni život, što je otvorilo priču o granicama privatnosti.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+    },
+    {
+      "naslov": "Bug u komentaru tvrdi da je AMD postao firma kojoj su data centri na prvom mestu, pa su grafičke za igrače sve skuplje.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/komentar/mrvice-sa-stola-64690"
+    },
+    {
+      "naslov": "Najjeftiniji iznajmljeni GPU od 24 GB (RTX 4090D) danas košta 0,107 $ na sat na Vast.ai, a MI300X od 192 GB 2,39 $ na sat na RunPod-u.",
+      "izvor": "Mastodon",
+      "url": "https://mastodon.social/@privum/117702457342451428"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "BaseRSI: model koji sam sebe poboljšava bez treniranja",
+      "objasnjenje": "Agenti često rade bolje kad ih okružiš pametnim okvirom (harness) sa uputstvima, proverama i koracima. BaseRSI to poboljšanje „upisuje“ direktno u težine baznog vision-language modela ciljanim izmenama pojedinih blokova, bez klasičnog treniranja. Postupak može da se ponavlja, pa model korak po korak sam sebe popravlja.",
+      "zastoJeZanimljivo": "Ako se pokaže pouzdanim, deo „pameti“ iz složenog okvira mogao bi da pređe u sam model, pa bi agenti bili jednostavniji i jeftiniji za pokretanje.",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "github": "https://github.com/beita6969/BaseRSI"
+    },
+    {
+      "naslov": "VideoCoS: kada pomaže da AI opiše scenu kao Blender program",
+      "objasnjenje": "Autori su stanje sveta u videu predstavili kao izvršni kod za Blender umesto kao piksele. To mnogo pomaže kod jasnih 3D geometrijskih zadataka, ali ne i kod realističnih scena sa šumom i fizikom. Zato predlažu kombinaciju koda i difuzionih modela za video.",
+      "zastoJeZanimljivo": "Uklapa se u trend da je AI korisniji kad piše kod koji crta nego kad direktno generiše sliku. To je dobra ideja za alate koji prave dijagrame, 3D ili animacije.",
+      "url": "https://huggingface.co/papers/2611.35375",
+      "github": "https://github.com/Yui010206/VideoCoS-code"
+    },
+    {
+      "naslov": "EM-WAM: robot sa dve vrste memorije",
+      "objasnjenje": "Robot koji dugo radi nešto rukama mora da pamti i cilj i neočekivane događaje. EM-WAM kombinuje memoriju vođenu ciljem („šta treba da uradim“) i memoriju vođenu događajima („šta se upravo promenilo“). Dobri rezultati pokazani su i na benchmark-ovima i na pravom robotu.",
+      "zastoJeZanimljivo": "Ista podela memorije može da se primeni i na softverske agente: jedna beleška o cilju zadatka, druga o tome šta se usput promenilo.",
+      "url": "https://huggingface.co/papers/2611.35690",
+      "github": "https://github.com/PAWTeam-EAI/em-wam"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Garancije u džepu",
+      "problem": "Garantni listovi i računi za uređaje se zagube, pa se rok garancije propusti baš kad nešto crkne.",
+      "zaKoga": "Domaćinstva u Srbiji koja kupuju tehniku i belu tehniku",
+      "ulogaAi": "OCR na samom telefonu čita garantni list i račun, a mali model izvlači naziv proizvoda, prodavnicu, datum kupovine i trajanje garancije.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "SwiftUI aplikacija sa VisionKit skenerom dokumenata",
+        "Apple Vision za OCR na uređaju, pa izvlačenje polja preko jeftinog modela (npr. GLM 5.3 Flash na OpenRouter-u)",
+        "Čuvanje slika i podataka u Supabase Storage i tabeli",
+        "Lokalna obaveštenja 30 dana pre isteka garancije"
+      ],
+      "inspiracija": "LlamaIndex OCRia-nano-1, OCR koji radi lokalno bez GPU-a"
+    },
+    {
+      "naziv": "Kontrola keša za LLM račun",
+      "problem": "Mnoge AI aplikacije plaćaju pune cene tokena jer im keširanje prompta nikad ne radi, a vlasnici to ne znaju.",
+      "zaKoga": "Indie developeri i male firme sa AI funkcijama u aplikaciji",
+      "ulogaAi": "Alat analizira logove API poziva, pronalazi delove prompta koji se menjaju na početku i kvare keš, i predlaže kako da se prompt preuredi.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Angular stranica na koju se nalepi ili otpremi JSON log poziva (Anthropic ili OpenAI format)",
+        "Računanje stope pogodaka keša i procena izgubljenog novca po cenama sa OpenRouter-a",
+        "Diff uzastopnih promptova da se vidi gde počinju razlike",
+        "Claude preko API-ja daje konkretne predloge za preuređivanje"
+      ],
+      "inspiracija": "Analiza 32 otvorene LLM aplikacije: 26 plaća tokene koje ne mora jer keš ne pogađa"
+    },
+    {
+      "naziv": "Katalog spreman za agente",
+      "problem": "Mali web shopovi u regionu imaju nepregledne stranice proizvoda koje AI agenti za kupovinu teško razumeju, pa ih zaobilaze.",
+      "zaKoga": "Vlasnici malih online prodavnica u Srbiji i regionu",
+      "ulogaAi": "Model čita postojeće stranice proizvoda i pravi čiste strukturisane podatke (schema.org, cena, dostupnost, dostava) i ocenu koliko je shop čitljiv agentima.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Supabase Edge Function koja preuzme sitemap i stranice proizvoda",
+        "Claude izvlači podatke u JSON-LD format",
+        "Angular izveštaj sa ocenom i spremnim kodom za ubacivanje",
+        "Test: pitaj agenta da pronađe proizvod pre i posle izmena"
+      ],
+      "inspiracija": "Stripe: rekordan Black Friday za AI agente koji kupuju"
+    },
+    {
+      "naziv": "Matične knjige bez muke",
+      "problem": "Ko istražuje poreklo porodice muči se sa skeniranim starim matičnim knjigama, rukopisom i starim pravopisom.",
+      "zaKoga": "Ljubitelji genealogije u Srbiji i dijaspori",
+      "ulogaAi": "Vision model prepisuje rukom pisane upise sa slika, prepoznaje imena, datume i mesta i predlaže moguće veze među osobama, uz jasnu oznaku koliko je siguran.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Web aplikacija u Angularu za otpremanje skenova po knjizi i parohiji",
+        "Claude ili GPT vision za prepis i izvlačenje strukture (ime, roditelji, datum, mesto)",
+        "Supabase sa pgvector za pretragu sličnih imena i varijanti pisanja",
+        "Ručna potvrda svakog upisa pre ubacivanja u porodično stablo"
+      ],
+      "inspiracija": "GPT-6.2 Astra za 22 minuta rešio istorijsku zagonetku iz arhive"
+    },
+    {
+      "naziv": "Odmor od agenta",
+      "problem": "Rad sa paralelnim agentima stvara pritisak i umor: još jedan prompt se lako pretvori u još sat vremena za računarom.",
+      "zaKoga": "Developeri koji svakodnevno rade sa Claude Code-om",
+      "ulogaAi": "Claude Code hook-ovi beleže početak i kraj sesija, a mali model jednom dnevno sažme kako je dan protekao i predloži realnu granicu za sutra.",
+      "tezina": 2,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Claude Code hook koji pri svakoj sesiji šalje vreme i trajanje u Supabase",
+        "iOS widget u SwiftUI-ju sa današnjim vremenom rada i brojem paralelnih sesija",
+        "Lokalno obaveštenje kad pređeš sam zadatu granicu",
+        "Večernji kratak sažetak dana preko jeftinog modela"
+      ],
+      "inspiracija": "Snimak Scott Tolinskog „The True Cost of AI Coding“ o stresu pri radu sa agentima"
+    }
+  ],
+  "cene": "Danas je poskupeo DeepSeek V4.1 Flash 1017, sa 0,15/0,6 na 0,3/1,2 $ za milion tokena, dakle duplo. Pojeftinili su GLM 4.7 (sa 0,6/2,2 na 0,4/1,75 $) i GLM 5.3 Flash (sa 0,15/0,5 na 0,105/0,34 $), a Nemotron 3.5 Lightning je na ulazu porastao sa 0,05 na 0,07 $. Među jeftinim i brzim modelima najjeftiniji ulaz ima DeepSeek V4.1 Flash (0,051 $), a najjeftiniji izlaz GLM 5.3 Flash (0,34 $). Među vrhunskim modelima najjeftiniji ulaz je i dalje Kimi K3 sa 0,192 $.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "„Kodiranje je rešeno“: šta ostaje programerima i koliko ih to košta",
+        "oCemuSePrica": "Simon Willison je u Lenny's Podcast-u rekao da od inženjerskih veština nestaje samo kucanje koda, dok procena šta graditi, bezbednost i performanse postaju glavni posao, koji sve više liči na upravljanje. Istog dana je izašlo predavanje Scott Tolinskog sa anketom od preko 4.000 developera o stresu, umoru od odlučivanja i „još samo jednom promptu“ pri radu sa agentima.",
+        "glasovi": "Willison tvrdi da iskusni inženjeri ostaju ključni jer baš oni najbrže upravljaju agentima. Tolinski ističe ljudsku cenu: pritisak da se isporučuje više i gubitak pažnje. Na Mastodon-u se javljaju i oni koji Claude koriste kao bržu pretragu i za pomoćne skripte, ali ne za pisanje celog koda.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "Simon Willison",
+            "url": "https://bsky.app/profile/simonwillison.net/post/3n3iiglmupc2n"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "AI Engineer (Scott Tolinski)",
+            "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@madargon",
+            "url": "https://is-a.cat/@madargon/117702571011048710"
+          }
+        ]
+      },
+      {
+        "naslov": "Ko treba da upravlja kontekstom agenta: model ili okvir?",
+        "oCemuSePrica": "Deli se Nvidia-in rad u kom je GPT 6.1 skoro utrostručio rezultat kad je sam odlučivao kada da sažme kontekst. Rasprava je o tome da li agentske okvire treba praviti tako da modelu daju više kontrole nad sopstvenom memorijom.",
+        "glasovi": "Objavu je pokrenuo nalog Machine Learning na Bluesky-ju. Rad i sam napominje da se modeli mnogo razlikuju u tome koliko i kada koriste tu mogućnost, pa recept ne radi isto za sve.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "Machine Learning",
+            "url": "https://bsky.app/profile/machinelearning.bsky.social/post/3n3hg5pto3k2k"
+          }
+        ]
+      },
+      {
+        "naslov": "Asistenti u telefonu vide sve sa ekrana, a Signal nema čime da se brani",
+        "oCemuSePrica": "Ponovo kruži stav predsednice Signal Foundation-a Meredith Whittaker: AI asistenti ugrađeni u telefone mogu da čitaju sadržaj ekrana, a Apple i Google aplikacijama ne daju dobar način da to zabrane. Signal mora da se snalazi sa alatima koje ima.",
+        "glasovi": "Zagovornici privatnosti na Fosstodon-u to vide kao nastavak „nadzornog kapitalizma“. Pristalice asistenata tvrde da bez pristupa ekranu agenti na telefonu ne mogu da budu korisni.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@bignose",
+            "url": "https://fosstodon.org/@bignose/117702571702789213"
+          }
+        ]
+      },
+      {
+        "naslov": "Tokeni koji se bacaju i limiti koji se „vraćaju“",
+        "oCemuSePrica": "Na Mastodon-u se deli analiza po kojoj 26 od 32 otvorene LLM aplikacije plaća tokene bez potrebe, najčešće zbog keša koji nikad ne pogađa. Paralelno kruži nezvanična vest da Antigravity CLI uvodi ručno vraćanje limita korišćenja na pun nivo.",
+        "glasovi": "Autor objava (@arctic_vergil) naglašava da broj zvezdica na GitHub-u ništa ne govori o računu za tokene. Vest o Antigravity-ju je glasina, označena kao „reportedly“.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@arctic_vergil",
+            "url": "https://mastodon.social/@arctic_vergil/117703080186266932"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@arctic_vergil",
+            "url": "https://mastodon.social/@arctic_vergil/117703024463536552"
+          }
+        ]
+      },
+      {
+        "naslov": "„100% napravljeno od ljudi“: otpor prema generativnom AI-ju",
+        "oCemuSePrica": "Deo zajednice ljudi koji prave lične sajtove dodaje napomene da na njima nikad neće biti generativnog AI-ja. Drugi traže još oštrije izraze od „AI slop“ za loš AI sadržaj.",
+        "glasovi": "Kreatori starinskih ličnih sajtova i fan stranica predvode ovaj pokret. To je mali, ali glasan deo Mastodon-a, suprotan raspoloženju developera koji rade sa agentima.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@eri",
+            "url": "https://plush.city/@eri/117703031069934358"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@stuart_j_whitmore",
+            "url": "https://sign.off-to.org/@stuart_j_whitmore/117702682889503239"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+        "kanal": "AI Engineer",
+        "opis": "Kako da preko ontologija, Claude Code hook-ova i validacije (Pydantic, SHACL, SPARQL) sprečiš agenta da napravi ispravan poziv alata koji ipak krši pravila tvog domena.",
+        "url": "https://www.youtube.com/watch?v=438fSpJ-FjE"
+      },
+      {
+        "naslov": "The True Cost of AI Coding — Scott Tolinski, Syntax",
+        "kanal": "AI Engineer",
+        "opis": "Lično iskustvo i anketa sa preko 4.000 developera o stresu, umoru od paralelnih agenata i navikama koje pomažu da sačuvaš pažnju.",
+        "url": "https://www.youtube.com/watch?v=6zJIyE-Wy_8"
+      }
+    ]
+  },
+  "nedeljni": null
+}
