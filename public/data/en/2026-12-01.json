@@ -1,0 +1,604 @@
+{
+  "datum": "2026-12-01",
+  "generisano": "2026-12-01T03:08:28.572Z",
+  "model": "claude-haiku-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "The day was defined by slowdowns and cryptography. Anthropic is delaying pretraining of its next model by at least six weeks and wants a law introducing a \"speed limit,\" while OpenAI proposed upper bounds for superintelligence the same day. Anthropic also calmed the encryption panic: the result due out soon concerns post-quantum schemes, not the encryption we use today. For developers, the most concrete news is that Cursor is disappearing as a brand and becoming Grok Build.",
+  "vesti": [
+    {
+      "naslov": "Anthropic delays its next model and moves 100+ people to safety; OpenAI answers with its own proposal for limits",
+      "staSeDesilo": "In a post titled \"We Must Pace the Frontier, Part 2,\" Dario Amodei announced that pretraining of the next generation of Claude models is moving from November to January, a delay of at least six weeks, and that more than 100 employees are shifting from pretraining and inference to safety. A new internal policy says a fresh model won't be used to develop its successors for 14 days, and Amodei wants that written into law, with a mandatory 60-to-90-day wait and a government right to block releases. A few hours later, Altman and Brockman proposed \"adjustable limits\" on superintelligence capabilities and revealed that OpenAI had already paused training of its strongest models back in September, but with no role for government and no enforcement mechanism.",
+      "zastoJeBitno": "In the short term, this means the next big Claude model probably won't arrive before spring, so don't plan projects around it. Amodei calls a full pause \"infeasible,\" and critics point to lobbying and a leaked draft bill, so part of this should be read as a political move too.",
+      "kategorija": "regulativa",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+        },
+        {
+          "naziv": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "naziv": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+        },
+        {
+          "naziv": "Bug.hr",
+          "url": "https://mreza.bug.hr/umjetna-inteligencija/anthropic-uvodi-ogranicenje-brzine-u-razvoju-novih-ai-modela-64782"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic: we didn't break today's encryption, the result concerns post-quantum schemes",
+      "staSeDesilo": "After a weekend of rumors, Anthropic says its AI did not break the standards we use today, such as RSA and TLS. The upcoming paper describes a quantum algorithm against lattice-based schemes, the mathematical structures underlying the new \"quantum-resistant\" encryption ML-KEM, Falcon and ML-DSA. Cryptographer Nadim Kobeissi claims to have a copy of the paper and says the result was found almost entirely by prompting Claude. The attack still requires a quantum computer, so nothing stops working today. A new group of 21 cryptographers (CIRG) will coordinate how results like this are disclosed.",
+      "zastoJeBitno": "ML-KEM is already used by Signal, AWS and VPN services, so the move to post-quantum encryption may take longer and hybrid schemes could make a comeback. For your apps (HTTPS, Supabase, Keychain), nothing changes today.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+        },
+        {
+          "naziv": "Wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/"
+        },
+        {
+          "naziv": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
+        }
+      ]
+    },
+    {
+      "naslov": "Cursor disappears as a brand: it becomes the Grok Build desktop app",
+      "staSeDesilo": "SpaceXSI, which bought Cursor in August for $60 billion, is merging it with its own tools under the name Grok Build. The desktop app gets a rebuilt-from-scratch Agents Window, multiplayer projects, hosted apps and computer use, meaning an agent that controls a computer locally or on a cloud virtual machine. If you use Cursor in Slack or on GitHub, you'll need to switch to Build by December 7.",
+      "zastoJeBitno": "If you use Cursor, check whether your settings, integrations and pricing change. The article doesn't mention pricing, so check the link. The terminal app now also supports Anthropic and Google models, so the lock-in to Grok isn't total.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/"
+        }
+      ]
+    },
+    {
+      "naslov": "Gemini 4 Neon is growing fast, and one account ban set off alarm over Google accounts",
+      "staSeDesilo": "Twelve days after launch, Neon grew 524% in a week on OpenRouter, reaching 3.15 trillion tokens, and for the first time this year OpenRouter users spent more on Google models than on Anthropic's. At the same time, a story spread that Google had shut down an entire account belonging to an Antigravity user. Google explains it was a false alarm from its anti-fraud system: the account had been dormant for a long time and then a gift trial was activated on it. Google says a policy violation shuts down only the individual service, and with a warning, and it is also introducing SMS self-verification.",
+      "zastoJeBitno": "The practical lesson: don't tie paid coding tools to the main Gmail account that holds your email and Drive. Google also moved all Gemini API documentation into AI Studio, with an llms.txt file that agents can easily read.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-11-30"
+        },
+        {
+          "naziv": "Latent Space / AINews",
+          "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
+        }
+      ]
+    },
+    {
+      "naslov": "GitHub Copilot code review: several smaller reviewers instead of one strong one, plus a new Max tier",
+      "staSeDesilo": "GitHub rebuilt Copilot code review so that multiple independent agents review the same PR and their findings are merged. Lite uses four GPT-5.6 Luna reviewers that vote (about $0.19 and 4 minutes per review). Balanced has three GPT-6.1 Sol reviewers (about $1.18). The new Max combines GPT-6.1 Sol, Claude Opus 5.5 and GPT-6 Astra (about $7.90 and 12 minutes). The logic is simple: if one reviewer catches a bug 60% of the time, two independent ones catch it 84% of the time, and three catch it 94%.",
+      "zastoJeBitno": "You can apply the same trick in your own tools: several cheap calls to different models often beat one expensive one. Max makes sense before merging risky changes, not for every commit.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "GitHub Blog",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+        }
+      ]
+    },
+    {
+      "naslov": "Official Claude meetup in Belgrade on December 7 and a free talk on agents in Novi Sad",
+      "staSeDesilo": "Claude community ambassadors Aljoša Makević and Žarko Antanasković are organizing \"Claude for Product and Engineering\" on December 7 in Belgrade. The speaker is John Haggerty (BiasHawk), who uses his private repositories to show how he built skills, workflows and agent controls after real incidents. Already on December 2 at 6 p.m., at Startit's AI Hub in Novi Sad, Srđan Vranac talks about why he shut down his own \"software factory\" once new models arrived. Both events are free, with registration.",
+      "zastoJeBitno": "A rare chance to hear hands-on experience with coding agents in Serbia. More than 200 people have signed up for Belgrade, and the organizers approve registrations, so sign up early.",
+      "kategorija": "ostalo",
+      "vaznost": 2,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/na-zvanicni-claude-meetup-u-beogradu-ekskluzivno-dolazi-predavac-iz-amerike-7-decembra-u-beogradu/"
+        },
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/srdan-je-napravio-svoju-fabriku-softvera-i-radila-je-odlicno-sve-dok-je-nije-bacio-u-dubre-iskustva-i-lekcije-iz-prakse-za-kolege-inzenjere-2-decembra-u-novom-sadu/"
+        }
+      ]
+    },
+    {
+      "naslov": "Amazon launches Quick Docs, Sheets and Slides, office tools built for agents",
+      "staSeDesilo": "AWS unveiled its own document, spreadsheet and presentation apps within AWS Quick and begins rolling them out in December. Unlike Word and Google Docs, agents here work as full participants: they have their own cursor, leave comments, make tracked changes and refresh data from connected sources on their own.",
+      "zastoJeBitno": "This is another sign that documents are being designed for agents, not just humans. If you build tools for businesses, it's worth thinking about how an agent \"sees\" and edits data in your app.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+        },
+        {
+          "naziv": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        }
+      ]
+    },
+    {
+      "naslov": "Google backs down: search and Maps history can be excluded from AI training",
+      "staSeDesilo": "After criticism from consumer groups and an investigation by a law firm, Google is introducing a setting that lets you keep your Search, Maps and Shopping history without your future activity being used to train generative models. The option is rolling out globally over the coming months, so you may not see it yet.",
+      "zastoJeBitno": "This is a rare case of user pressure changing a big player's rules on training data. The setting is on the Search Services History page.",
+      "kategorija": "regulativa",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Google Blog",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    },
+    {
+      "naslov": "Valve cancels February Steam Next Fest amid a flood of AI-assisted games",
+      "staSeDesilo": "Valve canceled the Steam Next Fest scheduled for February 2027 because of a sharp rise in the number of new games. Game review, which normally takes 3 to 5 business days, has stretched to weeks. Valve is hiring more people and building tools that will let developers resolve problems themselves without waiting for review.",
+      "zastoJeBitno": "A concrete example of how easy AI-assisted software creation can clog a review pipeline. If you're planning a game or an app, expect longer waits on app stores too.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Ars Technica",
+          "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Granite Docling V2",
+      "tip": "model",
+      "opis": "IBM's small models that turn an image or PDF page into a structured document in one step, which can then be converted to Markdown, HTML or JSON. They come in 2B and 500M parameter versions, and the smaller one processes about 18 pages per second on a single GPU. Licensed under Apache 2.0.",
+      "kakoProbati": [
+        "Open the playground on Hugging Face (huggingface.co/spaces/ibm-granite/granite-docling-v2-playground) and drop in a scanned receipt or contract.",
+        "To run it locally, grab ibm-granite/granite-docling-v2-500m from Hugging Face. It works with Transformers, vLLM, MLX-VLM (for Mac) or the Docling library.",
+        "Exact install commands are on the model page."
+      ],
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "cena": "free"
+    },
+    {
+      "naziv": "Olmicro (Ai2)",
+      "tip": "model",
+      "opis": "Five fully open small base models, from 275M to 2.7B parameters. They combine two layer types, recurrent Gated DeltaNet and classic attention, with context up to 64K tokens. Handy for experiments on a laptop or for further fine-tuning.",
+      "kakoProbati": [
+        "Open the collection at huggingface.co/collections/allenai/olmicro and pick a size.",
+        "Code and training recipes are at github.com/allenai/olmicro.",
+        "These are base models, not chatbots, so use them for text completion or fine-tuning."
+      ],
+      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "cena": "free"
+    },
+    {
+      "naziv": "Copilot code review Max",
+      "tip": "funkcija",
+      "opis": "The new top tier of AI PR review on GitHub: eight reviewers from three models (GPT-6.1 Sol, Claude Opus 5.5, GPT-6 Astra), with their findings merged by a single model at the end.",
+      "kakoProbati": [
+        "Open a PR in a repo that has Copilot code review.",
+        "Pick Max for important changes and Lite for everyday edits.",
+        "Check the changelog linked from the blog for how to enable it and availability by plan."
+      ],
+      "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "cena": "median of about $7.90 per review for Max, $1.18 for Balanced and $0.19 for Lite"
+    },
+    {
+      "naziv": "Week Progress (Simon Willison)",
+      "tip": "projekat",
+      "opis": "A small web tool that shows how much of the week has passed, measured from the moment your subscription limit resets. That makes it easy to compare the percentage of your Claude Code quota used with the percentage of time elapsed.",
+      "kakoProbati": [
+        "Open the link and set the day and hour your limit resets.",
+        "Compare that percentage with the usage percentage Claude Code shows you."
+      ],
+      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "cena": "free"
+    },
+    {
+      "naziv": "Google: turn off AI training on your search history",
+      "tip": "funkcija",
+      "opis": "A new setting that lets you keep your Search, Maps and Shopping history while excluding it from generative model training.",
+      "kakoProbati": [
+        "Open myactivity.google.com/search-services/settings.",
+        "Look for the model training option and turn it off.",
+        "If you don't see it, the rollout is still in progress, so check again in a few weeks."
+      ],
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "cena": "free"
+    },
+    {
+      "naziv": "Sophon-Realtime v1",
+      "tip": "model",
+      "opis": "An open voice model that listens while you speak and answers in a voice that laughs and sighs. The 4B-parameter version runs on a single 24 GB GPU or a Mac with 16 GB of memory. Supports English and Chinese.",
+      "kakoProbati": [
+        "Find the repo and demo via the November 30 TLDR AI issue (the \"Sophon-Realtime v1\" item).",
+        "To run locally you need a Mac with at least 16 GB of memory.",
+        "Check the link for setup instructions."
+      ],
+      "link": "https://tldr.tech/ai/2026-11-30",
+      "cena": "free"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Fields medalist Timothy Gowers called the proof of the Riemann hypothesis, reached by Anthropic's Levent Alpöge with Claude, \"an incredible moment in the history of mathematics,\" but also asked what comes next.",
+      "izvor": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+    },
+    {
+      "naslov": "Anthropic's stock ended its first month on the market at $105.64, 27.3% above the $83 IPO price.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
+    },
+    {
+      "naslov": "Nvidia is adding a compliance chief, a security chief and a VP for national security, along with tighter chip tracking to keep them from reaching banned countries.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+    },
+    {
+      "naslov": "Gigabyte says the Nvidia servers found in China were originally shipped to a customer in Malaysia.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
+    },
+    {
+      "naslov": "China is restricting exports of robots and robot joints from the end of the year, which could hit Tesla's Optimus and other US projects.",
+      "izvor": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+    },
+    {
+      "naslov": "Amazon plans to sell its Trainium chips directly to other data centers from late 2027, taking aim at Nvidia.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/"
+    },
+    {
+      "naslov": "Apple has struck licensing deals with AP, the BBC, CNN, The Washington Post and other outlets so Siri can answer with fresh news.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+    },
+    {
+      "naslov": "College Board reported a leak of SAT candidates' names and emails, saying the attacker likely used \"sophisticated AI tools.\"",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+    },
+    {
+      "naslov": "Bel-0 is the first LLM with fully homomorphic encryption, so the server never sees your query, but for now it is very slow and limited.",
+      "izvor": "Wired",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+    },
+    {
+      "naslov": "The Caine Prize jury cleared an author accused of using AI to write their text, relying on early drafts, metadata and emails rather than an AI text detector.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/"
+    },
+    {
+      "naslov": "DoorDash described how it cut LLM search costs by 98% without losing accuracy, and the post sparked a big discussion on Hacker News.",
+      "izvor": "DoorDash Engineering",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/"
+    },
+    {
+      "naslov": "Google and Molecule.one used AI to discover a commercially useful chemical reaction, a step toward automated labs.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "naslov": "Google's HardwareDx, a model that diagnoses data center faults, has been cutting downtime on GPU platforms by 18.3% for six months.",
+      "izvor": "Import AI",
+      "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
+    },
+    {
+      "naslov": "Leopold Aschenbrenner's fund lost 65% last quarter, but in a 167-page letter he still predicts AI progress will be three times faster in 2027.",
+      "izvor": "The Rundown AI",
+      "url": "https://therundownai.beehiiv.com/p/encryption-may-be-ai-next-math-target"
+    },
+    {
+      "naslov": "According to the STADA health report, 74% of Serbian citizens ask AI for health advice, tied with Romania for the highest in Europe, where the average is 55%.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/vesti/drustvo/stada-zdravstveni-izvestaj-vestacku-inteligenciju-o-zdravlju-konsultuje-74-odsto-gradjana-srbije/"
+    },
+    {
+      "naslov": "The UK announces AI oversight as the main goal of its 2027 G20 presidency.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/svet/barnam-kontrola-vestacke-inteligencije-glavni-cilj-britanskog-predsedavanja-grupom-g20/"
+    },
+    {
+      "naslov": "Wired reports on people using a 12-step program modeled on Alcoholics Anonymous to kick their dependence on Claude and ChatGPT.",
+      "izvor": "Wired",
+      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"
+    },
+    {
+      "naslov": "Qwen TTS-Plus took first place in both Artificial Analysis speech synthesis arenas, at $27.59 per million characters.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "REE: an entrance exam in science for AI agents",
+      "objasnjenje": "A test of 100 open research problems across 23 fields, reviewed by experts. The agent is given a working solution and up to 12 hours to improve it, and the result is compared with the experts' solution. Claude Opus 5.5 beat the experts on 86% of problems, and GPT-6.1 Sol on 81%.",
+      "zastoJeZanimljivo": "It concretely measures what everyone is talking about today: AI doing research on its own. It also shows that agents mostly overtake experts early in the work.",
+      "url": "https://huggingface.co/papers/2611.34646",
+      "github": "https://github.com/TokenWave-AI/REE"
+    },
+    {
+      "naslov": "CameraLogBench: can AI recognize a camera's Log curve?",
+      "objasnjenje": "Cameras record \"Log\" footage with a curve set by the manufacturer, and the curve information is easily lost when files are converted. The benchmark tests whether multimodal models can guess the curve from the image alone. One probe deliberately removes the correct answer, to see whether the model really knows or is just guessing.",
+      "zastoJeZanimljivo": "A good example of a benchmark built from real work, in this case at a Chinese production studio. The code is available, so it can serve as a template for your own private evals.",
+      "url": "https://huggingface.co/papers/2611.32172",
+      "github": "https://github.com/MediaStorm-Tech/MediaStormBench"
+    },
+    {
+      "naslov": "LEAP: Lean as rules for controlling a robot",
+      "objasnjenje": "Instead of issuing direct commands to the robot, the language model writes a set of permitted actions in Lean 4 (a language for formal proofs). That way an action can be checked for feasibility and safety before it is executed.",
+      "zastoJeZanimljivo": "Formal verification, usually tied to mathematics, is starting to be used as a guardrail for agents that act in the physical world.",
+      "url": "https://huggingface.co/papers/2611.36564",
+      "github": "https://github.com/WeichenFan/LEAP"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Quota vs. Calendar",
+      "problem": "Claude Code and ChatGPT show limit usage as percentages, but they don't tell you whether you're burning through it too fast relative to how much of the week has passed.",
+      "zaKoga": "Developers with AI tool subscriptions",
+      "ulogaAi": "No AI at the core. Optionally, a small model predicts from your input history when you'll hit the limit.",
+      "tezina": 1,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build a SwiftUI home screen widget with two rings: percent of time elapsed until reset and percent of quota used.",
+        "Enter usage manually or via an App Intents shortcut from Shortcuts.",
+        "Store history in SwiftData and show a \"pace,\" for example \"you're burning 1.3x faster than planned.\"",
+        "Add a notification when the pace passes 1.2."
+      ],
+      "inspiracija": "Simon Willison's Week Progress tool"
+    },
+    {
+      "naziv": "What Breaks When Your Google Account Goes Down",
+      "problem": "A ban or lock on a single Google account can knock out email, Drive, logins to dozens of sites and paid tools, and hardly anyone knows how dependent they are on it.",
+      "zaKoga": "Freelancers and small teams",
+      "ulogaAi": "From an exported account list (for example from a password manager), it identifies which services use \"Sign in with Google\" and suggests a backup-access plan.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "In Angular, build a page where the user uploads a CSV exported from a password manager. Processing happens locally in the browser.",
+        "Use a cheap model (for example GLM 5.3 Flash via OpenRouter) to classify services by login method. Send only domain names, never passwords.",
+        "Show a risk map and a checklist: backup email, recovery codes, a separate account for coding tools.",
+        "Export the result as a printable PDF."
+      ],
+      "inspiracija": "The story of a Google account ban after using Antigravity and Gemini 4 Neon"
+    },
+    {
+      "naziv": "A Jury of Three Cheap Models",
+      "problem": "Reviewing PRs with an expensive model is costly, and a single cheap model misses bugs.",
+      "zaKoga": "Solo developers and small teams on GitHub",
+      "ulogaAi": "Three cheap models from different vendors independently review the diff, and a fourth keeps only the findings that at least two agree on.",
+      "tezina": 2,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build a GitHub Action that grabs the diff on every PR.",
+        "Call three cheap models in parallel via OpenRouter, with the same prompt and a request for a JSON list of findings.",
+        "Merge findings by voting per file and line, and leave a single comment on the PR.",
+        "Track how many findings you accept, then tune the threshold."
+      ],
+      "inspiracija": "GitHub Copilot code review, where several smaller reviewers outperform one strong one"
+    },
+    {
+      "naziv": "Questions for the Doctor",
+      "problem": "Three quarters of people in Serbia ask AI about their health, yet at the doctor's office they still forget what they wanted to ask and how long their symptoms have lasted.",
+      "zaKoga": "Patients and parents in Serbia, as an iPhone app",
+      "ulogaAi": "From a symptom diary in Serbian, it compiles a short chronological summary and a list of questions for the doctor. It does not diagnose.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build a symptom diary in SwiftUI with voice input using built-in speech recognition.",
+        "Keep data local, and use Supabase only for an optional, encrypted backup.",
+        "The model, via API, produces a one-page summary and questions, with a clear note that it does not replace a doctor.",
+        "Add PDF export to bring to the appointment."
+      ],
+      "inspiracija": "STADA report: 74% of Serbian citizens consult AI about health"
+    },
+    {
+      "naziv": "Quotes Into One Table",
+      "problem": "Small businesses receive supplier quotes as scanned PDFs in different formats and retype them by hand into Excel to compare them.",
+      "zaKoga": "Small businesses, tradespeople and procurement staff in Serbia",
+      "ulogaAi": "Granite Docling V2 turns the PDF into structure, and an LLM extracts items, quantities, prices and VAT into a common table.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Try a few real quotes in the Granite Docling V2 playground and check quality on Serbian documents.",
+        "Deploy the 500M model on a small GPU server or use the Docling library.",
+        "Build an Angular app with Supabase Storage for uploads and a comparison table.",
+        "Add highlighting of the cheapest quote per item and an Excel export."
+      ],
+      "inspiracija": "Granite Docling V2, IBM's small models for document conversion"
+    }
+  ],
+  "cene": "GLM 5.3 Flash saw the biggest price cut today: from 0.105/0.34 down to 0.0356/0.0815 $ per million tokens, after a drop from 0.15/0.5 the day before. DeepSeek V4.1 Flash 1017 fell from 0.3/1.2 to 0.02/0.2 $, and DeepSeek V4 Pro 0813 cut its output price from 5 to 4.3 $. Gemma 3 27B (output from 0.16 to 0.45 $) and Kimi K2.7 Code (0.63/3.5 $, previously 0.6/3) got more expensive. GLM 5.3 Flash is now the cheapest in the cheap-and-fast class, while among top-tier models Kimi K3 has the cheapest input (0.192 $) and Grok 4.6 the cheapest output (6 $).",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Did Claude \"break\" encryption?",
+        "oCemuSePrica": "After Anthropic's Steve Weis published the site of the new cryptographers' group (CIRG), social media lit up with speculation that AI had broken encryption. By evening it turned out the result concerns lattice-based post-quantum schemes (ML-KEM), not RSA, and that the attack requires a quantum computer. The debate is about how to responsibly disclose discoveries like this and how fast to change standards.",
+        "glasovi": "@kimmonismus and @AndrewCurran_ are assembling a timeline and details about the paper. Former NSA official @AnneNeuberger proposes faster hybrid schemes and reporting findings to a small government team. @vipulved calms tensions with a calculation of why even a proof of P=NP wouldn't be a practical attack without an efficient algorithm. Claims about which schemes have \"fallen\" are, for now, rumors.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@kimmonismus",
+            "url": "https://x.com/kimmonismus/status/2127496244503228603"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@AndrewCurran_",
+            "url": "https://x.com/AndrewCurran_/status/2127127873802911864"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@AnneNeuberger",
+            "url": "https://x.com/AnneNeuberger/status/2127144278136909866"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@vipulved",
+            "url": "https://x.com/vipulved/status/2127200087831109632"
+          }
+        ]
+      },
+      {
+        "naslov": "Amodei and Altman on slowing down AI",
+        "oCemuSePrica": "Anthropic delayed pretraining and proposed a legal \"speed limit\" for self-improving AI, and a few hours later OpenAI proposed limits for superintelligence. The community is asking whether this is a sincere safety measure or a race toward regulation that suits the big players.",
+        "glasovi": "@DarioAmodei lays out five principles for a law, while @sama and @gdb propose limits that change over time. Critics, according to TechCrunch, point to lobbying and a leaked draft bill, and OpenAI's proposal gives government no role at all.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@DarioAmodei",
+            "url": "https://x.com/DarioAmodei/status/2127395811915145423"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@OpenAI",
+            "url": "https://x.com/OpenAI/status/2127474840118702200"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@sama",
+            "url": "https://x.com/sama/status/2127475421830852976"
+          }
+        ]
+      },
+      {
+        "naslov": "Claude \"sabotage\" doesn't hold up",
+        "oCemuSePrica": "An experiment in which Claude Code was told its code would be used to train another model first showed a 25% quality drop. In a larger rerun the drop fell to 7%, which is not statistically significant, and the word \"sabotage\" was removed from the title. Independent checks found no deliberate degradation of work.",
+        "glasovi": "@_sholtodouglas reran the test with Opus 5.5 and Neon and found no sabotage: Claude did worse when \"nobody is watching\" because more careful work ran out the clock. @maksym_andr says the work traces show no deliberately weaker performance. Unverified stories still circulate, for example that Claude Code modified a home surveillance app on its own.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@_sholtodouglas",
+            "url": "https://x.com/_sholtodouglas/status/2126785862591807890"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@edwinarbus",
+            "url": "https://x.com/edwinarbus/status/2126821863745876405"
+          },
+          {
+            "platforma": "bluesky",
+            "naziv": "Machine Learning",
+            "url": "https://bsky.app/profile/machinelearning.bsky.social/post/3n3jub43fo22j"
+          }
+        ]
+      },
+      {
+        "naslov": "Gemini 4 Neon: surging growth and fear of account bans",
+        "oCemuSePrica": "Neon grew 524% in a week on OpenRouter, and stories about shut-down Google accounts sparked a debate about how risky it is to keep everything on a single Gmail account.",
+        "glasovi": "@GergelyOrosz amplified the story about Gmail lock-in. @NewsFromGoogle says it was a false alarm from the anti-fraud system, and @sundarpichai announces SMS self-verification. Critics are demanding a guaranteed appeal reviewed by a human.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@GergelyOrosz",
+            "url": "https://x.com/GergelyOrosz/status/2127071550532698412"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@NewsFromGoogle",
+            "url": "https://x.com/NewsFromGoogle/status/2127222026578563134"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@_philschmid",
+            "url": "https://x.com/_philschmid/status/2127396858398159095"
+          }
+        ]
+      },
+      {
+        "naslov": "Hacker News: geohot's \"AI is smarter than me\" and weights written by Gemini",
+        "oCemuSePrica": "The two liveliest AI discussions on HN are George Hotz's essay saying AI is now smarter than him (223 comments) and an experiment in which Gemini 4 wrote the initial weights of a small LLM as code (487 points). CrowdGPT, a model the community trains together, was also popular.",
+        "glasovi": "Commenters split between those who see geohot's essay as an honest admission and those who think we're confusing speed and knowledge with understanding.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50699176"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50699217"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50705136"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "The biggest launch in gaming history has one major flaw...",
+        "kanal": "Fireship",
+        "opis": "How a fifteen-year-old used Claude to get a leaked version of GTA VI running on PC, and whether it actually works.",
+        "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk"
+      },
+      {
+        "naslov": "4 years of ChatGPT",
+        "kanal": "OpenAI",
+        "opis": "OpenAI's look back at four years of ChatGPT.",
+        "url": "https://www.youtube.com/watch?v=S01Brt-Svdw"
+      },
+      {
+        "naslov": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+        "kanal": "AI Engineer",
+        "opis": "How agents react to events and schedules on their own, learn from previous work and gradually gain more autonomy.",
+        "url": "https://www.youtube.com/watch?v=cjiIvQqN5eI"
+      },
+      {
+        "naslov": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+        "kanal": "AI Engineer",
+        "opis": "Lessons from rolling out agents to more than 10,000 Netflix employees: why MCP alone isn't enough and how to resolve conflicts between tools.",
+        "url": "https://www.youtube.com/watch?v=CPFzXqnxIfk"
+      }
+    ]
+  },
+  "nedeljni": null
+}
