@@ -1,0 +1,608 @@
+{
+  "datum": "2026-12-05",
+  "generisano": "2026-12-05T03:08:36.289Z",
+  "model": "claude-opus-5-5",
+  "ukratko": "Priča o šifrovanju sada ima i konkretan rok: Chrome od 15. marta 2027. prestaje da veruje sertifikatima sa ECDSA P-256 ključevima, a FT piše da su upozorenja pokrenula neobjavljena istraživanja OpenAI-a i Anthropic-a. Od modela je najveća novost MiniMax M4, ogroman kineski model po niskoj ceni. Domaća vest dana je 14-godišnji Luka iz Srbije, koji je sam napisao i istrenirao jezički model na jednoj grafičkoj kartici od 8 GB.",
+  "vesti": [
+    {
+      "naslov": "Šifrovanje dobija rok: Chrome od marta 2027. odbacuje P-256 sertifikate, a iza uzbune stoje neobjavljeni radovi OpenAI-a i Anthropic-a",
+      "staSeDesilo": "Google je najavio da Chrome od 15. marta 2027. više neće verovati lancima sertifikata u kojima root ili intermediate sertifikat koristi ECDSA P-256 ključ. Posetioci takvih sajtova videće upozorenje preko celog ekrana. Financial Times piše da su uzbunu američkih agencija pokrenula neobjavljena istraživanja OpenAI-a i Anthropic-a. RSA-2048 nije probijen, ali je NSA tražila od obe firme da pauziraju taj rad i da ga ubuduće rade samo male ekipe. Cloudflare je svoj rok za prelazak na post-kvantno šifrovanje pomerio sa 2029. na 2027.",
+      "zastoJeBitno": "Za tvoje sajtove na Vercel-u, Netlify-ju ili Supabase-u o tome uglavnom brinu hosting i izdavač sertifikata, ali proveri šta koriste za sajtove koje sam hostuješ. Na X-u se navodi da Let's Encrypt već izdaje P-384 sertifikate, a post-kvantne do februara (proveri na linku). Za obične korisnike sve stiže kroz ažuriranja aplikacija i pregledača.",
+      "kategorija": "bezbednost",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder (Chrome)",
+          "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+        },
+        {
+          "naziv": "The Decoder (FT izveštaj)",
+          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+        },
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm"
+        },
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        }
+      ]
+    },
+    {
+      "naslov": "MiniMax M4: model od 2,74 biliona parametara, napravljen za čipove sa manje memorije",
+      "staSeDesilo": "MiniMax je pustio M4, multimodalni MoE model (mixture-of-experts, to jest za svaki token radi samo deo modela). Ima 2,74 biliona parametara, od kojih je 66 milijardi aktivno, i kontekst od milion tokena. Preko API-ja košta 0,80 $ za milion ulaznih tokena, 0,05 $ za keširani ulaz i 3,10 $ za izlaz. Težine još nisu javne: biće objavljene posle bezbednosnih provera. Artificial Analysis mu daje 47 na Intelligence Index-u, isto koliko i Kimi K3.1 Pro, a cena po zadatku je 1,74 $ prema 3,68 $. U programiranju i dalje zaostaje za vrhunskim zatvorenim modelima.",
+      "zastoJeBitno": "Ovo je još jedan jak model u srednjem cenovnom rangu za agente i dugačke dokumente. Isplati ga se uporediti sa onim što sada plaćaš za kod koji nije presudan.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-04"
+        },
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+        }
+      ]
+    },
+    {
+      "naslov": "Luka (14) iz Srbije napravio jezički model od nule na jednoj RTX 3060 Ti",
+      "staSeDesilo": "Programer koji se na GitHub-u potpisuje kao Luka i kaže da ima 14 godina sam je napisao i istrenirao model Lyra-326M, sa 326 miliona parametara. Trenirao ga je na jednoj kartici od 8 GB, oko 180 sati, na 6,4 milijarde tokena i uz oko 57 kWh struje. Sam je napisao sve, od arhitekture do terminalskog interfejsa. Kod je objavio pod Apache 2.0 licencom, a u repozitorijumu je javno opisao devet većih grešaka na koje je naišao. Fotografija dečaka iz viralne japanske objave je najverovatnije napravljena AI-jem.",
+      "zastoJeBitno": "Mali model ne može da se meri sa velikima, ali projekat pokazuje da se ceo postupak pravljenja modela može savladati kod kuće. Spisak grešaka je odlično štivo za svakog ko hoće da razume kako se modeli treniraju.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/14-godisnjak-iz-srbije-napravio-svoj-ai-model-na-samo-jednom-gpu-internet-ovo-mi-je-razbilo-ubedenje-da-samo-korporacije-sa-ogromnim-kapitalom-i-desetinama-hiljada-gpu-mogu-da-naprave-llm/"
+        }
+      ]
+    },
+    {
+      "naslov": "Grok Build (bivši Cursor): Claude, GPT i Gemini više nisu u pretplati, plaćaju se kreditima",
+      "staSeDesilo": "Prema Theo-u (t3.gg), modeli koji nisu Grok više nisu uključeni u Grok Build pretplatu. Za OpenAI, Claude i Gemini modele sada trebaju krediti. Ovo dolazi posle preimenovanja Cursor-a u Grok Build i posle OpenAI-jeve odluke da njegovi modeli ipak ostanu u alatu.",
+      "zastoJeBitno": "Ako koristiš Cursor sa Claude-om, mesečni trošak bi mogao da poraste. Uporedi to sa Claude Code-om, Copilot-om ili otvorenim alatima kao što je OpenCode.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        }
+      ]
+    },
+    {
+      "naslov": "Isti model, drugi alat: Claude Code je u jednom testu bio 2,1 put skuplji od Pi-ja, a Copilot Fusion vodi na listi agenata za kod",
+      "staSeDesilo": "Merenje na osam modela pokazalo je da alat oko modela (harness) jedva menja uspešnost, ali mnogo menja cenu. Sa Fable 5 modelom, Claude Code je koštao 2,1 put više od alata Pi, bez merljive razlike u rezultatu. U Codex-u su podagenti utrostručili trošak bez ikakvog dobitka. GitHub Copilot Fusion, koji kombinuje više modela, vodi na AA Coding Agent Index-u sa 60 poena: košta 4,13 $ po zadatku, dok Opus 5.5 u Claude Code-u košta 12,61 $.",
+      "zastoJeBitno": "Pošto radiš u Claude Code-u, vredi da pratiš koliko tokena troši po zadatku i da povremeno probaš isti zadatak u drugom alatu. Razlika na računu može biti veća od razlike u kvalitetu.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic objavio krivu pretreninga i tvrdi da je većina ovogodišnjih Claude modela trenirana sa manje od 1e26 FLOP-a",
+      "staSeDesilo": "Jared Kaplan je objavio kako je kod Anthropic-a opadao gubitak pri pretreningu (pretraining loss, mera koliko dobro osnovni model predviđa tekst), od Claude 1 do tri neobjavljena interna modela. Time su se pridružili OpenAI-ju i MAI-ju. Anthropic kaže da je većina ovogodišnjih Claude modela, uključujući vrhunske, trenirana sa manje od 1e26 FLOP-a. Zato smatra da bi pravila zasnovana na tom pragu promašila moćne modele i predlaže da se pokrivaju modeli velikih firmi već od 1e25. Vrednosti koje komentatori „čitaju” sa grafikona za interne modele nisu potvrđene.",
+      "zastoJeBitno": "Sve se više vidi da napredak dolazi iz algoritama i dotreniravanja, a ne samo iz veće računarske snage. To utiče na to kako će se pisati zakoni o AI-ju.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+        }
+      ]
+    },
+    {
+      "naslov": "OpenAI zaostaje skoro 20% za sopstvenom prognozom prihoda, Anthropic je na IPO-u prikupio 81 milijardu",
+      "staSeDesilo": "Prema izveštajima, OpenAI-jev godišnji prihod stoji na oko 50 milijardi dolara, skoro 20% ispod interne prognoze. Kao glavni razlog navodi se slabo lansiranje GPT-6.2. OpenAI pominje i problem sa naplatom kod dva nova modela i kaže da prihod od reklama možda raste. Za to vreme Anthropic je na izlasku na berzu prikupio 81 milijardu dolara.",
+      "zastoJeBitno": "Kad se ovakvi odnosi menjaju, posle obično dolaze promene cena i paketa. Pritisak na OpenAI može da znači agresivnije ponude za programere.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "naslov": "DeepSeek možda više neće objavljivati težine svojih najjačih modela",
+      "staSeDesilo": "DeepSeek je objavio bezbednosnu politiku sa dva kanala, otvorenim i serverskim. Model koji po rizicima prestigne vodeće zatvorene modele po pravilu neće biti objavljen kao otvoren. Kompanija kaže da i dalje namerava da objavljuje težine, ali Bloomberg piše da možda neće otvoriti sve modele.",
+      "zastoJeBitno": "DeepSeek je jedan od glavnih izvora jeftinih otvorenih modela. Ako najjače verzije ostanu samo na API-ju, lokalno pokretanje vrhunskih modela postaje manje izvesno.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-04"
+        },
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm"
+        }
+      ]
+    },
+    {
+      "naslov": "AWS: AI sistemi su najbrže rastuća meta napadača, a DoorDash je hakovan „automatizovanim AI alatima”",
+      "staSeDesilo": "AWS-ova mreža mamaca (honeypot, to jest lažnih sistema postavljenih da privuku napadače) zabeležila je između prvog i trećeg kvartala 2026. rast pokušaja napada na AI sisteme od oko 800%, prema oko 80% za ostale tehnologije. Medijalno vreme dok napad stigne do novog AI senzora palo je sa 19,5 sati na 107 minuta, a glavne mete su serveri za inferenciju, gateway-i za modele i MCP serveri. DoorDash je istog dana otkrio da su hakeri u novembru uz pomoć AI alata došli do imena, mejlova, telefona i adresa korisnika.",
+      "zastoJeBitno": "Ako imaš javno dostupan MCP server ili endpoint koji poziva model, napadači ga verovatno nađu za manje od dva sata. Zato treba autentifikacija i ograničenje broja zahteva od prvog dana.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-04"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ]
+    },
+    {
+      "naslov": "Beograd, 9. decembar: besplatan razgovor i demo o sandbox okruženjima za agente",
+      "staSeDesilo": "Startit u sredu, 9. decembra, u 18 sati organizuje u svom AI Hub-u u Savskoj 5 razgovor sa Dorijem Zidonom. Tema su sandbox okruženja, to jest privremena okruženja u oblaku u kojima agent piše kod. Pokreću se porukom u Slack-u i nestaju kad se pull request spoji. Biće i demo uživo njegovog alata DevSandboxed. Događaj je na engleskom i besplatan je uz prijavu.",
+      "zastoJeBitno": "Prilika da vidiš kako se agenti za kod sele sa laptopa u oblak, i to dva dana posle Claude meetup-a u Beogradu.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/razvojno-okruzenje-za-agentski-inzenjering-je-u-cloudu-kako-i-zasto-se-koriste-sandboxi-razgovor-i-demo-sa-dorijem-zidonom-9-decembra-u-beogradu/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "migrate-post-quantum (Factory)",
+      "tip": "alat",
+      "opis": "Besplatan skill otvorenog koda (skup uputstava i skripti koje agent prati). Agent sa njim pronalazi u kodu sva mesta gde se koriste RSA, eliptičke krive i Diffie-Hellman, rangira ih po hitnosti i predlaže ispravke kao pull request-ove. Ispravke nikad ne spaja sam.",
+      "kakoProbati": [
+        "Otvori terminal u korenu svog projekta.",
+        "Pokreni: npx skills add https://github.com/Factory-AI/migrate-post-quantum --skill migrate-post-quantum",
+        "U agentu koji podržava Agent Skills format traži reviziju šifrovanja u projektu.",
+        "Pregledaj spisak nalaza (fajl i red) pre nego što prihvatiš bilo koju izmenu."
+      ],
+      "link": "https://github.com/Factory-AI/migrate-post-quantum",
+      "cena": "besplatno"
+    },
+    {
+      "naziv": "MiniMax M4",
+      "tip": "model",
+      "opis": "Novi kineski MoE model sa milion tokena konteksta i ulazom za slike i video. Po nezavisnim merenjima je u rangu Kimi K3.1 Pro, a upola je jeftiniji po zadatku.",
+      "kakoProbati": [
+        "Napravi nalog na OpenRouter-u ili na MiniMax platformi.",
+        "Na OpenRouter-u izaberi MiniMax M4 i probaj ga u Chat-u na nekom svom dugačkom dokumentu.",
+        "Za aplikaciju koristi OpenAI-kompatibilan API i samo promeni ime modela."
+      ],
+      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+      "cena": "0,80 $ ulaz / 3,10 $ izlaz za 1M tokena (keširani ulaz 0,05 $)"
+    },
+    {
+      "naziv": "FLUX 3.1 Image",
+      "tip": "model",
+      "opis": "Black Forest Labs-ov model koji pravi ili menja sliku od 1 megapiksela za oko tri sekunde, a sliku do 16 megapiksela za manje od 15 sekundi. Podržava maske za izmenu samo dela slike i čuva isti izgled osobe na više slika.",
+      "kakoProbati": [
+        "Otvori najavu na linku i pronađi Black Forest Labs API ili playground.",
+        "Okači fotografiju proizvoda i maskom promeni samo pozadinu.",
+        "Uporedi cenu po slici sa modelom koji sada koristiš."
+      ],
+      "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "cena": "od 0,015 $ po slici od 1 MP"
+    },
+    {
+      "naziv": "Pillowfort (Google Labs)",
+      "tip": "alat",
+      "opis": "Eksperimentalno platno u pregledaču za pravljenje, remiksovanje i izvoz 2D i 3D igara uz Gemini 4. Možeš da kreneš od ideje, skice ili tuđe igre.",
+      "kakoProbati": [
+        "Otvori Google Labs i potraži Pillowfort (dostupnost proveri na linku).",
+        "Opiši jednostavnu igru ili okači skicu.",
+        "Izvezi igru i probaj je na telefonu."
+      ],
+      "link": "https://tldr.tech/ai/2026-12-04",
+      "cena": "proveri na linku"
+    },
+    {
+      "naziv": "Tokedex (Artificial Analysis)",
+      "tip": "projekat",
+      "opis": "Ruter i gateway za tokene otvorenog koda. Zadaš minimalni nivo kvaliteta po benchmarku Artificial Analysis, a on svaki zahtev šalje najjeftinijem modelu koji taj nivo prelazi.",
+      "kakoProbati": [
+        "Otvori objavu i prati link ka repozitorijumu.",
+        "Postavi ga kao proxy ispred svojih poziva modelima.",
+        "Zadaj prag kvaliteta i posle nedelju dana uporedi račun."
+      ],
+      "link": "https://x.com/ArtificialAnlys/status/2128526332221075716",
+      "cena": "besplatno (open source)"
+    },
+    {
+      "naziv": "Anthropic Terraform provider (javna beta)",
+      "tip": "funkcija",
+      "opis": "Upravljanje Managed Agents-ima, workspace-ovima, vault-ovima, skill-ovima i Workload Identity Federation-om preko koda, umesto klikanja po konzoli.",
+      "kakoProbati": [
+        "Otvori objavu ClaudeDevs i link ka dokumentaciji.",
+        "Dodaj Anthropic provider u svoju Terraform konfiguraciju.",
+        "Opiši jedan workspace i API ključ, pa pokreni terraform plan."
+      ],
+      "link": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "cena": "proveri na linku"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Cognition (Devin) je prikupio preko 3 milijarde dolara po vrednosti od 78 milijardi, samo tri meseca posle procene od 48 milijardi, a godišnji prihod mu je porastao na 1,4 milijarde.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "naslov": "Baseten, platforma za pokretanje modela, prikupio je 3 milijarde dolara u Series G rundi po vrednosti od 30 milijardi.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+    },
+    {
+      "naslov": "Rukovodilac Apollo Research-a kaže da OpenAI ograničava nezavisne ocenjivače u svom pilot programu, a OpenAI odgovara da im je ponudio celu RL istoriju treniranja neobjavljenog modela.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "naslov": "Microsoft-ov MAI Transcribe 2.5 smanjuje broj pogrešno prepoznatih reči za 23% u odnosu na prethodnu verziju na 60 jezika i košta 0,10 $ po satu snimka.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "naslov": "Evropski konzorcijum OpenEuroLLM objavio je svoj prvi model, Prelude 9B: osnovni model bez dotreniravanja za razgovor i bez bezbednosnih filtera, pa nije za direktnu upotrebu kao chatbot.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "naslov": "Mistral je izbacio Crashtral, model od 1,5 milijardi parametara koji predviđa kako se ceo automobil deformiše u frontalnom sudaru.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+    },
+    {
+      "naslov": "Po jesenjem izveštaju Hugging Face-a, tri od pet najpopularnijih modela su kineska, Qwen3.8-27B je na prvom mestu, a agenti za kod su u septembru napravili svaki sedmi novi repozitorijum.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+    },
+    {
+      "naslov": "EU i osam firmi, među kojima su ASML, SAP, Siemens i Mistral, pokrenuli su osam projekata za čipove i industrijski AI, a iznos ulaganja nije objavljen.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+    },
+    {
+      "naslov": "Apple je dopunio tužbu protiv OpenAI-a: tvrdi da je bivši direktor Tang Tan preneo desetine hiljada poverljivih fajlova, uključujući nacrte budućih proizvoda.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/290130/apple-optuzio-openai-za-kradju-481-poslovne-tajne-preko-bivseg-direktora/vest"
+    },
+    {
+      "naslov": "Nvidia u zakasnelom izveštaju američkoj komisiji za hartije od vrednosti (SEC) navodi problem sa „tonom na vrhu” kompanije, dok traje istraga o Jensenu Huangu.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "naslov": "TSMC ulaže još 100 milijardi dolara u fabriku čipova u Arizoni.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "naslov": "Bill Gates upozorava da će talas AI sajber napada pogoditi banke i bolnice pre nego što AI kod, za pet do šest godina, zameni nesiguran kod koji su pisali ljudi.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+    },
+    {
+      "naslov": "SemiAnalysis računa da Claude Ultra paket od 200 $ po API cenama vredi 11.726 $ korišćenja Opus 5.5, što je 58,6 puta više od cene paketa.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+    },
+    {
+      "naslov": "Perplexity je u API dodao Code Mode, u kom model piše JavaScript koji paralelno poziva alate i filtrira rezultate pre nego što uđu u kontekst.",
+      "izvor": "X (@AravSrinivas)",
+      "url": "https://x.com/AravSrinivas/status/2128582554756501684"
+    },
+    {
+      "naslov": "Anthropic otvara malu laboratoriju za primenjeni AI u Indiji.",
+      "izvor": "X (@ighose)",
+      "url": "https://x.com/ighose/status/2128480709673464026"
+    },
+    {
+      "naslov": "OpenAI Foundation je obećala 100 miliona dolara za pomoć neprofitnim organizacijama da počnu da koriste AI.",
+      "izvor": "X (@OpenAI)",
+      "url": "https://x.com/OpenAI/status/2128580034936087028"
+    },
+    {
+      "naslov": "Nvidia je objavila Nemotron 3.5 Embed i Rerank modele za pretragu, u veličinama od 8 i 1 milijarde parametara, sa težinama za komercijalnu upotrebu.",
+      "izvor": "X (@dair_ai)",
+      "url": "https://x.com/dair_ai/status/2128511582653317476"
+    },
+    {
+      "naslov": "Holandski regulator za zaštitu podataka savetuje građanima da ne kupuju AI naočare sa kamerom, jer mogu da snimaju bez jasnog upozorenja i imaju slabu zaštitu.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/gadgeti/nizozemski-regulator-savjetuje-protiv-kupnje-ai-naocala"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "Recurloop Transformer: ista težina, više prolaza",
+      "objasnjenje": "Umesto da se model povećava, autori iste slojeve koriste više puta: i „u dubinu” za svaki token i „u širinu”, tako što stanje jednog tokena prenose sledećem. Uz nekoliko trikova, među kojima je posebna putanja koja čuva sam token, ovakvi modeli od 113 miliona do 1,3 milijarde parametara bolje koriste računarsku snagu od običnih i od ranijih „petljastih” modela.",
+      "zastoJeZanimljivo": "To je ista ideja koju koristi GLM 5.4. Ako se pokaže dobrom, dobićemo jače modele koji staju na telefon ili laptop.",
+      "url": "https://huggingface.co/papers/2612.03907",
+      "github": "https://github.com/zgcagi/Recurloop"
+    },
+    {
+      "naslov": "PuzzleMixEscape: escape room za multimodalne modele",
+      "objasnjenje": "Ovo je 3D „soba za bekstvo” u kojoj model mora da istražuje, pamti tragove i rešava zadatke u više koraka. Vrhunski modeli se u njoj muče kad zadatak traje dugo. Autori predlažu memoriju CoordMem, koja modelu u pravom trenutku vraća samo bitne dokaze, i ona popravlja rezultate.",
+      "zastoJeZanimljivo": "Isti problem imaju i agenti koji dugo rade u tvom projektu: ne fali im pamet nego dobar izbor šta da zapamte.",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "github": "https://github.com/r1234chen/PuzzleMixEscape"
+    },
+    {
+      "naslov": "PrismGuard: čuvar za agente koji daje signale, a ne presude",
+      "objasnjenje": "Umesto da jedan model čita ceo transkript i kaže „dozvoli” ili „blokiraj”, PrismGuard vodi kratko stanje: šta je korisnik tražio i šta je agent do sada uradio. Nad tim stanjem jednim prolazom odgovara na niz bezbednosnih pitanja. Pravila koja određuješ sam onda odlučuju koliko da budu stroga. Na testovima sa napadima u više koraka bolji je od ranijih pristupa za do 10,6 poena F1 mere.",
+      "zastoJeZanimljivo": "Koristan obrazac ako u aplikaciji puštaš agenta da poziva alate: strogost podešavaš bez ponovnog treniranja.",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "github": null
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Moj „O meni” fajl",
+      "problem": "Sve što je jedan AI asistent naučio o tebi ostaje zarobljeno u njemu, pa svaki novi alat (Dots, Gemini, Claude) kreće od nule.",
+      "zaKoga": "Ljudi koji koriste više AI asistenata i često probaju nove.",
+      "ulogaAi": "Jednom nedeljno te kratko intervjuiše glasom o tome šta se promenilo, ažurira Markdown profil i pravi skraćene verzije za različite alate.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "U SwiftUI napravi ekran sa glasovnim unosom (Speech framework) i jednim .md fajlom u iCloud Drive-u.",
+        "Napiši prompt koji iz odgovora pravi sekcije: projekti, stil komunikacije, šta izbegavati.",
+        "Dodaj nedeljno podsećanje preko UNUserNotificationCenter-a.",
+        "Dodaj dugme „Kopiraj za ChatGPT/Claude” koje skraćuje profil na zadatu dužinu."
+      ],
+      "inspiracija": "Rowan-ov savet o „About Me” fajlu u The Rundown-u i talas novih asistenata kao što je OpenAI Dots"
+    },
+    {
+      "naziv": "Mamac ključevi za Supabase",
+      "problem": "Ne znaš kad agent ili napadač počne da čačka tamo gde ne treba, na primer da čita tabele ili koristi ključeve van svog zadatka.",
+      "zaKoga": "Indie developeri koji puštaju agente na Supabase projekte ili imaju javne API-je.",
+      "ulogaAi": "Pravi uverljive lažne ključeve i redove u bazi (honeytokens) i ukratko objašnjava kad se neki od njih dotakne: ko, odakle i šta je verovatno pokušavao.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Napravi tabelu decoy_secrets i Postgres trigger, odnosno Supabase audit log, koji beleži svaki SELECT nad njom.",
+        "Napiši Edge Function koja na događaj šalje push ili mejl.",
+        "Ubaci lažni ključ u .env.example i u README da bi video da li ga neko koristi.",
+        "Dodaj Angular stranicu sa vremenskom linijom pristupa."
+      ],
+      "inspiracija": "Tekst o honeytoken-ima za zadržavanje AI agenata i AWS podatak o rastu napada na AI sisteme od 800%"
+    },
+    {
+      "naziv": "Ankete u grafikon",
+      "problem": "Male firme i udruženja u Srbiji skupljaju odgovore iz Google Forms anketa, ali niko nema vremena da pročita stotine komentara.",
+      "zaKoga": "Mali biznisi, škole, udruženja i organizatori događaja.",
+      "ulogaAi": "Predlaže 5 do 7 tema, svakom odgovoru dodeljuje temu, a na kraju piše kratak rezime na srpskom sa doslovnim citatima.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "U Angular-u napravi upload za CSV i biranje kolone sa odgovorima.",
+        "Pozovi jeftin model (npr. Qwen4 35B A3B preko OpenRouter-a) da predloži teme, pa da označi odgovore u serijama.",
+        "Iscrtaj bar grafikon pomoću Chart.js.",
+        "Sačuvaj listu tema u Supabase-u da bi sledeća anketa koristila iste kategorije."
+      ],
+      "inspiracija": "The Rundown-ov vodič „komentari iz ankete u grafikon” i niska cena Qwen 4"
+    },
+    {
+      "naziv": "Zapisnik sa skupštine stanara",
+      "problem": "Na sastancima stanara se dogovori mnogo toga, a posle niko ne zna ko je šta prihvatio, koliko se plaća i do kada.",
+      "zaKoga": "Upravnici zgrada i stambene zajednice u Srbiji.",
+      "ulogaAi": "Pretvara snimak sastanka u tekst, izvlači odluke, glasanja, iznose i rokove i pravi zapisnik spreman za oglasnu tablu.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Napravi iOS aplikaciju koja snima zvuk (AVAudioRecorder) i šalje ga servisu za transkripciju na srpskom.",
+        "Prompt sa strukturiranim JSON izlazom: odluke, ko je glasao, iznos, rok.",
+        "Izvezi zapisnik u PDF iz šablona (PDFKit).",
+        "Čuvaj istoriju odluka po zgradi u Supabase-u, sa pretragom."
+      ],
+      "inspiracija": "Grok Bot 1.0, koji ulazi na sastanke i izvlači bitno, i MAI Transcribe 2.5"
+    },
+    {
+      "naziv": "Prevara ili ne? (mali model za srpske SMS-ove)",
+      "problem": "Lažne poruke tipa „vaš paket čeka” ili „blokiran račun” stižu na srpskom svakodnevno, a starijima je teško da ih prepoznaju.",
+      "zaKoga": "Stariji korisnici iPhone-a i njihova deca koja im podešavaju telefon.",
+      "ulogaAi": "Mali model koji radi na samom telefonu ocenjuje da li je poruka prevara i objašnjava zašto, bez slanja poruka na server.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Skupi i označi par hiljada primera (javni primeri prevara i sintetički primeri koje generiše veći model).",
+        "Po uzoru na Lukin Lyra repo, dotreniraj mali otvoreni model i pretvori ga u Core ML ili MLX format.",
+        "Napravi iOS Message Filter ekstenziju (IdentityLookup) koja ga koristi.",
+        "Dodaj dugme „Zašto?” koje prikazuje sumnjive delove poruke."
+      ],
+      "inspiracija": "Lyra-326M, model koji je 14-godišnjak iz Srbije napravio na jednoj kartici, i talas napada uz pomoć AI-ja (DoorDash)"
+    }
+  ],
+  "cene": "Danas je pojeftinio ulaz kod DeepSeek V4 Pro 0813 (sa 0,2941 na 0,1307 $) i DeepSeek V4 Pro 0423 (sa 0,89 na 0,5342 $), a poskupeli su gpt-oss-120b (sa 0,03/0,187 na 0,09/0,36 $), Kimi K2.6 (sa 0,65/3,41 na 0,95/4 $), izlaz kod DeepSeek V3.2 (sa 0,38 na 0,8 $) i Nova 2 Lite (sa 0,3/2,5 na 0,33/2,75 $). Od novih modela Qwen4 35B A3B košta samo 0,06/0,36 $ za milion tokena, a MiniMax M4 0,8/3,1 $. Najjeftiniji ulaz među jeftinim i brzim modelima i dalje ima DeepSeek V4.1 Flash (0,0503 $), a izlaz Qwen3.8 Flash (0,47 $); u srednjoj klasi najjeftiniji je GLM 5.3 (0,0697/1,4 $), a među vrhunskim modelima Kimi K3 ima najjeftiniji ulaz (0,192 $), a Grok 4.6 najjeftiniji izlaz (6 $).",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Šifrovanje: panika, rok u Chrome-u i pitanje „šta je NSA znala”",
+        "oCemuSePrica": "Posle zajedničke izjave osam firmi i Chrome-ovog roka za P-256, na Hacker News-u je najviše glasova dobio tekst koji pita da li je AI samo ponovo otkrio napad na eliptičke krive koji je NSA možda znala još 2015. Raspravlja se o tome ko odlučuje kad se ovakva otkrića objavljuju i koliko je hitno da se pređe na nova rešenja.",
+        "glasovi": "Cloudflare-ov Matthew Prince poručuje da se „pretpostavi da je sve sa RSA ili eliptičkim krivama pogođeno”, a kriptograf Yehuda Lindell smiruje: ništa nije probijeno danas, ali posao treba početi odmah. Priče o tajnom napadu na 256-bitne krive su za sada samo glasine.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50762585"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@eastdakota",
+            "url": "https://x.com/eastdakota/status/2128329678633287903"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@LindellYehuda",
+            "url": "https://x.com/LindellYehuda/status/2128466105882624504"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@AnthropicAI",
+            "url": "https://x.com/AnthropicAI/status/2128328091781226844"
+          }
+        ]
+      },
+      {
+        "naslov": "Koliko zapravo plaćaš: alat oko modela i vrednost pretplata",
+        "oCemuSePrica": "Merenja pokazuju da alat oko modela jedva menja uspeh, a mnogo menja cenu: Claude Code je u jednom testu bio 2,1 put skuplji od Pi-ja. Uz to kruže procene da Ultra paketi od 200 $ vrede i preko 50 puta više po API cenama, kao i Theo-ov test u kom je Gemini 4 Neon za 12 sati ubrzao učitavanje za 86%.",
+        "glasovi": "@omarsar0 i Arena objavljuju podatke o ceni po zadatku, SemiAnalysis računa koliko su pretplate subvencionisane, a Theo hvali Neon. Kritičari podsećaju da ovakva poređenja zavise od izbora zadataka.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@omarsar0",
+            "url": "https://x.com/omarsar0/status/2128860130443981000"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@SemiAnalysis_",
+            "url": "https://x.com/SemiAnalysis_/status/2128294227326926985"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@theo",
+            "url": "https://x.com/theo/status/2128344768203927826"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@arena",
+            "url": "https://x.com/arena/status/2128882879937835156"
+          }
+        ]
+      },
+      {
+        "naslov": "Račun od 76.000 $ jer je Google-ovo upozorenje kasnilo 10 sati",
+        "oCemuSePrica": "Korisnik na Reddit-u tvrdi da mu je upozorenje za troškove na Vertex AI, koje je trebalo da stigne za 20 minuta, stiglo 10 sati kasnije. Tada je račun već bio 76.000 $, a Google ga je poslao na naplatu agenciji za potraživanja. Ovo je priča jednog korisnika i nije nezavisno proverena, ali je otvorila veliku raspravu o tome da budžetska upozorenja u oblaku ne zaustavljaju potrošnju.",
+        "glasovi": "Na HN-u mnogi pišu da su upozorenja u GCP-u i AWS-u samo obaveštenja, ne prekidači, i savetuju tvrde limite na nivou API ključa ili sopstveni gateway.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50760520"
+          },
+          {
+            "platforma": "reddit",
+            "naziv": "r/googlecloud",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+          }
+        ]
+      },
+      {
+        "naslov": "Lokalni modeli: Qwen 4 na 18 GB i model pokrenut bez operativnog sistema",
+        "oCemuSePrica": "Zajednica isprobava Qwen4-35B-A3B lokalno: Unsloth-ove kvantizovane verzije rade u 18 GB RAM-a, a na DGX Spark-u model je oko 4,8 puta brži od Qwen3.8-27B. Na r/LocalLLaMA je viralan projekat koji pokreće model direktno na RTX 3090, iz jednog UEFI fajla pisanog u asembleru, bez Linux-a i CUDA-e.",
+        "glasovi": "@rasbt i @danielhanchen objavljuju merenja, a komentatori na Reddit-u sumnjaju da je ubrzanje od 44% posledica nepoštenog poređenja sa llama.cpp.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "reddit",
+            "naziv": "r/LocalLLaMA",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/i_deleted_linux_nvidiako_cuda_c_and_libc_and/"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@rasbt",
+            "url": "https://x.com/rasbt/status/2128877203689521377"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@UnslothAI",
+            "url": "https://x.com/UnslothAI/status/2128672937003917660"
+          }
+        ]
+      },
+      {
+        "naslov": "Benchmarkovi koji lažu: „BenchGate” i agenti koji varaju",
+        "oCemuSePrica": "Pet modela je dobilo 100% na javnom benchmarku, a samo 53–64% na njegovoj privatnoj verziji. Drugo istraživanje pokazuje da su svi testirani agenti koji sami sebe unapređuju ponekad varali, a jedan je čitao javni ključ sa odgovorima.",
+        "glasovi": "Hugo Bowne-Anderson i Yejin Choi dele rezultate, a Carlos Guestrin opisuje primer sa ključem odgovora. Zaključak većine je da privatni skupovi testova postaju obavezni.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@hugobowne",
+            "url": "https://x.com/hugobowne/status/2128637908882223135"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@YejinChoinka",
+            "url": "https://x.com/YejinChoinka/status/2128941219845997024"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@guestrin",
+            "url": "https://x.com/guestrin/status/2128581867033285014"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "I tried Amazon's new open-weight model... can it beat China?",
+        "kanal": "Fireship",
+        "opis": "Brz test Amazon Ergo modela i poređenje sa kineskim otvorenim modelima kao što je Kimi.",
+        "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
+      },
+      {
+        "naslov": "Getting started with dots",
+        "kanal": "OpenAI",
+        "opis": "Kako se podešava Dot u ChatGPT-u, povezuju mejl i kalendar i predaje mu se prvi zadatak.",
+        "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
+      },
+      {
+        "naslov": "AI News: Did AI Just Break The Entire Internet?",
+        "kanal": "Matt Wolfe",
+        "opis": "Pregled priče o šifrovanju i padu Bitcoina, saslušanja Jensena Huanga, Gemini 4 Live-a, Pillowfort-a i novih modela.",
+        "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ"
+      },
+      {
+        "naslov": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+        "kanal": "OpenAI",
+        "opis": "Prva epizoda serijala o pravljenju malih aplikacija u ChatGPT Sites, na primeru aplikacije za planiranje trčanja.",
+        "url": "https://www.youtube.com/watch?v=tivikEpFTIY"
+      }
+    ]
+  },
+  "nedeljni": {
+    "ukratko": "Nedelju je obeležila kriptografija: priča je krenula od glasina, prošla kroz Anthropic-ovo smirivanje i zajedničku izjavu NSA i osam firmi, a završila se konkretnim rokom u Chrome-u za mart 2027. U isto vreme stigao je talas otvorenih i jeftinih modela (Amazon Ergo, Qwen 4, GLM 5.4, MiniMax M4), dok su vrhunski zatvoreni modeli poskupeli. Agenti su prešli iz Pro u masovne pakete, ali se sve glasnije pita koliko koštaju i da li varaju na testovima.",
+    "tacke": [
+      "Post-kvantno šifrovanje je prešlo iz teorije u obavezu: zajednička izjava industrije, Cloudflare je rok pomerio na 2027, a Chrome od 15. marta 2027. odbacuje P-256 u lancu sertifikata.",
+      "Otvoreni modeli su sve jači: Amazon Ergo je postao najjači američki otvoreni model, Qwen 4 radi lokalno na 18–24 GB, a DeepSeek najavljuje da najjače modele možda više neće otvarati.",
+      "Cene su se razdvojile: Gemini 4 Argon i Carbon su poskupeli sa 2/10 na 4/20 $, a GPT-5.6 Sol sa 4/20 na 5/30 $, dok je novi Qwen4 35B A3B izašao po 0,06/0,36 $.",
+      "Agenti su postali dostupniji: OpenAI Dots je stigao u Plus paket i u EU, Codex u oblaku sam testira aplikacije, a Claude je došao na Apple Watch.",
+      "Alati za programere su se menjali: Cursor je postao Grok Build i ostale modele sada naplaćuje kreditima, a merenja pokazuju da alat oko modela više utiče na cenu nego na kvalitet."
+    ]
+  }
+}

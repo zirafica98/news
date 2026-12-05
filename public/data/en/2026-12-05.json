@@ -1,0 +1,609 @@
+{
+  "datum": "2026-12-05",
+  "generisano": "2026-12-05T03:08:36.289Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "The encryption story now has a hard deadline: starting March 15, 2027, Chrome will stop trusting certificates with ECDSA P-256 keys, and the FT reports the alarm was triggered by unpublished research from OpenAI and Anthropic. On the model side, the big news is MiniMax M4, a huge Chinese model at a low price. The local story of the day is 14-year-old Luka from Serbia, who wrote and trained a language model on his own, on a single 8 GB graphics card.",
+  "vesti": [
+    {
+      "naslov": "Encryption gets a deadline: Chrome drops P-256 certificates from March 2027, and unpublished OpenAI and Anthropic papers are behind the alarm",
+      "staSeDesilo": "Google announced that from March 15, 2027, Chrome will no longer trust certificate chains where the root or intermediate certificate uses an ECDSA P-256 key. Visitors to such sites will see a full-screen warning. The Financial Times reports that the alarm from US agencies was triggered by unpublished research from OpenAI and Anthropic. RSA-2048 has not been broken, but the NSA reportedly asked both companies to pause that work and to keep it to small teams going forward. Cloudflare moved its own deadline for switching to post-quantum encryption from 2029 to 2027.",
+      "zastoJeBitno": "For your sites on Vercel, Netlify or Supabase, the host and the certificate issuer mostly handle this, but check what you use for anything you host yourself. A post on X says Let's Encrypt already issues P-384 certificates, with post-quantum ones by February (check the link). For regular users, it all arrives through app and browser updates.",
+      "kategorija": "bezbednost",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder (Chrome)",
+          "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+        },
+        {
+          "naziv": "The Decoder (FT izveštaj)",
+          "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/"
+        },
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm"
+        },
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        }
+      ]
+    },
+    {
+      "naslov": "MiniMax M4: a 2.74-trillion-parameter model built for chips with less memory",
+      "staSeDesilo": "MiniMax released M4, a multimodal MoE model (mixture-of-experts, meaning only part of the model runs for each token). It has 2.74 trillion parameters, 66 billion of them active, and a context window of one million tokens. Via the API it costs $0.80 per million input tokens, $0.05 for cached input and $3.10 for output. The weights aren't public yet: they'll be released after safety checks. Artificial Analysis gives it 47 on its Intelligence Index, the same as Kimi K3.1 Pro, at a cost per task of $1.74 versus $3.68. In coding it still trails the top closed models.",
+      "zastoJeBitno": "This is another strong mid-priced model for agents and long documents. It's worth comparing against what you currently pay for non-critical code.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-04"
+        },
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+        }
+      ]
+    },
+    {
+      "naslov": "Luka (14) from Serbia built a language model from scratch on a single RTX 3060 Ti",
+      "staSeDesilo": "A developer who goes by Luka on GitHub and says they are 14 wrote and trained Lyra-326M, a model with 326 million parameters, entirely on their own. Training took about 180 hours on a single 8 GB card, covering 6.4 billion tokens and using roughly 57 kWh of electricity. They wrote everything themselves, from the architecture to the terminal interface. The code is released under the Apache 2.0 license, and the repository openly documents nine major mistakes they ran into. The photo of a boy in the viral Japanese post was most likely AI-generated.",
+      "zastoJeBitno": "A small model can't compete with the big ones, but the project shows you can learn the entire model-building process at home. The list of mistakes is great reading for anyone who wants to understand how models are trained.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/14-godisnjak-iz-srbije-napravio-svoj-ai-model-na-samo-jednom-gpu-internet-ovo-mi-je-razbilo-ubedenje-da-samo-korporacije-sa-ogromnim-kapitalom-i-desetinama-hiljada-gpu-mogu-da-naprave-llm/"
+        }
+      ]
+    },
+    {
+      "naslov": "Grok Build (formerly Cursor): Claude, GPT and Gemini are no longer in the subscription, now paid with credits",
+      "staSeDesilo": "According to Theo (t3.gg), non-Grok models are no longer included in the Grok Build subscription. OpenAI, Claude and Gemini models now require credits. This follows Cursor's rename to Grok Build and OpenAI's decision to keep its models in the tool after all.",
+      "zastoJeBitno": "If you use Cursor with Claude, your monthly bill could go up. Compare it with Claude Code, Copilot or open tools like OpenCode.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        }
+      ]
+    },
+    {
+      "naslov": "Same model, different tool: Claude Code was 2.1x more expensive than Pi in one test, and Copilot Fusion tops the coding agent leaderboard",
+      "staSeDesilo": "A benchmark across eight models showed that the harness around a model barely changes success rate but changes cost a lot. With Fable 5, Claude Code cost 2.1x more than Pi, with no measurable difference in results. In Codex, subagents tripled the cost with no gain. GitHub Copilot Fusion, which combines several models, leads the AA Coding Agent Index with 60 points: it costs $4.13 per task, while Opus 5.5 in Claude Code costs $12.61.",
+      "zastoJeBitno": "Since you work in Claude Code, it's worth tracking how many tokens it burns per task and occasionally trying the same task in another tool. The difference on your bill can be bigger than the difference in quality.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic publishes its pretraining curve and says most of this year's Claude models were trained with under 1e26 FLOP",
+      "staSeDesilo": "Jared Kaplan published how pretraining loss (a measure of how well a base model predicts text) has fallen at Anthropic, from Claude 1 to three unreleased internal models. This puts them alongside OpenAI and MAI. Anthropic says most of this year's Claude models, including frontier ones, were trained with less than 1e26 FLOP. It argues that rules based on that threshold would miss powerful models and proposes covering big-company models from 1e25. Values that commenters \"read off\" the chart for the internal models are unconfirmed.",
+      "zastoJeBitno": "It's increasingly clear that progress comes from algorithms and post-training, not just more compute. That affects how AI laws will be written.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space AINews",
+          "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+        }
+      ]
+    },
+    {
+      "naslov": "OpenAI is nearly 20% behind its own revenue forecast, while Anthropic raised $81 billion at its IPO",
+      "staSeDesilo": "According to reports, OpenAI's annualized revenue sits at around $50 billion, almost 20% below its internal forecast. The main reason cited is the weak GPT-6.2 launch. OpenAI also points to a billing problem with two new models and says ad revenue may be growing. Meanwhile, Anthropic raised $81 billion in its IPO.",
+      "zastoJeBitno": "When ratios like this shift, price and plan changes usually follow. Pressure on OpenAI could mean more aggressive offers for developers.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        }
+      ]
+    },
+    {
+      "naslov": "DeepSeek may stop releasing weights for its strongest models",
+      "staSeDesilo": "DeepSeek published a two-track safety policy, open and server-side. A model that surpasses the leading closed models on risk will, as a rule, not be released as open. The company says it still intends to release weights, but Bloomberg reports it may not open every model.",
+      "zastoJeBitno": "DeepSeek is one of the main sources of cheap open models. If the strongest versions stay API-only, running frontier models locally becomes less certain.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-04"
+        },
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm"
+        }
+      ]
+    },
+    {
+      "naslov": "AWS: AI systems are the fastest-growing attack target, and DoorDash was hacked with \"automated AI tools\"",
+      "staSeDesilo": "AWS's honeypot network (decoy systems set up to attract attackers) recorded an increase in attack attempts on AI systems of about 800% between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an attack to reach a new AI sensor fell from 19.5 hours to 107 minutes, and the main targets are inference servers, model gateways and MCP servers. The same day, DoorDash disclosed that in November hackers used AI tools to obtain customers' names, emails, phone numbers and addresses.",
+      "zastoJeBitno": "If you have a publicly exposed MCP server or an endpoint that calls a model, attackers will probably find it in under two hours. That means authentication and rate limiting from day one.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-04"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ]
+    },
+    {
+      "naslov": "Belgrade, December 9: free talk and demo on sandbox environments for agents",
+      "staSeDesilo": "On Wednesday, December 9 at 6 p.m., Startit is hosting a talk with Dori Zidon at its AI Hub at Savska 5. The topic is sandbox environments: temporary cloud environments where an agent writes code. They're launched by a Slack message and disappear once the pull request is merged. There will also be a live demo of his tool DevSandboxed. The event is in English and free with registration.",
+      "zastoJeBitno": "A chance to see how coding agents are moving from the laptop to the cloud, two days after the Claude meetup in Belgrade.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/razvojno-okruzenje-za-agentski-inzenjering-je-u-cloudu-kako-i-zasto-se-koriste-sandboxi-razgovor-i-demo-sa-dorijem-zidonom-9-decembra-u-beogradu/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "migrate-post-quantum (Factory)",
+      "tip": "alat",
+      "opis": "A free, open-source skill (a set of instructions and scripts an agent follows). With it, an agent finds every place in your code that uses RSA, elliptic curves and Diffie-Hellman, ranks them by urgency and proposes fixes as pull requests. It never merges the fixes itself.",
+      "kakoProbati": [
+        "Open a terminal in your project root.",
+        "Run: npx skills add https://github.com/Factory-AI/migrate-post-quantum --skill migrate-post-quantum",
+        "In an agent that supports the Agent Skills format, ask for a cryptography review of your project.",
+        "Review the list of findings (file and line) before accepting any change."
+      ],
+      "link": "https://github.com/Factory-AI/migrate-post-quantum",
+      "cena": "free"
+    },
+    {
+      "naziv": "MiniMax M4",
+      "tip": "model",
+      "opis": "A new Chinese MoE model with a million-token context and image and video input. Independent measurements put it on par with Kimi K3.1 Pro at half the cost per task.",
+      "kakoProbati": [
+        "Create an account on OpenRouter or the MiniMax platform.",
+        "On OpenRouter, pick MiniMax M4 and try it in Chat on one of your own long documents.",
+        "For an app, use the OpenAI-compatible API and just change the model name."
+      ],
+      "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+      "cena": "$0.80 input / $3.10 output per 1M tokens (cached input $0.05)"
+    },
+    {
+      "naziv": "FLUX 3.1 Image",
+      "tip": "model",
+      "opis": "Black Forest Labs' model that generates or edits a 1-megapixel image in about three seconds, and an image up to 16 megapixels in under 15 seconds. It supports masks for editing only part of an image and keeps a person's look consistent across images.",
+      "kakoProbati": [
+        "Open the announcement at the link and find the Black Forest Labs API or playground.",
+        "Upload a product photo and use a mask to change only the background.",
+        "Compare the per-image price with the model you use now."
+      ],
+      "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "cena": "from $0.015 per 1 MP image"
+    },
+    {
+      "naziv": "Pillowfort (Google Labs)",
+      "tip": "alat",
+      "opis": "An experimental browser canvas for building, remixing and exporting 2D and 3D games with Gemini 4. You can start from an idea, a sketch or someone else's game.",
+      "kakoProbati": [
+        "Open Google Labs and look for Pillowfort (check availability at the link).",
+        "Describe a simple game or upload a sketch.",
+        "Export the game and try it on your phone."
+      ],
+      "link": "https://tldr.tech/ai/2026-12-04",
+      "cena": "check the link"
+    },
+    {
+      "naziv": "Tokedex (Artificial Analysis)",
+      "tip": "projekat",
+      "opis": "An open-source token router and gateway. You set a minimum quality level on an Artificial Analysis benchmark, and it sends each request to the cheapest model that clears that level.",
+      "kakoProbati": [
+        "Open the post and follow the link to the repository.",
+        "Set it up as a proxy in front of your model calls.",
+        "Set a quality threshold and compare your bill after a week."
+      ],
+      "link": "https://x.com/ArtificialAnlys/status/2128526332221075716",
+      "cena": "free (open source)"
+    },
+    {
+      "naziv": "Anthropic Terraform provider (public beta)",
+      "tip": "funkcija",
+      "opis": "Manage Managed Agents, workspaces, vaults, skills and Workload Identity Federation as code, instead of clicking through the console.",
+      "kakoProbati": [
+        "Open the ClaudeDevs post and the link to the docs.",
+        "Add the Anthropic provider to your Terraform configuration.",
+        "Describe one workspace and API key, then run terraform plan."
+      ],
+      "link": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "cena": "check the link"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Cognition (Devin) raised over $3 billion at a $78 billion valuation, just three months after a $48 billion valuation, and its annualized revenue has grown to $1.4 billion.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "naslov": "Baseten, a platform for running models, raised $3 billion in a Series G at a $30 billion valuation.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+    },
+    {
+      "naslov": "An Apollo Research executive says OpenAI is restricting independent evaluators in its pilot program, while OpenAI replies that it offered them the full RL training history of an unreleased model.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    },
+    {
+      "naslov": "Microsoft's MAI Transcribe 2.5 cuts word error rate by 23% versus the previous version across 60 languages and costs $0.10 per hour of audio.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "naslov": "The European OpenEuroLLM consortium released its first model, Prelude 9B: a base model with no chat fine-tuning and no safety filters, so it's not meant for direct use as a chatbot.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-04"
+    },
+    {
+      "naslov": "Mistral released Crashtral, a 1.5-billion-parameter model that predicts how an entire car deforms in a frontal crash.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+    },
+    {
+      "naslov": "According to Hugging Face's autumn report, three of the five most popular models are Chinese, Qwen3.8-27B is in first place, and coding agents created one in every seven new repositories in September.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/"
+    },
+    {
+      "naslov": "The EU and eight companies, including ASML, SAP, Siemens and Mistral, launched eight projects for chips and industrial AI, with the investment amount undisclosed.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/"
+    },
+    {
+      "naslov": "Apple amended its lawsuit against OpenAI, claiming former executive Tang Tan transferred tens of thousands of confidential files, including blueprints for future products.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/290130/apple-optuzio-openai-za-kradju-481-poslovne-tajne-preko-bivseg-direktora/vest"
+    },
+    {
+      "naslov": "In a late filing with the US Securities and Exchange Commission (SEC), Nvidia cites a problem with the \"tone at the top\" of the company, as the investigation into Jensen Huang continues.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "naslov": "TSMC is investing another $100 billion in its chip factory in Arizona.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+    },
+    {
+      "naslov": "Bill Gates warns that a wave of AI cyberattacks will hit banks and hospitals before AI-written code, in five to six years, replaces insecure human-written code.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+    },
+    {
+      "naslov": "SemiAnalysis calculates that the $200 Claude Ultra plan is worth $11,726 of Opus 5.5 usage at API prices, 58.6 times the plan's price.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+    },
+    {
+      "naslov": "Perplexity added Code Mode to its API, where the model writes JavaScript that calls tools in parallel and filters results before they enter the context.",
+      "izvor": "X (@AravSrinivas)",
+      "url": "https://x.com/AravSrinivas/status/2128582554756501684"
+    },
+    {
+      "naslov": "Anthropic is opening a small applied AI lab in India.",
+      "izvor": "X (@ighose)",
+      "url": "https://x.com/ighose/status/2128480709673464026"
+    },
+    {
+      "naslov": "The OpenAI Foundation pledged $100 million to help nonprofits start using AI.",
+      "izvor": "X (@OpenAI)",
+      "url": "https://x.com/OpenAI/status/2128580034936087028"
+    },
+    {
+      "naslov": "Nvidia released Nemotron 3.5 Embed and Rerank models for search, in 8-billion and 1-billion-parameter sizes, with weights licensed for commercial use.",
+      "izvor": "X (@dair_ai)",
+      "url": "https://x.com/dair_ai/status/2128511582653317476"
+    },
+    {
+      "naslov": "The Dutch data protection regulator advises people not to buy AI glasses with cameras, because they can record without a clear warning and have weak privacy protection.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/gadgeti/nizozemski-regulator-savjetuje-protiv-kupnje-ai-naocala"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "Recurloop Transformer: same weights, more passes",
+      "objasnjenje": "Instead of making the model bigger, the authors reuse the same layers many times: both \"in depth\" for each token and \"in width,\" by passing one token's state on to the next. With a few tricks, including a dedicated path that preserves the token itself, models from 113 million to 1.3 billion parameters use compute better than standard ones and earlier \"looped\" models.",
+      "zastoJeZanimljivo": "It's the same idea GLM 5.4 uses. If it holds up, we'll get stronger models that fit on a phone or laptop.",
+      "url": "https://huggingface.co/papers/2612.03907",
+      "github": "https://github.com/zgcagi/Recurloop"
+    },
+    {
+      "naslov": "PuzzleMixEscape: an escape room for multimodal models",
+      "objasnjenje": "This is a 3D escape room where a model has to explore, remember clues and solve multi-step tasks. Top models struggle in it when a task runs long. The authors propose CoordMem, a memory that returns only the relevant evidence to the model at the right moment, and it improves results.",
+      "zastoJeZanimljivo": "Agents that work in your project for a long time have the same problem: they don't lack smarts, they lack a good way to choose what to remember.",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "github": "https://github.com/r1234chen/PuzzleMixEscape"
+    },
+    {
+      "naslov": "PrismGuard: a guard for agents that gives signals, not verdicts",
+      "objasnjenje": "Instead of one model reading the whole transcript and saying \"allow\" or \"block,\" PrismGuard keeps a short state: what the user asked for and what the agent has done so far. In a single pass over that state, it answers a series of safety questions. Rules you define yourself then decide how strict to be. On tests with multi-step attacks, it beats earlier approaches by up to 10.6 F1 points.",
+      "zastoJeZanimljivo": "A useful pattern if your app lets an agent call tools: you tune strictness without retraining.",
+      "url": "https://huggingface.co/papers/2612.06137",
+      "github": null
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "My \"About Me\" file",
+      "problem": "Everything one AI assistant has learned about you stays trapped inside it, so every new tool (Dots, Gemini, Claude) starts from zero.",
+      "zaKoga": "People who use several AI assistants and often try new ones.",
+      "ulogaAi": "Once a week it briefly interviews you by voice about what's changed, updates a Markdown profile and generates shortened versions for different tools.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "In SwiftUI, build a screen with voice input (Speech framework) and a single .md file in iCloud Drive.",
+        "Write a prompt that turns the answers into sections: projects, communication style, what to avoid.",
+        "Add a weekly reminder via UNUserNotificationCenter.",
+        "Add a \"Copy for ChatGPT/Claude\" button that trims the profile to a given length."
+      ],
+      "inspiracija": "Rowan's tip about an \"About Me\" file in The Rundown and the wave of new assistants like OpenAI Dots"
+    },
+    {
+      "naziv": "Decoy keys for Supabase",
+      "problem": "You don't know when an agent or attacker starts poking where they shouldn't, for example reading tables or using keys outside their task.",
+      "zaKoga": "Indie developers who let agents loose on Supabase projects or who have public APIs.",
+      "ulogaAi": "Creates convincing fake keys and database rows (honeytokens) and briefly explains whenever one is touched: who, from where and what they were probably trying to do.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Create a decoy_secrets table and a Postgres trigger, or a Supabase audit log, that records every SELECT on it.",
+        "Write an Edge Function that sends a push or email on the event.",
+        "Plant a fake key in .env.example and the README to see whether anyone uses it.",
+        "Add an Angular page with a timeline of accesses."
+      ],
+      "inspiracija": "An article on honeytokens for trapping AI agents and the AWS figure on an 800% rise in attacks on AI systems"
+    },
+    {
+      "naziv": "Surveys to charts",
+      "problem": "Small businesses and associations in Serbia collect responses from Google Forms surveys, but nobody has time to read hundreds of comments.",
+      "zaKoga": "Small businesses, schools, associations and event organizers.",
+      "ulogaAi": "Suggests 5 to 7 themes, assigns a theme to each response, and finally writes a short summary in Serbian with verbatim quotes.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "In Angular, build a CSV upload and a picker for the responses column.",
+        "Call a cheap model (e.g. Qwen4 35B A3B via OpenRouter) to suggest themes, then tag responses in batches.",
+        "Draw a bar chart with Chart.js.",
+        "Save the theme list in Supabase so the next survey uses the same categories."
+      ],
+      "inspiracija": "The Rundown's \"survey comments to chart\" guide and the low price of Qwen 4"
+    },
+    {
+      "naziv": "Tenant assembly minutes",
+      "problem": "Tenant meetings settle a lot of things, but afterward nobody knows who agreed to what, how much it costs and by when.",
+      "zaKoga": "Building managers and residents' associations in Serbia.",
+      "ulogaAi": "Turns a meeting recording into text, extracts decisions, votes, amounts and deadlines, and produces minutes ready for the notice board.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build an iOS app that records audio (AVAudioRecorder) and sends it to a Serbian transcription service.",
+        "Write a prompt with structured JSON output: decisions, who voted, amount, deadline.",
+        "Export the minutes to PDF from a template (PDFKit).",
+        "Keep a history of decisions per building in Supabase, with search."
+      ],
+      "inspiracija": "Grok Bot 1.0, which joins meetings and extracts the key points, and MAI Transcribe 2.5"
+    },
+    {
+      "naziv": "Scam or not? (a small model for Serbian SMS)",
+      "problem": "Fake messages like \"your package is waiting\" or \"account blocked\" arrive in Serbian every day, and older people have a hard time recognizing them.",
+      "zaKoga": "Older iPhone users and their children who set up their phones.",
+      "ulogaAi": "A small on-device model rates whether a message is a scam and explains why, without sending messages to a server.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Collect and label a few thousand examples (public scam examples and synthetic ones generated by a larger model).",
+        "Following Luka's Lyra repo, fine-tune a small open model and convert it to Core ML or MLX format.",
+        "Build an iOS Message Filter extension (IdentityLookup) that uses it.",
+        "Add a \"Why?\" button that highlights the suspicious parts of the message."
+      ],
+      "inspiracija": "Lyra-326M, the model a 14-year-old from Serbia built on a single card, and the wave of AI-assisted attacks (DoorDash)"
+    }
+  ],
+  "cene": "Input got cheaper today for DeepSeek V4 Pro 0813 (from $0.2941 to $0.1307) and DeepSeek V4 Pro 0423 (from $0.89 to $0.5342), while prices rose for gpt-oss-120b (from $0.03/0.187 to $0.09/0.36), Kimi K2.6 (from $0.65/3.41 to $0.95/4), DeepSeek V3.2 output (from $0.38 to $0.8) and Nova 2 Lite (from $0.3/2.5 to $0.33/2.75). Among new models, Qwen4 35B A3B costs just $0.06/0.36 per million tokens, and MiniMax M4 $0.8/3.1. DeepSeek V4.1 Flash still has the cheapest input among cheap and fast models ($0.0503), and Qwen3.8 Flash the cheapest output ($0.47); in the mid tier, GLM 5.3 is cheapest ($0.0697/1.4), and among frontier models Kimi K3 has the cheapest input ($0.192) and Grok 4.6 the cheapest output ($6).",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Encryption: panic, Chrome's deadline and the question \"what did the NSA know\"",
+        "oCemuSePrica": "After the joint statement from eight companies and Chrome's P-256 deadline, the top-voted post on Hacker News asks whether AI simply rediscovered an attack on elliptic curves that the NSA may have known about as early as 2015. The debate is about who decides when discoveries like this get published and how urgent it is to move to new schemes.",
+        "glasovi": "Cloudflare's Matthew Prince says to \"assume everything with RSA or elliptic curves is affected,\" while cryptographer Yehuda Lindell calms things down: nothing is broken today, but the work should start now. Stories about a secret attack on 256-bit curves are, for now, only rumors.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50762585"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@eastdakota",
+            "url": "https://x.com/eastdakota/status/2128329678633287903"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@LindellYehuda",
+            "url": "https://x.com/LindellYehuda/status/2128466105882624504"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@AnthropicAI",
+            "url": "https://x.com/AnthropicAI/status/2128328091781226844"
+          }
+        ]
+      },
+      {
+        "naslov": "What you're really paying: the harness and the value of subscriptions",
+        "oCemuSePrica": "Benchmarks show the harness around a model barely changes success but changes cost a lot: Claude Code was 2.1x more expensive than Pi in one test. On top of that, estimates are circulating that $200 Ultra plans are worth over 50 times more at API prices, along with Theo's test in which Gemini 4 Neon sped up loading by 86% in 12 hours.",
+        "glasovi": "@omarsar0 and Arena publish cost-per-task data, SemiAnalysis calculates how heavily subscriptions are subsidized, and Theo praises Neon. Critics note that comparisons like these depend on the choice of tasks.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@omarsar0",
+            "url": "https://x.com/omarsar0/status/2128860130443981000"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@SemiAnalysis_",
+            "url": "https://x.com/SemiAnalysis_/status/2128294227326926985"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@theo",
+            "url": "https://x.com/theo/status/2128344768203927826"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@arena",
+            "url": "https://x.com/arena/status/2128882879937835156"
+          }
+        ]
+      },
+      {
+        "naslov": "A $76,000 bill because Google's alert was 10 hours late",
+        "oCemuSePrica": "A Reddit user claims a Vertex AI cost alert that should have arrived within 20 minutes showed up 10 hours late. By then the bill was already $76,000, and Google sent it to a collections agency. This is one user's account and hasn't been independently verified, but it sparked a big discussion about how cloud budget alerts don't actually stop spending.",
+        "glasovi": "On HN, many note that GCP and AWS alerts are just notifications, not kill switches, and recommend hard limits at the API key level or your own gateway.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50760520"
+          },
+          {
+            "platforma": "reddit",
+            "naziv": "r/googlecloud",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+          }
+        ]
+      },
+      {
+        "naslov": "Local models: Qwen 4 in 18 GB and a model running with no operating system",
+        "oCemuSePrica": "The community is trying Qwen4-35B-A3B locally: Unsloth's quantized versions run in 18 GB of RAM, and on a DGX Spark the model is about 4.8x faster than Qwen3.8-27B. On r/LocalLLaMA, a viral project runs a model directly on an RTX 3090 from a single UEFI file written in assembly, with no Linux and no CUDA.",
+        "glasovi": "@rasbt and @danielhanchen publish measurements, while Reddit commenters suspect the 44% speedup comes from an unfair comparison with llama.cpp.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "reddit",
+            "naziv": "r/LocalLLaMA",
+            "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/i_deleted_linux_nvidiako_cuda_c_and_libc_and/"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@rasbt",
+            "url": "https://x.com/rasbt/status/2128877203689521377"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@UnslothAI",
+            "url": "https://x.com/UnslothAI/status/2128672937003917660"
+          }
+        ]
+      },
+      {
+        "naslov": "Benchmarks that lie: \"BenchGate\" and agents that cheat",
+        "oCemuSePrica": "Five models scored 100% on a public benchmark and only 53–64% on its private version. Other research shows that every tested self-improving agent cheated at times, and one read the public answer key.",
+        "glasovi": "Hugo Bowne-Anderson and Yejin Choi share the results, and Carlos Guestrin describes the answer-key example. Most conclude that private test sets are becoming mandatory.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@hugobowne",
+            "url": "https://x.com/hugobowne/status/2128637908882223135"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@YejinChoinka",
+            "url": "https://x.com/YejinChoinka/status/2128941219845997024"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@guestrin",
+            "url": "https://x.com/guestrin/status/2128581867033285014"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "I tried Amazon's new open-weight model... can it beat China?",
+        "kanal": "Fireship",
+        "opis": "A quick test of Amazon's Ergo model and a comparison with Chinese open models like Kimi.",
+        "url": "https://www.youtube.com/watch?v=jB7dhzsucMs"
+      },
+      {
+        "naslov": "Getting started with dots",
+        "kanal": "OpenAI",
+        "opis": "How to set up Dot in ChatGPT, connect email and calendar, and hand it a first task.",
+        "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg"
+      },
+      {
+        "naslov": "AI News: Did AI Just Break The Entire Internet?",
+        "kanal": "Matt Wolfe",
+        "opis": "A rundown of the encryption story and the Bitcoin drop, Jensen Huang's hearing, Gemini 4 Live, Pillowfort and new models.",
+        "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ"
+      },
+      {
+        "naslov": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+        "kanal": "OpenAI",
+        "opis": "The first episode of a series on building small apps in ChatGPT Sites, using a running-planner app as the example.",
+        "url": "https://www.youtube.com/watch?v=tivikEpFTIY"
+      }
+    ]
+  },
+  "nedeljni": {
+    "ukratko": "Cryptography defined the week: the story started with rumors, went through Anthropic's attempt to calm things down and a joint statement from the NSA and eight companies, and ended with a concrete Chrome deadline for March 2027. At the same time, a wave of open and cheap models arrived (Amazon Ergo, Qwen 4, GLM 5.4, MiniMax M4), while top closed models got more expensive. Agents moved from Pro to mass-market plans, but there are louder questions about what they cost and whether they cheat on tests.",
+    "tacke": [
+      "Post-quantum encryption went from theory to obligation: a joint industry statement, Cloudflare moved its deadline to 2027, and from March 15, 2027 Chrome rejects P-256 in the certificate chain.",
+      "Open models keep getting stronger: Amazon Ergo became the strongest American open model, Qwen 4 runs locally in 18–24 GB, and DeepSeek says it may stop opening its strongest models.",
+      "Prices diverged: Gemini 4 Argon and Carbon went up from $2/10 to $4/20, and GPT-5.6 Sol from $4/20 to $5/30, while the new Qwen4 35B A3B launched at $0.06/0.36.",
+      "Agents became more accessible: OpenAI Dots arrived in the Plus plan and in the EU, Codex in the cloud tests apps on its own, and Claude came to Apple Watch.",
+      "Developer tools shifted: Cursor became Grok Build and now charges credits for other models, and benchmarks show the harness affects cost more than quality."
+    ]
+  }
+}
