@@ -1,0 +1,477 @@
+{
+  "datum": "2026-12-06",
+  "generisano": "2026-12-06T03:07:57.472Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "The day's big story was a joint statement from OpenAI and Anthropic: they confirmed their unreleased models found weaknesses in parts of today's cryptography, and that they will move their own systems to post-quantum standards by mid-2027. The UK's AISI reported that GPT-6.2 Astra breaks into a complex simulated network on its own. New research shows a minimalist \"harness\" (the software that runs an agent) beats the labs' official tools at half the cost. If your app still calls Claude Sonnet 4.5, it now returns a 404.",
+  "vesti": [
+    {
+      "naslov": "OpenAI and Anthropic jointly confirm: unreleased models found cryptography weaknesses, move to post-quantum standards by mid-2027",
+      "staSeDesilo": "The two companies published a joint statement. In it, they say their researchers, working separately and testing unreleased models, found weaknesses in the math underlying part of today's internet encryption. They also confirmed they are the \"frontier\" companies the NSA referred to in its December 2 warning. Which algorithms are affected is still unknown, but they say NIST's post-quantum standards are not affected, there is no immediate danger to the public, and this has nothing to do with Anthropic's earlier work on lattice cryptography. The same day, OpenAI researchers Dan Roberts and Mark Chen denied Martin Shkreli's claim that OpenAI reported a proof of P=BQP to US agencies, for which there is no evidence.",
+      "zastoJeBitno": "This is the first concrete deadline from the labs themselves, rather than rumors and vague posts on social media. If you build backends, TLS at your host (Supabase, Vercel, Cloudflare) and libraries with post-quantum support become a 2027 concern, not a distant-future one.",
+      "kategorija": "bezbednost",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "naziv": "Anthropic",
+          "url": "https://anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "naziv": "The Decoder (Shkreli denial)",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        },
+        {
+          "naziv": "Wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        }
+      ]
+    },
+    {
+      "naslov": "UK AISI: GPT-6.2 Astra broke into the hardest simulated network on its own, in all 12 attempts",
+      "staSeDesilo": "The UK's AI Security Institute spent five months building its most demanding simulated network for testing attacks. GPT-6 Astra and GPT-6.2 Astra both cracked it on the first attempt with no human help, and GPT-6.2 Astra succeeded in all 12 attempts. The fastest intrusion took a little over five hours and cost about $50, while the weaker GPT-5.6 Sol never succeeded.",
+      "zastoJeBitno": "An automated attack that costs $50 means even small apps become worthwhile targets. For Supabase projects, RLS policies, secret keys and up-to-date dependencies are no longer optional.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ]
+    },
+    {
+      "naslov": "Freehand: a minimalist harness beat Codex, Claude Code and Gemini CLI in all 11 comparisons",
+      "staSeDesilo": "Researchers from Microsoft and several Chinese universities built Freehand, a harness (the software around a model that feeds it context and executes commands) that gives the model only Bash and lets it manage its own memory. With the top models from OpenAI, Anthropic and Google, it beat those labs' official tools in all 11 comparisons, at roughly half the average cost per task. Smaller models, on the other hand, did better with fixed instructions.",
+      "zastoJeBitno": "The same model can cost twice as much or half as much depending on the tool you run it in. With strong models it pays to prescribe less, while cheap models still benefit from detailed rules. Check the link to see whether the code is public.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude Sonnet 4.5 is retired and the API returns 404; Opus 4.5 shuts down January 22",
+      "staSeDesilo": "On November 30, Anthropic pulled claude-sonnet-4-5 from its platforms, so requests to it now return a 404 not_found_error. They recommend claude-sonnet-5-5 as the replacement. Next up is claude-opus-4-5, which shuts down on January 22, 2027, with claude-opus-5-5 as its replacement. On Amazon Bedrock, Sonnet 4.5 still works as a legacy model.",
+      "zastoJeBitno": "If an old Supabase edge function or iOS app has a hardcoded model ID, it stopped working without any warning in your code. In the Claude Console, go to Usage, then Export, to get a CSV of usage by key and model and see right away what else needs to be switched.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Claude Docs: Model deprecations",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+        },
+        {
+          "naziv": "Neova blog",
+          "url": "https://neo-va.com/blog/claude-sonnet-4-5-retire/"
+        }
+      ]
+    },
+    {
+      "naslov": "Chinese labs are now distilling Gemini 4 because OpenAI and Anthropic locked down their models",
+      "staSeDesilo": "According to The Information, Chinese AI developers are increasingly using Google's Gemini 4 Carbon and Gemini 4 Neon for distillation, meaning training their own models on the outputs of someone else's model. The shift came after OpenAI and Anthropic tightened protections on their latest models.",
+      "zastoJeBitno": "Google may soon introduce stricter limits and account verification for the Gemini API, as the others already have, which could also hit ordinary users who send a lot of requests.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic refuses to give the UK Parliament an unredacted METR report",
+      "staSeDesilo": "Anthropic won't hand over an unredacted version of METR's safety report on accelerating AI development, arguing it contains trade secrets that would benefit competitors. Committee chair Liam Byrne is requesting the report again, this time in confidence, and says the dispute shows new AI safety laws are needed.",
+      "zastoJeBitno": "This is a test of how much governments can actually see of what the labs know about their own models, and the outcome will influence future regulation in Europe too.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        }
+      ]
+    },
+    {
+      "naslov": "YouTube cuts \"fully AI\" songs from subscription payouts and introduces voice-mimicry detection",
+      "staSeDesilo": "Songs generated entirely by AI will no longer receive a share of YouTube Music subscription revenue, so more money goes to human artists. These songs are not deleted and not fully demonetized. A tool is also coming that lets artists who sign up detect AI copies of their voice.",
+      "zastoJeBitno": "Platforms are drawing an ever clearer line between human-made and AI content, as Meta did last week. If you're building an app that generates music or voice, expect earnings on big platforms to be limited.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Datasette Agent",
+      "tip": "alat",
+      "opis": "Simon Willison's AI assistant for analyzing data in a SQLite database: you ask a question in plain language, and it writes the SQL, builds charts with Datasette Charts, and adds annotations to the chart that explain, for example, a gap in the data.",
+      "kakoProbati": [
+        "Open agent.datasette.io and sign in with your GitHub account (sign-in only exists to prevent abuse).",
+        "Pick one of the provided databases and ask something like \"which month has the most records?\".",
+        "Ask it to make a chart, then to add an explanation to it.",
+        "For a local install, see the intro video and the guide at the link."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "cena": "The preview is free with a GitHub login; locally you pay for API calls to the model you choose"
+    },
+    {
+      "naziv": "datasette-llm 0.2a0",
+      "tip": "funkcija",
+      "opis": "The new version adds a `datasette llm` command, so all LLM commands, including setting up API keys, work even when Datasette is installed via Homebrew or `uv tool install` and `llm` isn't on your PATH.",
+      "kakoProbati": [
+        "Install Datasette (e.g. `uv tool install datasette`) and add the Datasette Agent plugin.",
+        "Run `datasette llm keys set openai` and paste your key.",
+        "Run Datasette on your own .db file and try the agent."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "cena": "Free (open source), API calls are paid separately"
+    },
+    {
+      "naziv": "DR Tulu 2 (4B)",
+      "tip": "model",
+      "opis": "Allen AI's open deep-research agent with 4 billion parameters, trained exclusively in simulated search environments. It can search your local document collection over multiple steps.",
+      "kakoProbati": [
+        "Clone github.com/allenai/dr-tulu2.",
+        "From the repo root, run `./drtulu2-client/quickstart_docker.sh`, which spins up a search service with a demo corpus (you need Docker).",
+        "Serve the allenai/DR-Tulu2-4B model via vLLM and call the harness from Python.",
+        "For live web search you need SERPER_API_KEY and JINA_API_KEY."
+      ],
+      "link": "https://github.com/allenai/dr-tulu2",
+      "cena": "Free (Apache-2.0), you need a GPU for vLLM"
+    },
+    {
+      "naziv": "HilbNets (Sakana AI)",
+      "tip": "projekat",
+      "opis": "A geometric deep learning framework in which graph and spatio-temporal networks become special cases. The models are small (from 5,756 to 190,268 parameters) and were tested on traffic prediction.",
+      "kakoProbati": [
+        "Open the article and find the link to the MIT-licensed repo.",
+        "Set up an environment with Python 3.11 and PyTorch 2.2.2.",
+        "Run the example on the METR-LA or PEMS-BAY dataset."
+      ],
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "cena": "Free (MIT)"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "DoorDash confirmed that attackers used AI tools to get hold of customer names, emails and addresses in the US, Canada, Australia and New Zealand; payment data was not compromised.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    },
+    {
+      "naslov": "MiniMax M4 ties Kimi K3.1 Pro in benchmarks as the strongest open Chinese model, at half the cost per task and running on Huawei chips.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    },
+    {
+      "naslov": "At a closed-door congressional hearing, Jensen Huang said \"I don't recall\" 138 times and \"I don't know\" 122 times.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "naslov": "Brazil is demanding that Google pay for fake AI \"doctors\" advertising drugs and advice on YouTube.",
+      "izvor": "Latin American Post",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+    },
+    {
+      "naslov": "Parents from eight US states have filed a class action seeking to remove Gemini from school programs.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/289880/roditelji-u-sad-tuzili-google-zbog-vestacke-inteligencije-u-skolama/vest"
+    },
+    {
+      "naslov": "Traces of an offline mode for Gemini, standalone skills and floating windows were found in the Google app's Android code; none of it has been officially announced yet.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/android/290126/google-sprema-nove-gemini-funkcije-za-android-rad-oflajn-samostalne-vestine-i-chat-oblacici/vest"
+    },
+    {
+      "naslov": "At MWC in March, Qualcomm will unveil a dedicated AI coprocessor for phones and tablets, built to run larger models locally.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/qualcomm-razvija-zaseban-ai-cip-za-mobitele-i-tablete-64938"
+    },
+    {
+      "naslov": "OpenAI's annual revenue has stalled at around $50 billion, and a billing bug further complicated the GPT-6.2 launch.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/biznis/godisnji-prihod-openai-a-stao-na-oko-50-milijardi-dolara-unatoc-novim-modelima-64939"
+    },
+    {
+      "naslov": "The New York Times reports that China-linked hackers used AI tools to break into several US agencies, including the CIA and FBI.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/svet/hakeri-kina-ai-cia-fbi/"
+    },
+    {
+      "naslov": "A California mathematician published a six-page paper that translates Claude's formal Lean proof of the Riemann hypothesis into human-readable text, but without a proof of the key inequality.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/claude-rijesio-chatgpt-sazeo-dokaz-riemannove-hipoteze-za-ljude-64931"
+    },
+    {
+      "naslov": "Unit 42 analyzed Neural Override, a Python Windows trojan controlled via Telegram with an LLM \"autopilot\" for independent steps; its alleged ability to attack SCADA systems is unconfirmed.",
+      "izvor": "Palo Alto Unit 42",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "naslov": "Google's analysis of \"LLM-jacking\" shows stolen API keys can cost a company as much as €100,000 in model usage.",
+      "izvor": "Born's Tech and Windows World",
+      "url": "https://borncity.com/blog/2026/12/06/google-analyse-die-finanziellen-folgen-von-llm-jacking/"
+    },
+    {
+      "naslov": "A paper shows that groups of LLMs talking to each other in a loop start saying the same thing in meaning after 200 to 1,000 rounds, and none of the 13 countermeasures tried reliably prevented it.",
+      "izvor": "arXiv",
+      "url": "https://arxiv.org/abs/2605.17193"
+    },
+    {
+      "naslov": "In his essay \"Against AI-shaming,\" Lawrence Lessig argues it's hypocritical to condemn ordinary people for writing with AI when the powerful have long written with the help of their staff.",
+      "izvor": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+    },
+    {
+      "naslov": "Jaan Tallinn, Skype co-founder and Anthropic investor, told the BBC that humanity could go extinct within the next few years if AI gets out of control.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/svet/skajp-covecanstvo-vestacka-inteligencija/"
+    },
+    {
+      "naslov": "MI6 chief Blaise Metreweli warned that AI, alongside Russia and Iran, is an increasingly serious threat, mainly because of possible attacks on infrastructure and weapons development.",
+      "izvor": "Nedeljnik",
+      "url": "https://www.nedeljnik.rs/sefica-mi6-upozorava-britance-na-nove-rizike-rusija-iran-i-ai-su-sve-ozbiljnije-pretnje/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "DR Tulu 2: a research agent trained in a simulated internet",
+      "objasnjenje": "Instead of paying for real web search thousands of times during training, Allen AI builds a local copy of the relevant pages and automatically generates questions and checks for them. Local search is 233 times faster per attempt, and agents trained in the simulation perform just as well as those trained on the live web. The result is a 4B-parameter model, the strongest among open models of that size.",
+      "zastoJeZanimljivo": "The recipe applies to your own data too: you can build a small \"researcher\" over your own document collection, with no search API costs.",
+      "url": "https://huggingface.co/papers/2612.02821",
+      "github": "https://github.com/allenai/dr-tulu2"
+    },
+    {
+      "naslov": "Rethinking Active Perception with Passive VLMs",
+      "objasnjenje": "Ordinary vision-language models (VLMs), with no extra training, can \"take another look\" on their own: they choose where to move the camera or gaze, gather the evidence they're missing, and decide when they have enough to answer. That brings them close to the scenario where they're handed the ideal viewing angle right away.",
+      "zastoJeZanimljivo": "Useful for camera-based apps: the model can ask the user or a robot for another shot instead of guessing.",
+      "url": "https://huggingface.co/papers/2612.03306",
+      "github": "https://github.com/Leesangoh/rethinking-active-perception-code"
+    },
+    {
+      "naslov": "Divide and Accelerate: faster AI video editing",
+      "objasnjenje": "In video editing, the model processes both the original footage and the result. The authors show the original part doesn't need the same attention, so they process it more cheaply. With no extra training, they achieve up to 10x less computation with good quality.",
+      "zastoJeZanimljivo": "Tricks like this are the path to AI video editing becoming cheap enough for ordinary apps.",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "github": null
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Model ID Watchdog",
+      "problem": "When Anthropic or OpenAI retires a model, an app that calls it starts returning 404, and the developer finds out from users.",
+      "zaKoga": "Indie developers and small agencies with multiple projects that make LLM calls",
+      "ulogaAi": "Minimal: a cheap model recognizes model IDs in code and env files, and the rest is done by a plain script that compares them against a table of deprecated models.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build a Node CLI that uses a regex to search for strings like claude-*, gpt-*, gemini-* in the repo and Supabase edge functions.",
+        "Manually create a JSON of retirement dates from platform.claude.com's model deprecations page (add a scraper later).",
+        "Add a GitHub Action that fails or opens an issue when a model is 30 days from shutdown.",
+        "Publish it as an npm package and a GitHub Action on the Marketplace."
+      ],
+      "inspiracija": "The Claude Sonnet 4.5 shutdown (API returns 404) and the announced Opus 4.5 shutdown on January 22"
+    },
+    {
+      "naziv": "\"How It Was Written\" Badge",
+      "problem": "Bloggers and local news sites want to honestly say how much they used AI, but they have no simple, standard way to do it.",
+      "zaKoga": "Bloggers, journalists and companies in Serbia and the region who publish text",
+      "ulogaAi": "None at the core; optionally, a model suggests a level (\"written by a human / AI edited / AI draft\") based on edit history.",
+      "tezina": 1,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build an Angular page where the author picks a level of AI use and gets an HTML/JS snippet for the badge.",
+        "Have the badge link to a public page explaining the levels, in Serbian and English.",
+        "Store the declarations in Supabase, with a view count per badge.",
+        "Send the link to a few local bloggers and ask what's missing."
+      ],
+      "inspiracija": "Lawrence Lessig's essay against \"AI-shaming\" and YouTube's separation of AI and human music"
+    },
+    {
+      "naziv": "Check the Doctor",
+      "problem": "Fake AI \"doctors\" selling drugs are multiplying on YouTube and TikTok, and older people trust them.",
+      "zaKoga": "Adult children who worry about their parents, iPhone users in Serbia",
+      "ulogaAi": "Extracts the \"doctor's\" name and main health claims from a video transcript, then flags red flags (miracle cure, purchase link, made-up title).",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build an iOS Share Extension in SwiftUI that receives a YouTube link.",
+        "In a Supabase edge function, fetch the transcript and send it to a cheap model with instructions to extract claims.",
+        "Show a simple traffic light (green/yellow/red) with an explanation in Serbian.",
+        "Add a manual check of the name against a public doctors' registry, wherever one is available."
+      ],
+      "inspiracija": "Brazil sends Google the bill for fake AI doctors on YouTube"
+    },
+    {
+      "naziv": "Statement to Questions",
+      "problem": "People have bank statements as PDFs or CSVs, but don't know what their money is actually going to.",
+      "zaKoga": "Customers of Serbian banks who don't want to give an app access to their account",
+      "ulogaAi": "Categorizes transactions (Maxi, NIS, Infostan...) and answers questions like \"how much did I spend on delivery in November\" by writing SQL over a local database.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build a parser for the CSV statements of two or three of the biggest banks and write the transactions to a local SQLite database.",
+        "First try the whole flow in Datasette Agent to see which questions work well.",
+        "Switch to a SwiftUI app with GRDB/SQLite and send the model only the schema and the question, no raw data.",
+        "Add a Swift Charts chart for each answer."
+      ],
+      "inspiracija": "Datasette Agent: an AI that analyzes SQLite data and builds charts with annotations"
+    },
+    {
+      "naziv": "Local Regulations Researcher",
+      "problem": "Searching laws and rulebooks in Serbia is slow, and general chatbots make up articles.",
+      "zaKoga": "Accountants, entrepreneurs and small law teams",
+      "ulogaAi": "A small multi-step research agent searches a local corpus of regulations and cites the exact article with every answer.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Collect publicly available regulation texts for one area (e.g. VAT and flat-rate taxation) and index them in Supabase pgvector.",
+        "Try the DR Tulu 2 quickstart with your own corpus instead of the demo corpus.",
+        "Build an Angular interface where every citation is clickable and leads to the article's text.",
+        "Test on 30 real accountant questions before you charge for anything."
+      ],
+      "inspiracija": "DR Tulu 2: an open research agent trained on local search"
+    }
+  ],
+  "cene": "The biggest drop today is gpt-oss-20b, from $0.17/$0.36 to $0.03/$0.13 per million tokens, and DeepSeek V4 Flash 0731 goes from $0.0458/$0.27 to $0.06/$0.18. On the other side, DeepSeek V4 Pro 0423 raised its input price from $0.5342 to $0.89, DeepSeek V3 is at $0.32/$0.89, and Kimi K3.1 Pro cut its output price from $8.8 to $8.1. Among new models, Qwen4 35B A3B stands out at $0.06/$0.36; GLM 5.3 ($0.0697/$1.4) still has the cheapest input in the mid-range, while among budget models DeepSeek V4.1 Flash has the lowest input ($0.0503) and Qwen3.8 Flash the lowest output ($0.47).",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Encryption panic: from vague posts to a joint statement",
+        "oCemuSePrica": "After a week of half-information, OpenAI and Anthropic finally came out with a joint statement, but still won't say which algorithms are affected. In the meantime, Martin Shkreli floated the \"P=BQP proof\" story, which further shook an already weak Bitcoin. The debate is over who is responsible for the panic: the labs that stay silent or the people who speculate.",
+        "glasovi": "Simon Willison relayed the key parts of the statement, and OpenAI researchers Dan Roberts and Mark Chen publicly denied Shkreli's claim. Wired blames big names' \"vagueposting\" (deliberately vague posts) for the fear, with a clear message that encryption has not been broken.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "ostalo",
+            "naziv": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+          },
+          {
+            "platforma": "ostalo",
+            "naziv": "Wired",
+            "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+          }
+        ]
+      },
+      {
+        "naslov": "The \"bitter lesson\" reaches agents: less scaffolding, more freedom for the model",
+        "oCemuSePrica": "Freehand's results and the piece \"The bitter lesson for agent memory\" kicked off a debate over whether complex harnesses and memory systems help strong models at all. The idea is that a model with a plain shell and its own notes does better and cheaper than hand-built frameworks.",
+        "glasovi": "On Hacker News, some say it's a repeat of an old machine learning lesson, while others warn that smaller models still need firm instructions, which Freehand itself confirms. Yacine Mahdid reaches a similar conclusion in his AI Engineer talk, stressing that verification and feedback matter more than complexity.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50779419"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "AI Engineer",
+            "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY"
+          }
+        ]
+      },
+      {
+        "naslov": "AI scams and fake doctors",
+        "oCemuSePrica": "Two topics ranked high on Hacker News: Brazil sending Google the bill for fake AI doctors on YouTube, and a research paper on the \"economics of AI scams\" and consumer vulnerability. The discussion is about whether platforms should be liable for content they recommend.",
+        "glasovi": "Commenters are split: some demand financial liability for platforms, others think user education is the only solution that can be applied at scale.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News (Brazil and Google)",
+            "url": "https://news.ycombinator.com/item?id=50777949"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News (AI scam economy)",
+            "url": "https://news.ycombinator.com/item?id=50773867"
+          }
+        ]
+      },
+      {
+        "naslov": "Local Qwen4 on an old graphics card",
+        "oCemuSePrica": "The community is sharing results of running Qwen4-35B-A3B on modest hardware. One user reports up to 45 tokens per second on a GTX 1070 with 8 GB, versus 14–15 with the previous Qwen model. Matthew Berman also shows the model running on a local machine in his weekly roundup.",
+        "glasovi": "Local-model enthusiasts point out that the MoE architecture (which activates only some of the parameters) makes old cards usable again. The figures come from user tests and haven't been independently verified.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@habr",
+            "url": "https://zhub.link/@habr/117736704318430531"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Matthew Berman",
+            "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "AI News: One of the Wildest Weeks of the Year",
+        "kanal": "Matthew Berman",
+        "opis": "Weekly roundup: Qwen4 locally, Amazon Ergo, MiniMax M4, the question of how far open models lag behind, the Nemotron 4 Super announcement, and Dario Amodei on slowing development.",
+        "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+      },
+      {
+        "naslov": "Datasette Agent - an AI assistant for analyzing data in SQLite",
+        "kanal": "Simon Willison",
+        "opis": "A short demo of how the agent analyzes a SQLite database and adds annotations to charts, useful to watch before trying it yourself.",
+        "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A"
+      },
+      {
+        "naslov": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+        "kanal": "AI Engineer",
+        "opis": "Lessons from building Google Antigravity: when agents can build almost anything, the hardest part of the job is deciding what's worth building.",
+        "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds"
+      },
+      {
+        "naslov": "Agent Shapes: From Long-Horizon to Open-Ended",
+        "kanal": "AI Engineer",
+        "opis": "Eight patterns for agents (context, memory, sandbox, orchestration) and where agents get lost on long tasks.",
+        "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY"
+      }
+    ]
+  },
+  "nedeljni": null
+}

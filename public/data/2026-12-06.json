@@ -1,0 +1,476 @@
+{
+  "datum": "2026-12-06",
+  "generisano": "2026-12-06T03:07:57.472Z",
+  "model": "claude-opus-5-5",
+  "ukratko": "Dan je obeležila zajednička izjava OpenAI-a i Anthropic-a: potvrdili su da su njihovi neobjavljeni modeli našli slabosti u delu današnje kriptografije i da će sopstvene sisteme prebaciti na post-kvantne standarde do sredine 2027. Britanski AISI je objavio da GPT-6.2 Astra sam provaljuje u složenu simuliranu mrežu, a novo istraživanje pokazuje da minimalistički „harness“ (softver koji pokreće agenta) pobeđuje zvanične alate laboratorija po upola nižoj ceni. Ako ti aplikacija još zove Claude Sonnet 4.5, ona sada vraća grešku 404.",
+  "vesti": [
+    {
+      "naslov": "OpenAI i Anthropic zajedno potvrdili: neobjavljeni modeli našli slabosti u kriptografiji, prelazak na post-kvantne standarde do sredine 2027.",
+      "staSeDesilo": "Dve kompanije su objavile zajedničku izjavu. U njoj kažu da su njihovi istraživači, svako za sebe, testirajući neobjavljene modele našli slabosti u matematici na kojoj počiva deo današnjeg šifrovanja interneta. Potvrdili su i da su one „frontier“ kompanije koje je NSA pomenula u upozorenju od 2. decembra. Koji su algoritmi pogođeni i dalje se ne zna, ali tvrde da NIST-ovi post-kvantni standardi nisu pogođeni, da nema neposredne opasnosti za javnost i da ovo nema veze sa ranijim Anthropic radovima o rešetkastoj (lattice) kriptografiji. Istog dana OpenAI istraživači Dan Roberts i Mark Chen demantovali su tvrdnju Martina Shkrelija da je OpenAI američkim službama prijavio dokaz P=BQP, za koju nema nikakvih dokaza.",
+      "zastoJeBitno": "Ovo je prvi konkretan rok od samih laboratorija, a ne samo glasine i nejasne objave na mrežama. Ako praviš backend, TLS na hostingu (Supabase, Vercel, Cloudflare) i biblioteke sa podrškom za post-kvantne algoritme postaju stvar za 2027. godinu, a ne za neku daleku budućnost.",
+      "kategorija": "bezbednost",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "naziv": "Anthropic",
+          "url": "https://anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "naziv": "The Decoder (Shkreli demanti)",
+          "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/"
+        },
+        {
+          "naziv": "Wired",
+          "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+        }
+      ]
+    },
+    {
+      "naslov": "UK AISI: GPT-6.2 Astra sam provalio u najtežu simuliranu mrežu, u svih 12 pokušaja",
+      "staSeDesilo": "Britanski AI Security Institute je pet meseci gradio svoju najzahtevniju simuliranu mrežu za testiranje napada. GPT-6 Astra i GPT-6.2 Astra su je oba probila iz prvog pokušaja, bez ljudske pomoći, a GPT-6.2 Astra je uspeo u svih 12 pokušaja. Najbrži upad trajao je nešto više od pet sati i koštao oko 50 dolara, dok slabiji GPT-5.6 Sol nije uspeo nijednom.",
+      "zastoJeBitno": "Automatizovan napad koji košta 50 dolara znači da i male aplikacije postaju isplativa meta. Za Supabase projekte to znači da RLS pravila, tajni ključevi i ažurne zavisnosti nisu opcija nego obaveza.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/"
+        }
+      ]
+    },
+    {
+      "naslov": "Freehand: minimalistički harness pobedio Codex, Claude Code i Gemini CLI u svih 11 poređenja",
+      "staSeDesilo": "Istraživači iz Microsofta i nekoliko kineskih univerziteta napravili su Freehand, harness (softver oko modela koji mu šalje kontekst i izvršava komande) koji modelu daje samo Bash i pušta ga da sam upravlja svojom memorijom. Sa najjačim modelima OpenAI-a, Anthropic-a i Google-a pobedio je zvanične alate tih laboratorija u svih 11 poređenja, uz otprilike upola nižu prosečnu cenu po zadatku. Manji modeli su, s druge strane, bolje radili sa fiksnim uputstvima.",
+      "zastoJeBitno": "Isti model može da košta duplo više ili manje u zavisnosti od alata u kome ga pokrećeš. Sa jakim modelima vredi manje propisivati, a sa jeftinim modelima i dalje pomažu detaljna pravila. Da li je kod javan, proveri na linku.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude Sonnet 4.5 je ugašen i API vraća 404, a Opus 4.5 se gasi 22. januara",
+      "staSeDesilo": "Anthropic je 30. novembra povukao claude-sonnet-4-5 sa svojih platformi, pa zahtevi ka njemu sada vraćaju grešku 404 not_found_error. Kao zamenu preporučuju claude-sonnet-5-5. Sledeći na redu je claude-opus-4-5, koji se gasi 22. januara 2027, a zamena je claude-opus-5-5. Na Amazon Bedrock-u Sonnet 4.5 još radi kao zastareli model.",
+      "zastoJeBitno": "Ako ti neka stara Supabase edge funkcija ili iOS aplikacija ima upisan ID modela, prestala je da radi bez upozorenja u kodu. U Claude Console-u, na stranici Usage pa Export, dobiješ CSV sa potrošnjom po ključu i modelu i odmah vidiš šta još treba prebaciti.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Claude Docs: Model deprecations",
+          "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+        },
+        {
+          "naziv": "Neova blog",
+          "url": "https://neo-va.com/blog/claude-sonnet-4-5-retire/"
+        }
+      ]
+    },
+    {
+      "naslov": "Kineske laboratorije sada destiluju Gemini 4 jer su OpenAI i Anthropic zaključali svoje modele",
+      "staSeDesilo": "Prema The Information-u, kineski AI developeri sve češće koriste Googleove Gemini 4 Carbon i Gemini 4 Neon za destilaciju, to jest treniranje svojih modela na odgovorima tuđeg modela. Do pomeranja je došlo nakon što su OpenAI i Anthropic pooštrili zaštitu na svojim najnovijim modelima.",
+      "zastoJeBitno": "Moguće je da Google uskoro uvede strože limite i proveru naloga za Gemini API, kao što su to već uradili ostali, pa bi to moglo da pogodi i obične korisnike koji šalju mnogo zahteva.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic odbio da britanskom parlamentu da necenzurisan METR izveštaj",
+      "staSeDesilo": "Anthropic neće da preda necenzurisanu verziju METR-ovog bezbednosnog izveštaja o ubrzavanju AI razvoja, uz obrazloženje da sadrži poslovne tajne koje bi koristile konkurenciji. Predsednik odbora Liam Byrne ponovo traži izveštaj, ovog puta poverljivo, i kaže da spor pokazuje da su potrebni novi zakoni o AI bezbednosti.",
+      "zastoJeBitno": "Ovo je test koliko vlade zaista mogu da vide šta laboratorije znaju o sopstvenim modelima, a ishod će uticati na buduću regulativu i u Evropi.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+        }
+      ]
+    },
+    {
+      "naslov": "YouTube izbacuje „potpuno AI“ pesme iz isplata od pretplata i uvodi detekciju kopiranog glasa",
+      "staSeDesilo": "Pesme koje su u potpunosti generisane AI-jem više neće dobijati deo novca od YouTube Music pretplata, pa više novca ide ljudskim izvođačima. Te pesme se ne brišu i nisu potpuno demonetizovane. Uz to stiže alat koji izvođačima koji se prijave otkriva AI kopije njihovog glasa.",
+      "zastoJeBitno": "Platforme sve jasnije razdvajaju sadržaj koji su pravili ljudi od AI sadržaja, kao Meta prošle nedelje. Ako praviš aplikaciju koja generiše muziku ili glas, računaj da će zarada na velikim platformama biti ograničena.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Datasette Agent",
+      "tip": "alat",
+      "opis": "AI asistent Simona Willisona za analizu podataka u SQLite bazi: postaviš pitanje običnim jezikom, a on piše SQL, pravi grafikone preko Datasette Charts i na grafikon dodaje beleške koje objašnjavaju, na primer, rupu u podacima.",
+      "kakoProbati": [
+        "Otvori agent.datasette.io i prijavi se GitHub nalogom (prijava služi samo da spreči zloupotrebu).",
+        "Izaberi neku od ponuđenih baza i pitaj nešto kao „koji mesec ima najviše zapisa?“.",
+        "Traži da napravi grafikon, pa da na njega doda objašnjenje.",
+        "Za lokalnu instalaciju pogledaj uvodni video i uputstvo na linku."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "cena": "Preview je besplatan uz GitHub prijavu; lokalno plaćaš API pozive modelu koji izabereš"
+    },
+    {
+      "naziv": "datasette-llm 0.2a0",
+      "tip": "funkcija",
+      "opis": "Nova verzija dodaje komandu `datasette llm`, pa sve LLM komande, uključujući podešavanje API ključeva, rade i kad je Datasette instaliran preko Homebrew-a ili `uv tool install`, kada `llm` nije na PATH-u.",
+      "kakoProbati": [
+        "Instaliraj Datasette (npr. `uv tool install datasette`) i dodaj Datasette Agent plugin.",
+        "Pokreni `datasette llm keys set openai` i nalepi ključ.",
+        "Pokreni Datasette nad svojom .db datotekom i probaj agenta."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "cena": "besplatno (open source), API pozivi se plaćaju posebno"
+    },
+    {
+      "naziv": "DR Tulu 2 (4B)",
+      "tip": "model",
+      "opis": "Allen AI-jev otvoreni agent za „deep research“ sa 4 milijarde parametara, treniran isključivo u simuliranim okruženjima za pretragu. Može da pretražuje tvoju lokalnu kolekciju dokumenata u više koraka.",
+      "kakoProbati": [
+        "Kloniraj github.com/allenai/dr-tulu2.",
+        "Iz korena repoa pokreni `./drtulu2-client/quickstart_docker.sh`, što podiže servis za pretragu sa demo korpusom (treba ti Docker).",
+        "Model allenai/DR-Tulu2-4B posluži preko vLLM-a i pozovi harness iz Pythona.",
+        "Za pretragu živog weba trebaju ti SERPER_API_KEY i JINA_API_KEY."
+      ],
+      "link": "https://github.com/allenai/dr-tulu2",
+      "cena": "besplatno (Apache-2.0), treba ti GPU za vLLM"
+    },
+    {
+      "naziv": "HilbNets (Sakana AI)",
+      "tip": "projekat",
+      "opis": "Okvir za geometrijsko duboko učenje u kome grafovske i prostorno-vremenske mreže postaju specijalni slučajevi. Modeli su mali (od 5.756 do 190.268 parametara) i testirani su na predviđanju saobraćaja.",
+      "kakoProbati": [
+        "Otvori članak i pronađi link ka MIT repou.",
+        "Napravi okruženje sa Python 3.11 i PyTorch 2.2.2.",
+        "Pokreni primer na METR-LA ili PEMS-BAY skupu podataka."
+      ],
+      "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "cena": "besplatno (MIT)"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "DoorDash je potvrdio da su napadači uz pomoć AI alata došli do imena, mejlova i adresa korisnika u SAD-u, Kanadi, Australiji i Novom Zelandu; podaci o plaćanju nisu ugroženi.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/"
+    },
+    {
+      "naslov": "MiniMax M4 je na testovima izjednačen sa Kimi K3.1 Pro kao najjači otvoreni kineski model, uz upola manju cenu po zadatku i rad na Huawei čipovima.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/"
+    },
+    {
+      "naslov": "Jensen Huang je na zatvorenom saslušanju u Kongresu 138 puta rekao „ne sećam se“ i 122 puta „ne znam“.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+    },
+    {
+      "naslov": "Brazil traži od Google-a da plati za lažne AI „doktore“ koji na YouTube-u reklamiraju lekove i savete.",
+      "izvor": "Latin American Post",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/"
+    },
+    {
+      "naslov": "Roditelji iz osam američkih saveznih država podneli su kolektivnu tužbu kojom traže da se Gemini ukloni iz školskih programa.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/289880/roditelji-u-sad-tuzili-google-zbog-vestacke-inteligencije-u-skolama/vest"
+    },
+    {
+      "naslov": "U kodu Google aplikacije za Android pronađeni su tragovi oflajn režima za Gemini, samostalnih veština i plutajućih prozora; ništa od toga još nije zvanično najavljeno.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/android/290126/google-sprema-nove-gemini-funkcije-za-android-rad-oflajn-samostalne-vestine-i-chat-oblacici/vest"
+    },
+    {
+      "naslov": "Qualcomm će na MWC-u u martu predstaviti poseban AI koprocesor za telefone i tablete, napravljen za lokalno pokretanje većih modela.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/qualcomm-razvija-zaseban-ai-cip-za-mobitele-i-tablete-64938"
+    },
+    {
+      "naslov": "Godišnji prihod OpenAI-a stao je na oko 50 milijardi dolara, a lansiranje GPT-6.2 dodatno je zakomplikovala greška u naplati.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/biznis/godisnji-prihod-openai-a-stao-na-oko-50-milijardi-dolara-unatoc-novim-modelima-64939"
+    },
+    {
+      "naslov": "New York Times piše da su hakeri povezani sa Kinom koristili AI alate za upade u više američkih službi, uključujući CIA i FBI.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/svet/hakeri-kina-ai-cia-fbi/"
+    },
+    {
+      "naslov": "Matematičarka iz Kalifornije objavila je rad od šest strana koji Claude-ov formalni Lean dokaz Rimanove hipoteze prevodi u tekst čitljiv ljudima, ali bez dokaza ključne nejednakosti.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/claude-rijesio-chatgpt-sazeo-dokaz-riemannove-hipoteze-za-ljude-64931"
+    },
+    {
+      "naslov": "Unit 42 je analizirao Neural Override, trojanca za Windows u Pythonu kojim se upravlja preko Telegrama i koji ima LLM „autopilot“ za samostalne korake; navodna sposobnost napada na SCADA sisteme nije potvrđena.",
+      "izvor": "Palo Alto Unit 42",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    },
+    {
+      "naslov": "Google-ova analiza „LLM-jackinga“ pokazuje da ukradeni API ključevi kompaniju mogu da koštaju i 100.000 evra potrošenih na modele.",
+      "izvor": "Born's Tech and Windows World",
+      "url": "https://borncity.com/blog/2026/12/06/google-analyse-die-finanziellen-folgen-von-llm-jacking/"
+    },
+    {
+      "naslov": "Rad pokazuje da grupe LLM-ova koje u petlji razgovaraju međusobno posle 200 do 1.000 krugova počnu da govore isto po smislu, a nijedna od 13 isprobanih mera to nije pouzdano sprečila.",
+      "izvor": "arXiv",
+      "url": "https://arxiv.org/abs/2605.17193"
+    },
+    {
+      "naslov": "Lawrence Lessig u eseju „Against AI-shaming“ tvrdi da je licemerno osuđivati obične ljude što pišu uz AI kad moćnici odavno pišu uz pomoć svog osoblja.",
+      "izvor": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
+    },
+    {
+      "naslov": "Jaan Tallinn, suosnivač Skype-a i investitor u Anthropic, rekao je za BBC da čovečanstvo može da izumre u narednih nekoliko godina ako AI izmakne kontroli.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/svet/skajp-covecanstvo-vestacka-inteligencija/"
+    },
+    {
+      "naslov": "Šefica MI6 Blaise Metreweli upozorila je da je AI, uz Rusiju i Iran, sve ozbiljnija pretnja, pre svega zbog mogućih napada na infrastrukturu i razvoja oružja.",
+      "izvor": "Nedeljnik",
+      "url": "https://www.nedeljnik.rs/sefica-mi6-upozorava-britance-na-nove-rizike-rusija-iran-i-ai-su-sve-ozbiljnije-pretnje/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "DR Tulu 2: agent za istraživanje treniran u simuliranom internetu",
+      "objasnjenje": "Umesto da agent tokom treninga hiljadama puta plaća pravu web pretragu, Allen AI pravi lokalnu kopiju relevantnih stranica i automatski generiše pitanja i provere za njih. Lokalna pretraga je 233 puta brža po pokušaju, a agenti trenirani u simulaciji rade jednako dobro kao oni trenirani na živom webu. Rezultat je model od 4B parametara, najjači među otvorenim modelima te veličine.",
+      "zastoJeZanimljivo": "Recept je primenljiv i na tvoje podatke: možeš napraviti malog „istraživača“ nad sopstvenom kolekcijom dokumenata, bez troška API pretrage.",
+      "url": "https://huggingface.co/papers/2612.02821",
+      "github": "https://github.com/allenai/dr-tulu2"
+    },
+    {
+      "naslov": "Rethinking Active Perception with Passive VLMs",
+      "objasnjenje": "Obični modeli koji razumeju sliku i tekst (VLM), bez dodatnog treninga, mogu sami da „pogledaju još“: biraju gde da pomere kameru ili pogled, skupljaju dokaze koji im fale i odlučuju kada imaju dovoljno za odgovor. Tako se skoro izjednačavaju sa scenarijom u kome odmah dobiju idealan ugao.",
+      "zastoJeZanimljivo": "Korisno za aplikacije koje rade sa kamerom: model može da traži od korisnika ili robota još jedan snimak umesto da pogađa.",
+      "url": "https://huggingface.co/papers/2612.03306",
+      "github": "https://github.com/Leesangoh/rethinking-active-perception-code"
+    },
+    {
+      "naslov": "Divide and Accelerate: brže AI uređivanje videa",
+      "objasnjenje": "Kod uređivanja videa model obrađuje i originalni snimak i rezultat. Autori pokazuju da originalni deo ne zahteva istu pažnju, pa ga obrađuju jeftinije. Bez dodatnog treninga postižu i do 10 puta manje računanja uz dobar kvalitet.",
+      "zastoJeZanimljivo": "Ovakvi trikovi su put da AI montaža videa postane dovoljno jeftina za obične aplikacije.",
+      "url": "https://huggingface.co/papers/2612.06310",
+      "github": null
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Čuvar ID-jeva modela",
+      "problem": "Kad Anthropic ili OpenAI ugase model, aplikacija koja ga zove počne da vraća 404, a developer to sazna od korisnika.",
+      "zaKoga": "Indie developeri i male agencije koje imaju više projekata sa LLM pozivima",
+      "ulogaAi": "Minimalna: jeftin model prepoznaje ID-jeve modela u kodu i env fajlovima, a ostatak radi obična skripta koja ih poredi sa tabelom zastarelih modela.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Napravi Node CLI koji regexom traži stringove tipa claude-*, gpt-*, gemini-* u repou i Supabase edge funkcijama.",
+        "Ručno napravi JSON sa datumima povlačenja sa platform.claude.com stranice o zastarelim modelima (kasnije dodaj scraper).",
+        "Dodaj GitHub Action koji pada ili otvara issue kad je model na 30 dana od gašenja.",
+        "Objavi kao npm paket i GitHub Action na Marketplace-u."
+      ],
+      "inspiracija": "Gašenje Claude Sonnet 4.5 (API vraća 404) i najavljeno gašenje Opus 4.5 22. januara"
+    },
+    {
+      "naziv": "Bedž „Kako je pisano“",
+      "problem": "Autori blogova i lokalnih portala hoće pošteno da kažu koliko su koristili AI, ali nemaju jednostavan i standardan način.",
+      "zaKoga": "Blogeri, novinari i firme u Srbiji i regionu koje objavljuju tekstove",
+      "ulogaAi": "Nikakva u osnovi; opciono model predloži nivo („pisao čovek / AI uredio / AI nacrt“) na osnovu istorije izmena.",
+      "tezina": 1,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Napravi Angular stranicu gde autor izabere nivo upotrebe AI-ja i dobije HTML/JS snippet za bedž.",
+        "Bedž neka vodi na javnu stranicu sa objašnjenjem nivoa, na srpskom i engleskom.",
+        "Sačuvaj izjave u Supabase-u, sa brojem prikaza po bedžu.",
+        "Pošalji link nekolicini domaćih blogera i pitaj šta im fali."
+      ],
+      "inspiracija": "Esej Lawrence-a Lessiga protiv „AI-shaminga“ i YouTube-ovo razdvajanje AI i ljudske muzike"
+    },
+    {
+      "naziv": "Proveri doktora",
+      "problem": "Na YouTube-u i TikTok-u se množe lažni AI „doktori“ koji prodaju lekove, a stariji ljudi im veruju.",
+      "zaKoga": "Odrasla deca koja brinu o roditeljima, korisnici iPhone-a u Srbiji",
+      "ulogaAi": "Iz transkripta videa izvlači ime „doktora“ i glavne zdravstvene tvrdnje, pa označi crvene zastavice (čudotvorni lek, link za kupovinu, izmišljena titula).",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Napravi iOS Share Extension u SwiftUI-ju koja prima YouTube link.",
+        "U Supabase edge funkciji preuzmi transkript i pošalji ga jeftinom modelu sa uputstvom za izdvajanje tvrdnji.",
+        "Prikaži jednostavan semafor (zeleno/žuto/crveno) i objašnjenje na srpskom.",
+        "Dodaj ručnu proveru imena u javnom imeniku lekara, gde god je on dostupan."
+      ],
+      "inspiracija": "Brazil šalje Google-u račun za lažne AI doktore na YouTube-u"
+    },
+    {
+      "naziv": "Izvod u pitanja",
+      "problem": "Ljudi imaju bankarske izvode u PDF-u ili CSV-u, a ne znaju na šta im zapravo odlazi novac.",
+      "zaKoga": "Korisnici srpskih banaka koji ne žele da daju pristup računu nekoj aplikaciji",
+      "ulogaAi": "Kategorizuje transakcije (Maxi, NIS, Infostan...) i odgovara na pitanja tipa „koliko sam potrošio na dostavu u novembru“ pisanjem SQL-a nad lokalnom bazom.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Napravi parser za CSV izvode dve-tri najveće banke i upisuj transakcije u lokalni SQLite.",
+        "Probaj ceo tok prvo u Datasette Agent-u da vidiš kakva pitanja dobro rade.",
+        "Prebaci se na SwiftUI aplikaciju sa GRDB/SQLite i šalji modelu samo šemu i pitanje, bez sirovih podataka.",
+        "Dodaj Swift Charts grafikon za svaki odgovor."
+      ],
+      "inspiracija": "Datasette Agent: AI koji analizira podatke u SQLite i pravi grafikone sa beleškama"
+    },
+    {
+      "naziv": "Istraživač propisa na lokalu",
+      "problem": "Pretraga zakona i pravilnika u Srbiji je spora, a opšti chatbotovi izmišljaju članove.",
+      "zaKoga": "Knjigovođe, preduzetnici i mali advokatski timovi",
+      "ulogaAi": "Mali agent za istraživanje u više koraka pretražuje lokalni korpus propisa i uz svaki odgovor citira tačan član.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Skupi javno dostupne tekstove propisa za jednu oblast (npr. PDV i paušal) i indeksiraj ih u Supabase pgvector.",
+        "Probaj DR Tulu 2 quickstart sa svojim korpusom umesto demo korpusa.",
+        "Napravi Angular interfejs gde je svaki citat klikabilan i vodi do teksta člana.",
+        "Testiraj na 30 pravih pitanja knjigovođe pre nego što bilo šta naplatiš."
+      ],
+      "inspiracija": "DR Tulu 2: otvoreni agent za istraživanje treniran nad lokalnom pretragom"
+    }
+  ],
+  "cene": "Najveći današnji pad je kod gpt-oss-20b, sa 0,17/0,36 na 0,03/0,13 dolara za milion tokena, a DeepSeek V4 Flash 0731 ide sa 0,0458/0,27 na 0,06/0,18. Nasuprot tome, DeepSeek V4 Pro 0423 je ulaz vratio sa 0,5342 na 0,89, DeepSeek V3 je na 0,32/0,89, a Kimi K3.1 Pro izlaz spušta sa 8,8 na 8,1. Od novih modela cenom se ističe Qwen4 35B A3B sa 0,06/0,36, a najjeftiniji ulaz u srednjoj klasi i dalje ima GLM 5.3 (0,0697/1,4), dok među jeftinim modelima najniži ulaz ima DeepSeek V4.1 Flash (0,0503), a najniži izlaz Qwen3.8 Flash (0,47).",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Panika oko šifrovanja: od nejasnih objava do zajedničke izjave",
+        "oCemuSePrica": "Posle nedelju dana poluinformacija, OpenAI i Anthropic su konačno izašli sa zajedničkom izjavom, ali i dalje ne kažu koji su algoritmi pogođeni. U međuvremenu je Martin Shkreli pustio priču o „dokazu P=BQP“, koja je dodatno uzdrmala ionako slab Bitcoin. Rasprava se vodi oko toga ko je odgovoran za paniku: laboratorije koje ćute ili ljudi koji nagađaju.",
+        "glasovi": "Simon Willison je preneo ključne delove izjave, a OpenAI istraživači Dan Roberts i Mark Chen javno su demantovali Shkrelijevu tvrdnju. Wired krivi „vagueposting“ (namerno nejasne objave) velikih imena za strah, uz jasnu poruku da šifrovanje nije probijeno.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "ostalo",
+            "naziv": "Simon Willison",
+            "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+          },
+          {
+            "platforma": "ostalo",
+            "naziv": "Wired",
+            "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+          }
+        ]
+      },
+      {
+        "naslov": "„Gorka lekcija“ stiže do agenata: manje skela, više slobode modelu",
+        "oCemuSePrica": "Rezultati Freehand-a i tekst „The bitter lesson for agent memory“ pokrenuli su raspravu da li složeni harnessi i sistemi memorije uopšte pomažu jakim modelima. Ideja je da model sa običnim shellom i sopstvenim beleškama radi bolje i jeftinije od ručno pravljenih okvira.",
+        "glasovi": "Na Hacker News-u jedni kažu da je to ponavljanje stare lekcije iz mašinskog učenja, a drugi upozoravaju da manji modeli i dalje trebaju čvrsta uputstva, što potvrđuje i sam Freehand. Slično zaključuje i Yacine Mahdid u predavanju na AI Engineer-u, gde ističe da su provera i povratna informacija važnije od složenosti.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50779419"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "AI Engineer",
+            "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY"
+          }
+        ]
+      },
+      {
+        "naslov": "AI prevare i lažni doktori",
+        "oCemuSePrica": "Na Hacker News-u su visoko rangirane dve teme: Brazil šalje Google-u račun za lažne AI doktore na YouTube-u, i naučni rad o „ekonomiji AI prevara“ i ranjivosti potrošača. Raspravlja se o tome da li platforme treba da odgovaraju za sadržaj koji preporučuju.",
+        "glasovi": "Komentatori su podeljeni: jedni traže finansijsku odgovornost platformi, drugi smatraju da je edukacija korisnika jedino rešenje koje se može primeniti u većem obimu.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News (Brazil i Google)",
+            "url": "https://news.ycombinator.com/item?id=50777949"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News (AI scam economy)",
+            "url": "https://news.ycombinator.com/item?id=50773867"
+          }
+        ]
+      },
+      {
+        "naslov": "Lokalni Qwen4 na staroj grafičkoj",
+        "oCemuSePrica": "Zajednica deli rezultate pokretanja Qwen4-35B-A3B na skromnom hardveru. Jedan korisnik navodi do 45 tokena u sekundi na GTX 1070 sa 8 GB, naspram 14–15 sa prethodnim Qwen modelom. Matthew Berman u nedeljnom pregledu takođe pokazuje model na lokalnom računaru.",
+        "glasovi": "Entuzijasti za lokalne modele ističu da MoE arhitektura (aktivira samo deo parametara) čini stare kartice ponovo upotrebljivim. Podaci su iz korisničkih testova, nisu nezavisno provereni.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@habr",
+            "url": "https://zhub.link/@habr/117736704318430531"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Matthew Berman",
+            "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "AI News: One of the Wildest Weeks of the Year",
+        "kanal": "Matthew Berman",
+        "opis": "Nedeljni pregled: Qwen4 lokalno, Amazon Ergo, MiniMax M4, pitanje koliko otvoreni modeli kasne, najava Nemotron 4 Super i Dario Amodei o usporavanju razvoja.",
+        "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ"
+      },
+      {
+        "naslov": "Datasette Agent - an AI assistant for analyzing data in SQLite",
+        "kanal": "Simon Willison",
+        "opis": "Kratak demo kako agent analizira SQLite bazu i dodaje beleške na grafikone, korisno pre nego što ga sam probaš.",
+        "url": "https://www.youtube.com/watch?v=K3cf-0cBg9A"
+      },
+      {
+        "naslov": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind",
+        "kanal": "AI Engineer",
+        "opis": "Lekcije iz pravljenja Google Antigravity-ja: kad agenti mogu da naprave skoro sve, najteži deo posla je odlučiti šta vredi napraviti.",
+        "url": "https://www.youtube.com/watch?v=JNcLmpm7Gds"
+      },
+      {
+        "naslov": "Agent Shapes: From Long-Horizon to Open-Ended",
+        "kanal": "AI Engineer",
+        "opis": "Osam obrazaca za agente (kontekst, memorija, sandbox, orkestracija) i gde se agenti gube na dugim zadacima.",
+        "url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY"
+      }
+    ]
+  },
+  "nedeljni": null
+}
