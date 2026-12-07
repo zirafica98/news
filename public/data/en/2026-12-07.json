@@ -1,0 +1,491 @@
+{
+  "datum": "2026-12-07",
+  "generisano": "2026-12-07T03:07:40.068Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "A calmer Monday after a wild week. The biggest story is math again: OpenAI claims its model has disproved the smooth 4D Poincaré conjecture, while the Clay Institute says it won't pay out the Riemann prize until humans understand the proof. Two items matter more for developers: the vibe-coding platform Anything is shutting down with an export deadline for users, and the post-quantum encryption story has now reached the NSA.",
+  "vesti": [
+    {
+      "naslov": "OpenAI: our model disproved the smooth 4D Poincaré conjecture",
+      "staSeDesilo": "OpenAI claims its model (it doesn't say which) has disproved the smooth four-dimensional Poincaré conjecture. It is the last open case of the generalized version of the 1904 problem, and the work came out in six manuscripts dated December 4. According to Nature, one of the two arguments appears to have been checked in Lean (a tool that machine-verifies proofs), and independent review is still to come. Levent Alpöge of Anthropic, the same person behind the Riemann hypothesis proof, reportedly has similar results he hasn't published yet. The Clay Institute calls the Riemann proof \"a moment of enormous historic significance\", but it won't award the million-dollar prize until mathematicians understand and accept the proof, and it describes the verification as \"unhurried\".",
+      "zastoJeBitno": "In just a few weeks, two millennium-level problems have fallen to AI. The hard question is no longer whether a model can prove something, but how humans can verify and understand the proof. You face a similar problem when an agent writes thousands of lines of code that nobody reads.",
+      "kategorija": "istrazivanje",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder (Poincaré)",
+          "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/"
+        },
+        {
+          "naziv": "The Decoder (Clay institut)",
+          "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+        },
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/komentar/auspuh-za-dalekovod-64944"
+        }
+      ]
+    },
+    {
+      "naslov": "Anything shuts down its AI app builder: editor closes December 11, hosting January 4",
+      "staSeDesilo": "Startup Anything, valued at $100 million a year ago, emailed users over the weekend that it will no longer build apps with AI. The editor stops working on December 11, hosting on January 4, 2027, and projects must be exported by March 4, after which code and databases are permanently deleted. It recommends moving to Replit, or exporting code, database, files and secrets in a single ZIP.",
+      "zastoJeBitno": "This is the second such service to go in a short time, after Rocket. If your app lives on a single vibe-coding platform, check whether you can export the code and database, and whether everything would run on your own Supabase.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ]
+    },
+    {
+      "naslov": "NSA weighs restrictions on AI-assisted cryptography work",
+      "staSeDesilo": "Reuters reports that the US NSA is considering restricting AI-assisted cryptography research. This follows a joint statement from OpenAI and Anthropic that their unreleased models found weaknesses in existing encryption. The details, meaning who would be affected and from when, are behind the Reuters article, which we couldn't open, so check the link.",
+      "zastoJeBitno": "Restricting research could slow open scrutiny of post-quantum schemes. Those are exactly the schemes your services should move to by 2027.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Reuters",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        },
+        {
+          "naziv": "Hacker News diskusija",
+          "url": "https://news.ycombinator.com/item?id=50787397"
+        }
+      ]
+    },
+    {
+      "naslov": "Rumor: Apple is preparing an App Store for AI agents that plug into Siri",
+      "staSeDesilo": "Bloomberg's Mark Gurman writes that Apple is considering a model where an app ships with its own AI agent and Siri plugs into it. That would keep the App Store at the center in the age of agents. Gurman himself calls it an \"outdated approach to software\" and doubts it will help Apple catch up with competitors. Separately, MacRumors reports that Craig Federighi pushed back on the idea of rebuilding iOS from the ground up around AI.",
+      "zastoJeBitno": "This is still a sourced report, not an announcement. Still, if you build SwiftUI apps, App Intents are probably how Siri will reach your app, so it's worth getting practice with them.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        },
+        {
+          "naziv": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/06/apple-not-fundamentally-rebuilding-ios/"
+        }
+      ]
+    },
+    {
+      "naslov": "Amazon Chronos-3: an open forecasting model you can brief in plain text about upcoming events",
+      "staSeDesilo": "Amazon has released Chronos-3, the third generation of its open time-series models (sales, power consumption, traffic). What's new is that the model also reads plain text about future events: a note saying \"Easter\" shifts the consumption forecast on its own, with no manual building of extra columns. It comes in five sizes, from 25M to 1.5B parameters, under the Apache 2.0 license. At least two versions run on a CPU, while text guidance requires an additional 0.6B embedding model and Claude on Bedrock.",
+      "zastoJeBitno": "\"Training-free\" forecasting that runs even on an ordinary server is now within reach of small apps. For example, you could predict a shop's foot traffic around holidays and slava (Serbian family saint's day celebrations).",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+        }
+      ]
+    },
+    {
+      "naslov": "Ai2: a 4B research agent trained on a fake internet that cost $17.52",
+      "staSeDesilo": "Ai2 trained its DR Tulu 2 agent in a simulated search environment that cost $17.52 to build, instead of paying for a commercial search API. The model, with just 4 billion parameters, beat larger open competitors on 9 of 10 benchmarks and finished right behind Qwen3.5-397B, a model 100 times its size.",
+      "zastoJeBitno": "Small search and research agents can be trained cheaply. That means smaller models that run locally or on a cheap API, for apps that search documents.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/"
+        }
+      ]
+    },
+    {
+      "naslov": "Tidal deletes 29 million AI songs and bans new ones",
+      "staSeDesilo": "Tidal is removing 29 million fully AI-generated songs from its platform and banning future uploads of such music. The same weekend, YouTube confirmed it is excluding such songs from subscription payouts and extending detection of copied voices to singing.",
+      "zastoJeBitno": "Streaming services are closing their doors to fully AI music one after another. If you're building a music generation tool, it's getting harder for your users to monetize the output on major platforms.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Wired",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        },
+        {
+          "naziv": "Bug.hr",
+          "url": "https://magnet.bug.hr/youtube/youtube-ce-zastiti-glasove-glazbenika-te-smanjiti-doseg-i-isplate-za-ai-glazbu-64955"
+        }
+      ]
+    },
+    {
+      "naslov": "Pangram's CEO: our AI detector is not infallible",
+      "staSeDesilo": "Max Spero, CEO of the company behind the popular AI text detector Pangram, says the tool shouldn't be treated as infallible. It is weakest on texts written by both a human and an AI, where in the company's own tests it was right only 65% of the time.",
+      "zastoJeBitno": "That mixed case is exactly how most people use AI. If your app or school makes decisions based on a detector, treat the result as a hint, not proof.",
+      "kategorija": "alati",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "OpenWorker (Andrew Ng)",
+      "tip": "alat",
+      "opis": "An open-source desktop app for everyday work with agents: it researches, writes, reviews code and works in files, and you choose which actions need your approval. It also ships as a Harness SDK for building your own agent apps. It works with OpenAI, Anthropic, Gemini and OpenRouter keys, or with local models (Ollama, LM Studio).",
+      "kakoProbati": [
+        "Download the Mac app (Apple Silicon) from download.openworker.com/mac",
+        "Open Settings → Models & Keys and add your API key or the address of your local Ollama server",
+        "Pick a working folder with a few Markdown notes and give it a task, e.g. \"make brief.md from the meeting notes\"",
+        "For your own project: npm install @openworkerai/harness-sdk"
+      ],
+      "link": "https://github.com/andrewyng/openworker",
+      "cena": "free (MIT license), you only pay for the models you use"
+    },
+    {
+      "naziv": "Datasette Apps",
+      "tip": "funkcija",
+      "opis": "A Datasette plugin that works like Claude Artifacts over your data: small HTML+JS apps run in a sandbox and can query connected databases. In a video, Simon Willison builds a dashboard over pelican sighting data.",
+      "kakoProbati": [
+        "Watch the demo video on YouTube (link in Simon's post)",
+        "Install Datasette and the datasette-apps plugin following the README",
+        "Connect a SQLite database and build your first app, e.g. a chart over a single table"
+      ],
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "cena": "free"
+    },
+    {
+      "naziv": "oMLX",
+      "tip": "alat",
+      "opis": "A local model server for Apple Silicon Macs that you control from the menu bar. Models you use constantly can stay in memory, heavier ones load on demand, and it offers continuous batching (processing multiple requests at once) and SSD caching.",
+      "kakoProbati": [
+        "Open the GitHub page and follow Install/Quickstart",
+        "Launch the app from the menu bar and download a model (e.g. Qwen4)",
+        "Point your tool or script at the local server, and check the address and port at the link"
+      ],
+      "link": "https://github.com/jundot/omlx",
+      "cena": "free"
+    },
+    {
+      "naziv": "Unsloth Desktop",
+      "tip": "alat",
+      "opis": "Unsloth is now a desktop app where you run and fine-tune models locally. It supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4 and FLUX.",
+      "kakoProbati": [
+        "Download the app for macOS, Windows or Linux from unsloth.ai or GitHub Releases",
+        "Pick a model from the list and start a chat locally",
+        "For fine-tuning, see the official notebook examples in the docs"
+      ],
+      "link": "https://github.com/unslothai/unsloth",
+      "cena": "free"
+    },
+    {
+      "naziv": "VoiceStudio",
+      "tip": "projekat",
+      "opis": "An open-source local alternative to ElevenLabs: voice cloning, video dubbing, dictation, transcription and audiobooks, reportedly in 646 languages. Whether Serbian sounds good, you'll have to check yourself.",
+      "kakoProbati": [
+        "Open voicestudio.sh or GitHub and download the version for your system",
+        "Run a short Serbian text through text-to-speech and listen to the pronunciation",
+        "Try transcribing a voice memo from your phone"
+      ],
+      "link": "https://github.com/debpalash/VoiceStudio",
+      "cena": "free (Pro and Cloud versions also exist, check the link)"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "On US election day, about 10% of Claude.ai conversations in the US touched on politics, and people more often asked for voting help on races that got less media coverage.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+    },
+    {
+      "naslov": "US Attorney General Todd Blanche defended Nvidia on the Sunday shows, saying he doesn't think the company committed a crime over chip smuggling to China.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+    },
+    {
+      "naslov": "SNL spoofed Jensen Huang's Senate hearing, where he was attacked by both Republicans and Democrats.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+    },
+    {
+      "naslov": "Google's Antigravity development platform has five million weekly users and gained new cloud agent capabilities.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/googleov-antigravity-dosegnuo-pet-milijuna-tjedno-aktivnih-korisnika-64960"
+    },
+    {
+      "naslov": "The first AI proofs of the Riemann hypothesis written for humans have arrived; the shortest is six pages, written by ChatGPT, and it stops right where the proof gets hard.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/komentar/auspuh-za-dalekovod-64944"
+    },
+    {
+      "naslov": "Tencent, Alibaba and ByteDance plan to buy fewer Nvidia chips and invest in domestic AI processors.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/290023/tencent-alibaba-i-bytedance-smanjuju-nabavku-nvidia-cipova-i-ulazu-u-domace-ai-procesore/vest"
+    },
+    {
+      "naslov": "Macron announced that eight European industrial giants have teamed up on a joint AI project.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/290169/makron-okupio-industrijske-gigante-u-ai-projekat/vest"
+    },
+    {
+      "naslov": "Mustafa Suleyman, Microsoft's AI chief, is calling for a halt to developing models that can't be reliably controlled.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/289718/direktor-ai-ja-u-microsoftu-mustafa-sulejman-obustaviti-razvoj-modela-koji-se-ne-mogu-kontrolisati/vest"
+    },
+    {
+      "naslov": "The Decoder recalls that Hinton's famous 2016 prediction that AI would replace radiologists was based on the experience of a single former PhD student.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/"
+    },
+    {
+      "naslov": "In a test by Hatchery, after a migration with three price columns, Sonnet 5.5 got it wrong after four queries, while Opus 5.5 gave the correct answer from raw logs on the first query.",
+      "izvor": "Hatchery",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+      "naslov": "swyx published the essay \"AI Systems Engineering\": when an agent can't do something, look for the cause in one of four constraints: model intelligence, cost, context or capacity.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/aisys/"
+    },
+    {
+      "naslov": "Ahead of NeurIPS, alphaXiv published its list of the year's 100 top papers, with Recursive Language Models, DeepSeek-V4.1-Flash and looped transformers among the highlights.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
+    },
+    {
+      "naslov": "A new benchmark, CADAgentBench, tests how LLM agents handle an entire mechanical engineering job, from 3D reconstruction to structural optimization, with automatic geometry and load checks.",
+      "izvor": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06015"
+    },
+    {
+      "naslov": "Siemens finished a record fiscal year, citing industrial AI and data center demand as the main growth drivers.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/poslovanje/siemens-ostvario-rekordnu-poslovnu-godinu-rastu-softver-i-industrijska-umjetna-inteligencija"
+    },
+    {
+      "naslov": "The director of an institute at the Russian Academy of Sciences says AI can't be used in aviation because of strict safety and certification requirements.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/289946/ruska-akademija-nauka-bez-vestacke-inteligencije-u-avijaciji/vest"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "Inverse VFX: game visual effects from text and video",
+      "objasnjenje": "Instead of generating pixels, the authors teach a model to write an \"effect tree\" from a description (and optionally from frames of a reference video). That is a small, strictly defined program that compiles into a real effect in Unreal, Unity or Godot. They also trained an open LLM on a large set of such trees, and every output was compiled and rendered in Unreal Engine.",
+      "zastoJeZanimljivo": "A good recipe for any domain: instead of free-form code, have the model write in a narrow language that can always be executed. That way errors don't slip through unnoticed.",
+      "url": "https://huggingface.co/papers/2612.03822",
+      "github": "https://github.com/OpenDCAI/GameFactory-3A"
+    },
+    {
+      "naslov": "WebVibe: interactive multi-page websites from a design",
+      "objasnjenje": "Tencent flipped the way training data is made: first verify in a browser that the site really works (page transitions, widget states), and only then derive the spec from it. That produced 31,542 verified sites. Their 9B model nearly tripled the base model's functional score on the Vision2Web benchmark.",
+      "zastoJeZanimljivo": "It bears directly on the work you do with Claude Code: building apps with multiple screens and state. It also shows why \"description then code\" yields noisy training data.",
+      "url": "https://huggingface.co/papers/2611.34292",
+      "github": "https://github.com/Tencent/WebVibe"
+    },
+    {
+      "naslov": "Plato's Key: different models share the same \"knowledge space\"",
+      "objasnjenje": "Stanford researchers transferred internal signals between 12 models from eight families, with no additional training. A rotation and a single scaling were enough for one model to use another's \"keys\" and recover facts it had memorized itself. This supports the idea that models store knowledge in a similar, compact form.",
+      "zastoJeZanimljivo": "If this holds up, knowledge or corrections could be transferred between models from different vendors without retraining.",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "github": null
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Is my key leaking into the browser?",
+      "problem": "Many vibe-coded apps send requests straight to api.openai.com or api.anthropic.com from the browser, so anyone who opens DevTools can see the API key.",
+      "zaKoga": "Indie developers and small agencies in the region who quickly added an AI chat to a web app",
+      "ulogaAi": "Almost none: the tool scans the JS bundle and network requests. Claude is only used to write the explanation and a suggestion for moving the call to an Edge Function.",
+      "tezina": 1,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build an Angular page where you enter a site's URL",
+        "In a Supabase Edge Function, fetch the HTML and JS files and look for key patterns (sk-, sk-ant- and the like) and direct calls to AI APIs",
+        "Show the findings and a ready-made example of a Supabase Edge Function proxy",
+        "Add a \"check again\" button and share the tool on r/webdev and local dev groups"
+      ],
+      "inspiracija": "Mastodon question from @abbilabs: how many AI apps keep their API key in the browser"
+    },
+    {
+      "naziv": "Lint for the \"AI look\" of interfaces",
+      "problem": "Screens built by agents look alike: purple gradients, emoji in buttons, cards inside cards, pulsing badges.",
+      "zaKoga": "Developers building UI with Claude Code (Angular, SwiftUI)",
+      "ulogaAi": "A vision model looks at a screenshot and the component code and flags specific \"smells\" from the list, with a suggested fix.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Turn the 8 \"smells\" from the gist into a checklist in a SKILL.md file for Claude Code",
+        "Add a script that screenshots a route (Playwright for web, Xcode preview snapshot for SwiftUI)",
+        "Have Claude Haiku 5.5 return JSON with the findings and the files to change",
+        "Run it on your own projects and publish the skill on GitHub"
+      ],
+      "inspiracija": "The gist \"LLM UI smells and how to avoid them\" (780 points on Hacker News)"
+    },
+    {
+      "naziv": "Shutdown exit ramp",
+      "problem": "When a platform like Anything shuts down, users get a ZIP with code and a database and have no idea how to get it all running again.",
+      "zaKoga": "Non-programmers and small teams who built apps on vibe-coding platforms",
+      "ulogaAi": "An agent reads the exported project, identifies the database schema and secrets, and creates a migration to Supabase with deployment instructions.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Grab a few public examples of exported projects (Lovable, Replit, Bolt) and document their structure",
+        "Build a CLI that extracts the SQL schema from the ZIP and generates supabase/migrations files",
+        "Add a Claude step that writes a README with steps for Vercel or Netlify and domain transfer",
+        "Build a landing page with clear deadlines for Anything users (hosting shuts down January 4)"
+      ],
+      "inspiracija": "The Anything app builder shutdown and its recommendation to move to Replit"
+    },
+    {
+      "naziv": "Holiday and slava sales forecast",
+      "problem": "Bakeries, cafés and small shops in Serbia eyeball how much stock to order ahead of Christmas, slava, Easter or long weekends.",
+      "zaKoga": "Small hospitality businesses and retailers in Serbia and the region",
+      "ulogaAi": "Chronos-3 Tiny or Mini produces a forecast from sales history, while a local holiday calendar and the owner's notes (\"fair in town\") serve as an extra signal.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Run Chronos-3 Mini on a CPU in a small Python service and try it on a CSV of daily sales",
+        "Build a Supabase table for daily sales entries and a calendar of Orthodox and public holidays",
+        "SwiftUI app: the owner enters sales in 10 seconds a day and sees a forecast for the next 14 days",
+        "Test with two local bakeries before the first holidays"
+      ],
+      "inspiracija": "Amazon Chronos-3, an open forecasting model that understands text notes about events"
+    },
+    {
+      "naziv": "Audiobooks for school reading",
+      "problem": "Children with dyslexia, visually impaired people and parents in cars need audio versions of required school reading and school texts in Serbian, and there are few of them.",
+      "zaKoga": "Students, parents and teachers in Serbia; associations for the blind and visually impaired",
+      "ulogaAi": "Local TTS (VoiceStudio) converts publicly available texts to MP3 in advance, while Claude splits the text into chapters and creates short comprehension questions.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Check how VoiceStudio pronounces Serbian on a short story whose copyright has expired",
+        "Write a script that splits the text into chapters and generates audio on a Mac",
+        "SwiftUI player with offline downloads, reading speed and bookmarks",
+        "Contact an association for the blind for testing and feedback"
+      ],
+      "inspiracija": "VoiceStudio, a local ElevenLabs alternative supporting hundreds of languages"
+    }
+  ],
+  "cene": "The biggest drop is GLM 5.3 Flash, from 0.15/0.5 to 0.0356/0.0815 dollars (input/output per 1M tokens), and gpt-oss-20b fell the day before yesterday from 0.17/0.36 to 0.03/0.13. GPT-5.6 Sol got pricier, from 5/30 to 5.5/33, DeepSeek V4 Pro 0813 raised its input price from 0.1307 to 0.3 (output stays at 4.4), and Gemma 3 27B cut its output price from 0.45 to 0.16. After the drop, GLM 5.3 Flash is the cheapest among cheap, fast models, and among newcomers Qwen4 35B A3B stands out on price at 0.06/0.36.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Why all AI interfaces look the same",
+        "oCemuSePrica": "A gist listing the interface \"smells\" produced by LLMs collected 780 points and 284 comments on Hacker News. The list includes purple gradients, emoji in buttons, cards inside cards, fake status badges and marketing copy. The debate is whether the problem lies with the models or with developers accepting the default look.",
+        "glasovi": "Some say the list works as a practical guide for prompts and skills. Others warn that even the \"tasteful\" look with a cream background and serif font is becoming a new template, which the gist itself mentions.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50783703"
+          },
+          {
+            "platforma": "github",
+            "naziv": "birep (gist)",
+            "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+          }
+        ]
+      },
+      {
+        "naslov": "The NSA and AI cryptography",
+        "oCemuSePrica": "The news that the NSA is weighing restrictions on AI-assisted cryptography work sparked a 145-comment discussion on HN. It comes after OpenAI and Anthropic admitted their models found weaknesses in encryption. The main question is whether closing off research makes systems safer or just slower to scrutinize.",
+        "glasovi": "Some compare this to the \"crypto wars\" of the 90s and fear research censorship. Others think caution is reasonable until the post-quantum transition is complete.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50787397"
+          }
+        ]
+      },
+      {
+        "naslov": "Do models share the same knowledge? Plato's Key",
+        "oCemuSePrica": "A blog post from Stanford's Hazy Research on transferring internal signals between 12 different models without training drew attention on HN. People are asking whether this is proof that all models learn the same \"map of the world\".",
+        "glasovi": "Enthusiasts see a path to interchangeable models and shared knowledge. Skeptics want more verification and remind everyone that models are trained on similar data.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50780294"
+          }
+        ]
+      },
+      {
+        "naslov": "The end of money for AI music",
+        "oCemuSePrica": "After the YouTube and Tidal decisions, news is circulating on Mastodon that fully AI songs are no longer paid out from subscriptions. The debate is about where the line falls between an \"AI-assisted\" song and a \"fully AI\" one.",
+        "glasovi": "Labels like Universal welcome the move, while creators who use AI tools ask how it will be enforced.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@greptipsfeed",
+            "url": "https://mastodon.social/@greptipsfeed/117742426731366557"
+          }
+        ]
+      },
+      {
+        "naslov": "API keys in the browser",
+        "oCemuSePrica": "A question on Mastodon: open DevTools and check whether your AI chat calls your backend or api.openai.com directly. If it's the latter, the key is public. The topic ties into vibe coding and app security.",
+        "glasovi": "@abbilabs is kicking off the discussion and asking developers to check their own apps.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@abbilabs",
+            "url": "https://mastodon.social/@abbilabs/117742507196492505"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+        "kanal": "AI Engineer",
+        "opis": "How to make coding agents faster and cheaper: routing between models, prefix caching, binding subagents to the same session, and context summarization.",
+        "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw"
+      },
+      {
+        "naslov": "Machine Trust — CJ Avilla, Anthropic",
+        "kanal": "AI Engineer",
+        "opis": "How to constrain autonomous agents through credentials, network restrictions and session review, using Claude Managed Agents as examples.",
+        "url": "https://www.youtube.com/watch?v=_uyN-ie7L9g"
+      },
+      {
+        "naslov": "Datasette Apps demo",
+        "kanal": "Simon Willison",
+        "opis": "Simon shows how to build small HTML+JS apps that query your database from a sandbox.",
+        "url": "https://www.youtube.com/watch?v=nOL3aDkAjZg"
+      },
+      {
+        "naslov": "AI Engineer Sydney 2026 Keynote Livestream | Day 2",
+        "kanal": "AI Engineer",
+        "opis": "Broadcast of the conference's second day, with talks on the state of open-source AI (Mozilla) and on who maintains open agent tools.",
+        "url": "https://www.youtube.com/watch?v=ijF-QqQzsZM"
+      }
+    ]
+  },
+  "nedeljni": null
+}
