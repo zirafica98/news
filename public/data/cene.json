@@ -1,6 +1,6 @@
 {
-  "datum": "2026-12-06",
-  "azurirano": "2026-12-06T03:04:22.901Z",
+  "datum": "2026-12-07",
+  "azurirano": "2026-12-07T03:04:21.098Z",
   "izvor": {
     "naziv": "OpenRouter",
     "url": "https://openrouter.ai/models"
@@ -173,18 +173,18 @@
           "id": "openai/gpt-5.6-sol",
           "naziv": "GPT-5.6 Sol",
           "provajder": "openai",
-          "ulaz": 5,
-          "izlaz": 30,
+          "ulaz": 5.5,
+          "izlaz": 33,
           "objavljen": "2026-07-09",
           "kontekst": 1050000,
-          "kesUlaz": 0.5,
+          "kesUlaz": 0.55,
           "promena7": {
-            "ulaz": 25,
-            "izlaz": 50
+            "ulaz": 37.5,
+            "izlaz": 65
           },
           "promena30": {
-            "ulaz": 25,
-            "izlaz": 50
+            "ulaz": 37.5,
+            "izlaz": 65
           },
           "prethodnik": null
         },
@@ -217,24 +217,24 @@
           "id": "deepseek/deepseek-v4-pro-0813",
           "naziv": "DeepSeek V4 Pro 0813",
           "provajder": "deepseek",
-          "ulaz": 0.1307,
+          "ulaz": 0.3,
           "izlaz": 4.4,
           "objavljen": "2026-08-12",
           "kontekst": 1048576,
-          "kesUlaz": 0.13,
+          "kesUlaz": 0.3,
           "promena7": {
-            "ulaz": 30.8,
+            "ulaz": 200.3,
             "izlaz": -12
           },
           "promena30": {
-            "ulaz": 26.9,
-            "izlaz": 7.1
+            "ulaz": 157.5,
+            "izlaz": -5.6
           },
           "prethodnik": {
             "naziv": "DeepSeek V4 Pro 0423",
             "ulaz": 0.89,
             "izlaz": 1.5069,
-            "razlikaUlaz": -85.3,
+            "razlikaUlaz": -66.3,
             "razlikaIzlaz": 192
           }
         },
@@ -372,8 +372,8 @@
             "izlaz": -15.3
           },
           "promena30": {
-            "ulaz": 11.8,
-            "izlaz": -4
+            "ulaz": -1.4,
+            "izlaz": -15.3
           },
           "prethodnik": {
             "naziv": "DeepSeek V4 Flash 0731",
@@ -412,18 +412,18 @@
           "id": "z-ai/glm-5.3-flash",
           "naziv": "GLM 5.3 Flash",
           "provajder": "z-ai",
-          "ulaz": 0.15,
-          "izlaz": 0.5,
+          "ulaz": 0.0356,
+          "izlaz": 0.0815,
           "objavljen": "2026-08-26",
           "kontekst": 1048576,
           "kesUlaz": 0.03,
           "promena7": {
-            "ulaz": 0,
-            "izlaz": 0
+            "ulaz": -66.1,
+            "izlaz": -76
           },
           "promena30": {
-            "ulaz": 0,
-            "izlaz": 0
+            "ulaz": -76.3,
+            "izlaz": -83.7
           },
           "prethodnik": null
         },
@@ -450,6 +450,66 @@
     }
   ],
   "promene": [
+    {
+      "id": "deepseek/deepseek-v3.2",
+      "datum": "2026-12-07",
+      "ulazPre": 0.259,
+      "izlazPre": 0.8,
+      "ulaz": 0.28,
+      "izlaz": 0.42,
+      "naziv": "DeepSeek V3.2",
+      "provajder": "deepseek"
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "datum": "2026-12-07",
+      "ulazPre": 0.1307,
+      "izlazPre": 4.4,
+      "ulaz": 0.3,
+      "izlaz": 4.4,
+      "naziv": "DeepSeek V4 Pro 0813",
+      "provajder": "deepseek"
+    },
+    {
+      "id": "google/gemma-3-27b-it",
+      "datum": "2026-12-07",
+      "ulazPre": 0.08,
+      "izlazPre": 0.45,
+      "ulaz": 0.08,
+      "izlaz": 0.16,
+      "naziv": "Gemma 3 27B",
+      "provajder": "google"
+    },
+    {
+      "id": "openai/gpt-5.6-sol",
+      "datum": "2026-12-07",
+      "ulazPre": 5,
+      "izlazPre": 30,
+      "ulaz": 5.5,
+      "izlaz": 33,
+      "naziv": "GPT-5.6 Sol",
+      "provajder": "openai"
+    },
+    {
+      "id": "qwen/qwen3.6-35b-a3b",
+      "datum": "2026-12-07",
+      "ulazPre": 0.116,
+      "izlazPre": 0.867,
+      "ulaz": 0.12,
+      "izlaz": 0.9,
+      "naziv": "Qwen3.6 35B A3B",
+      "provajder": "qwen"
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "datum": "2026-12-07",
+      "ulazPre": 0.15,
+      "izlazPre": 0.5,
+      "ulaz": 0.0356,
+      "izlaz": 0.0815,
+      "naziv": "GLM 5.3 Flash",
+      "provajder": "z-ai"
+    },
     {
       "id": "deepseek/deepseek-chat",
       "datum": "2026-12-06",
@@ -589,66 +649,6 @@
       "izlaz": 4,
       "naziv": "Kimi K2.6",
       "provajder": "moonshotai"
-    },
-    {
-      "id": "moonshotai/kimi-k3",
-      "datum": "2026-12-05",
-      "ulazPre": 0.192,
-      "izlazPre": 16,
-      "ulaz": 0.192,
-      "izlaz": 15.9,
-      "naziv": "Kimi K3",
-      "provajder": "moonshotai"
-    },
-    {
-      "id": "openai/gpt-oss-120b",
-      "datum": "2026-12-05",
-      "ulazPre": 0.03,
-      "izlazPre": 0.187,
-      "ulaz": 0.09,
-      "izlaz": 0.36,
-      "naziv": "gpt-oss-120b",
-      "provajder": "openai"
-    },
-    {
-      "id": "qwen/qwen3.5-9b",
-      "datum": "2026-12-05",
-      "ulazPre": 0.085,
-      "izlazPre": 0.125,
-      "ulaz": 0.083,
-      "izlaz": 0.122,
-      "naziv": "Qwen3.5-9B",
-      "provajder": "qwen"
-    },
-    {
-      "id": "qwen/qwen3.6-35b-a3b",
-      "datum": "2026-12-05",
-      "ulazPre": 0.116,
-      "izlazPre": 0.867,
-      "ulaz": 0.111,
-      "izlaz": 0.835,
-      "naziv": "Qwen3.6 35B A3B",
-      "provajder": "qwen"
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash-0731",
-      "datum": "2026-12-04",
-      "ulazPre": 0.13,
-      "izlazPre": 0.23,
-      "ulaz": 0.0458,
-      "izlaz": 0.27,
-      "naziv": "DeepSeek V4 Flash 0731",
-      "provajder": "deepseek"
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "datum": "2026-12-04",
-      "ulazPre": 0.8882,
-      "izlazPre": 1.5082,
-      "ulaz": 0.89,
-      "izlaz": 1.5069,
-      "naziv": "DeepSeek V4 Pro 0423",
-      "provajder": "deepseek"
     }
   ],
   "noviModeli": [
