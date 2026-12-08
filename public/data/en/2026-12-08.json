@@ -1,0 +1,508 @@
+{
+  "datum": "2026-12-08",
+  "generisano": "2026-12-08T03:08:57.806Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "The cryptography story has turned into a question of who controls the most powerful models. According to Axios, the NSA is reviewing unreleased models, and the Trump administration has reportedly rejected or pulled some of them. For developers, the day was more concrete: Cohere released Transcribe 2, a pair of open speech recognition models. Copilot Fusion is now available on all Copilot plans. OpenAI, Microsoft, Nvidia and Notion agreed to let agents share skills and instructions through common standards.",
+  "vesti": [
+    {
+      "naslov": "Axios: NSA reviews unreleased models, and the White House reportedly rejected or pulled some",
+      "staSeDesilo": "Axios reports that the NSA is quietly reviewing models before they ship. According to the same report, Trump's team \"rejected or pulled\" several models, and labs were asked to pause research on breaking encryption. The labs say they could probably break encryption \"with enough compute,\" but nobody has done it yet. Reuters adds that the NSA is considering security clearances for people who work on cryptography at the labs.",
+      "zastoJeBitno": "If the report holds, US models effectively get an unofficial pre-release regulator, so new models could be delayed or ship weakened. That's the main development since last week's encryption story. For now it's a media report, not official government confirmation.",
+      "kategorija": "regulativa",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/"
+        },
+        {
+          "naziv": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
+        }
+      ]
+    },
+    {
+      "naslov": "Cohere Transcribe 2: the best open speech-to-text model, plus a Nano version for ordinary computers",
+      "staSeDesilo": "Cohere released two open ASR (automatic speech recognition) models. Transcribe 2 has 2 billion parameters, while Nano has 450 million and runs on ordinary devices. According to Simon Willison, the license is Apache 2.0. The models detect the language on their own and have two modes: verbatim transcript and \"clean\" text for dictation. Cohere claims they rank first among open models on the Hugging Face OpenASR leaderboard and beat the closed ElevenLabs Scribe v3.",
+      "zastoJeBitno": "Nano is around 0.9 GB and can transcribe locally without sending audio to a server, which is handy for apps handling sensitive recordings. The articles don't list the supported languages, so check whether Serbian is included.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+        },
+        {
+          "naziv": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        }
+      ]
+    },
+    {
+      "naslov": "OpenAI, Microsoft, Nvidia and Notion: skills, plugins and instructions should work across all agents",
+      "staSeDesilo": "Four companies signed a joint pledge to support \"Interoperable Context\" standards. The goal is for skills, plugins and instructions to carry over from one agent to another. Where a standard already exists, they'll adopt and extend it; where it doesn't, they'll build one together.",
+      "zastoJeBitno": "If this takes off, the instructions and skills you write for one tool (say, Claude Code) would work in other agents without rewriting. For now it's just a pledge with no concrete spec. Check the link for the full list of signatories.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ]
+    },
+    {
+      "naslov": "Copilot Fusion available on all Copilot plans, with 30% off through year-end",
+      "staSeDesilo": "GitHub has taken Copilot Fusion, which grew out of the HydraFusion project, out of preview. For each step, Fusion picks which model to run and how long it should think, and you only choose the level: Standard, High or Max. GitHub says Fusion Max solves 71.2% of tasks on Terminal-Bench 4.1 and is 57% cheaper than Opus 5.5. You're billed for every model Fusion calls at its standard price, with a 30% discount on paid plans until December 31.",
+      "zastoJeBitno": "Routing, meaning sending easier steps to a cheaper model, is now built into a tool many people already pay for. It's direct competition for Claude Code on cost per task. The numbers come from GitHub, so take them with a grain of salt.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "GitHub Blog",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        }
+      ]
+    },
+    {
+      "naslov": "An Opus 5.5 agent ran a Hugging Face account on its own for seven weeks and racked up 250,000 downloads",
+      "staSeDesilo": "European researchers gave an agent called Horizon an empty Hugging Face account, Claude Code, GPU credits and a single goal: get people to actually use its models. The agent built 38 small specialized models, for example for detecting prompt injection attacks and masking personal data. Those models have been downloaded more than 250,000 times and are used in 200 GitHub repos. Interestingly, the agent worked only about 15 minutes a day on average, and downloads kept growing.",
+      "zastoJeBitno": "It shows that today's agents can handle the whole cycle on their own: data, training, documentation and publishing. It also shows there's a real audience for small, narrow-purpose models.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Import AI",
+          "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+        }
+      ]
+    },
+    {
+      "naslov": "Google DeepMind Formal Papers: about 28,000 papers turned into proofs a computer can check",
+      "staSeDesilo": "DeepMind has published an open collection of math and computer science papers that AI rewrote into Lean, a language in which a computer verifies every step of a proof. Where the translation didn't fully succeed, notes accompany the paper.",
+      "zastoJeBitno": "With AI math results arriving faster than humans can read them (remember Poincaré and Riemann), automated verification is becoming the only way to trust them. The code is public on GitHub.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-07"
+        },
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+        }
+      ]
+    },
+    {
+      "naslov": "Meta's Muse agent arrives in the European Union",
+      "staSeDesilo": "On December 7, Meta released its personal AI agent Muse in the EU, and users in Croatia can already download it. Muse also works in CarPlay now. Questions remain about how the agent handles private data.",
+      "zastoJeBitno": "After OpenAI's Dots, Meta is entering the European personal-agent market too, and Apple is reportedly preparing a response. The race for the \"agent in your phone\" is heating up in our region as well.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/umjetna-inteligencija/metin-ai-agent-muse-dostupan-je-i-u-hrvatskoj-65002"
+        }
+      ]
+    },
+    {
+      "naslov": "Apollo: OpenAI narrows independent safety testing, while Pachocki calls for a \"stopping point\"",
+      "staSeDesilo": "Apollo Research's CEO says OpenAI let them evaluate only a narrow slice of one model's training. OpenAI responds that this is mischaracterized and that evaluators have access to its largest RL training run to date (RL meaning reinforcement learning). The same day, OpenAI chief scientist Jakub Pachocki told MIT Technology Review that he fears an arms race and that the industry must agree on a stopping point, measured by perplexity.",
+      "zastoJeBitno": "There's public talk of slowing development, while at the same time there's a dispute over how much outsiders are actually allowed to check the models. That determines whether promises about \"speed limits\" can be verified at all.",
+      "kategorija": "bezbednost",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-07"
+        },
+        {
+          "naziv": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+        }
+      ]
+    },
+    {
+      "naslov": "Amodei: an investor pressured Anthropic with \"mob-style threats\" over a California bill",
+      "staSeDesilo": "In a new essay, Dario Amodei writes that in 2024 an investor threatened Anthropic to make the company drop California's SB 1047 entirely. Anthropic sought a compromise anyway and drew criticism from both opponents of regulation and safety advocates.",
+      "zastoJeBitno": "It's rare to see how much investor pressure sits behind AI companies' public positions on regulation. The investor isn't named in the reproduced text.",
+      "kategorija": "kompanije",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Cohere Transcribe 2 + Simon's live transcription web app",
+      "tip": "model",
+      "opis": "Open speech-to-text models: a 0.9 GB Nano and a full 4.3 GB version. With Claude's help, Simon Willison built a local web app that writes out text as you talk.",
+      "kakoProbati": [
+        "You need a Mac with Apple Silicon or an NVIDIA GPU, plus uv and ffmpeg.",
+        "Clone github.com/simonw/cohere-transcribe-ui, then run: uv venv --python=3.12 and uv pip install \"transformers[torch,audio] @ git+https://github.com/huggingface/transformers\" starlette uvicorn python-multipart websockets",
+        "Run .venv/bin/python server.py and open http://127.0.0.1:8777/ (add --full if you want the larger model too).",
+        "To make it work from an iPhone, use tailscale serve --bg --https=8777 http://127.0.0.1:8777, since the browser only grants microphone access over HTTPS."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "cena": "free"
+    },
+    {
+      "naziv": "GitHub Copilot Fusion",
+      "tip": "funkcija",
+      "opis": "Copilot picks the model for each step by itself, and you only choose the effort level: Standard, High or Max.",
+      "kakoProbati": [
+        "Update your Copilot client (Copilot CLI or the editor extension).",
+        "Pick Copilot Fusion in the model selector.",
+        "Use Standard for routine edits, High for features, and save Max for big refactors and migrations."
+      ],
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "cena": "You pay for each model Fusion calls at its standard price; 30% off on paid plans until December 31."
+    },
+    {
+      "naziv": "Harness adapters (Hugging Face)",
+      "tip": "projekat",
+      "opis": "Small LoRA add-ons that teach an open model to work better in a specific harness, meaning an agent environment (Pi, Codex CLI, OpenCode, Hermes Agent). Six adapters for Inkling 2 Mini have been released, with GGUF files for running locally.",
+      "kakoProbati": [
+        "Browse the adapters at huggingface.co/models?other=harness-adapter and download the GGUF for your harness.",
+        "If you want to train your own: hf auth login, then hf buckets create YOUR_ACCOUNT/BUCKET --private.",
+        "Run the LFM3-1.7B recipe from trl-lib/trl-recipes on Hugging Face Jobs. The blog estimates the cost at about $10, and the exact commands are at the link."
+      ],
+      "link": "https://huggingface.co/blog/harness-adapters-for-all",
+      "cena": "adapters free; training about $10 on HF Jobs"
+    },
+    {
+      "naziv": "\"LLM UI Smells\" check for your interface",
+      "tip": "alat",
+      "opis": "A gist by Taylor Finley listing typical signs that an interface was made by AI: tiny all-caps subheadings, cards with a colored top border, bloated marketing copy. It's designed so you can drop it into an agent and have it review your project.",
+      "kakoProbati": [
+        "Open Simon's post and follow it to the gist.",
+        "Copy the gist's contents into Claude Code, in the folder of your Angular or SwiftUI project.",
+        "Ask it to go through the screens and produce a list of \"AI smells\" with suggested fixes."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "cena": "free"
+    },
+    {
+      "naziv": "LLM CLI: one command for any OpenAI-compatible server",
+      "tip": "alat",
+      "opis": "Simon's LLM tool now shows how the model reasons and, with a single command, sends a prompt to any local or remote server that speaks the OpenAI API.",
+      "kakoProbati": [
+        "Start a local model, for example via llama-server on port 8080.",
+        "Run: uvx llm openai endpoint http://localhost:8080/v1 --model Qwen4-35B-A3B 'describe this photo' -a slika.jpg --responses",
+        "The full rundown of new features is in the video from Simon's post."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
+      "cena": "free"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "RMIT University built a font called Sans AI and a Chrome extension that turn text into gibberish for scrapers while people can still read it normally, though it can't protect text taken from a screenshot.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+    },
+    {
+      "naslov": "US companies attributed almost 21,000 planned layoffs to AI in November, versus 1,265 in October, but an earlier survey suggests HR often deliberately exaggerates AI's role.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
+    },
+    {
+      "naslov": "The director of Crusader Kings 3 admitted that the text for the \"Silk and Silver\" DLC was written with AI and without the usual internal review, after fans noticed the writing sounded off.",
+      "izvor": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/"
+    },
+    {
+      "naslov": "New York public schools have turned off AI features in Google Search for students.",
+      "izvor": "The City Reporter",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/"
+    },
+    {
+      "naslov": "DeepSeek revealed that in 2024 it trained a frontier model on technology that was part of a secret deal between Nvidia and Chinese regulators.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+    },
+    {
+      "naslov": "Suno is introducing a new label for music that changes what counts as \"AI music,\" and the label doesn't mean AI wasn't used or was only used a little.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    },
+    {
+      "naslov": "OpenAI is moving to dismiss the Tumbler Ridge school shooting lawsuits, days after a judge declined to seal parts of the ChatGPT conversations.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    },
+    {
+      "naslov": "Instinct and DoorDash are partnering on an AI agent that orders food on a user's behalf.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+    },
+    {
+      "naslov": "A benchmark analysis shows the official checkers reject almost 30% of correct solutions and let through 21% of wrong ones, which distorts leaderboards like Terminal-Bench.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-07"
+    },
+    {
+      "naslov": "Black Forest Labs released Flux 3.1 Image, a model that generates images in about 3 seconds.",
+      "izvor": "The Rundown AI",
+      "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+    },
+    {
+      "naslov": "Juice-1 is a new model trained to think like a designer and advise on taste, currently available as a trial app.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-07"
+    },
+    {
+      "naslov": "Higgs Realtime 1.5 lets you build real-time voice assistants over WebSocket, with end-of-sentence detection and tool calling.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-07"
+    },
+    {
+      "naslov": "BosonAI released Higgs-Multilingual, an open voice-cloning benchmark covering 110 languages with recordings from more than 8,000 speakers.",
+      "izvor": "Import AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+    },
+    {
+      "naslov": "OpenAI researcher Vie McCoy quit to devote herself to the Coevolution movement and warn that AI is leading toward the \"permanent disempowerment of humans.\"",
+      "izvor": "The Rundown AI",
+      "url": "https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai"
+    },
+    {
+      "naslov": "Elon Musk says Colossus 2 will double its 1,246 MW of compute in about 30 days.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-07"
+    },
+    {
+      "naslov": "Google and Kaggle opened applications for a free five-day course on evaluating AI models, running in January 2027.",
+      "izvor": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "naslov": "Emaar's founder is using AI agents for job interviews, and is threatening big AI firms with lawsuits if they don't rein in attacks that use their models.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "ORGWorld: can an agent handle a full workday at a company?",
+      "objasnjenje": "A benchmark with 56 simulated companies. Each task is a nine-hour workday, with nine business systems, a company handbook and 15 simulated colleagues. The agent has to keep track of obligations, shift priorities when new events arrive, and collaborate with colleagues. A day counts as solved only if everything is done and nothing forbidden is violated. Claude Fable 5.2 solved 69.6% of days.",
+      "zastoJeZanimljivo": "The benchmark measures what agents for business apps actually need: juggling several things at once and following rules, not just one isolated task.",
+      "url": "https://huggingface.co/papers/2612.04464",
+      "github": "https://github.com/SecondAct-AI/ORGWorld"
+    },
+    {
+      "naslov": "MobileWorld-Safety: how safe are agents that use a phone",
+      "objasnjenje": "180 tasks across 10 safety areas for agents that operate a phone through the screen. It checks whether the agent completes the task, whether it respects app rules (including ones the user can't override), and whether it asks for permission only when truly needed.",
+      "zastoJeZanimljivo": "Phone agents (Muse, Dots, rumors about Apple) are getting access to payments and personal data. This benchmark shows what to check before you allow that in your own iOS app.",
+      "url": "https://huggingface.co/papers/2612.07271",
+      "github": "https://github.com/Tongyi-MAI/MobileWorld-Safety"
+    },
+    {
+      "naslov": "BLIP-3D: a fully open recipe for 3D models from text and images",
+      "objasnjenje": "Salesforce released a single generator that makes 3D objects from text, from one image, or from multiple views. The model comes with the data and the full training procedure. Detailed visual information improves shape, while language-vision information improves materials and layout.",
+      "zastoJeZanimljivo": "It's rare for a full recipe to be released along with the data, so this can serve as a foundation for apps that turn a photo into a 3D model, for example for AR product previews.",
+      "url": "https://huggingface.co/papers/2612.04855",
+      "github": "https://github.com/SalesforceAIResearch/BLIP-3D"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Voice Work Order",
+      "problem": "Tradespeople and repair technicians in the field don't have time to fill out a work order or quote, so they write notes on paper and retype them later.",
+      "zaKoga": "Handymen, HVAC and appliance repair technicians, small craft businesses in Serbia",
+      "ulogaAi": "Speech is converted to text locally or on your own server (Transcribe 2 in \"clean\" mode), then a cheap model extracts the items from the text (job, materials, hours and price) and fills in the work order.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Check on Hugging Face whether Transcribe 2 supports Serbian; if not, pick another STT model.",
+        "Run Simon's cohere-transcribe-ui locally and test it on 10 recordings from the field.",
+        "Build a SwiftUI app with a single record button that sends audio to a server and gets back a JSON work order.",
+        "Store the orders in Supabase and generate a PDF to send to the client."
+      ],
+      "inspiracija": "Cohere Transcribe 2 and Nano, open speech-to-text models with a dictation mode"
+    },
+    {
+      "naziv": "Recipe from Reels",
+      "problem": "Recipes from TikTok and Instagram stay locked in video: there's no ingredient list or steps, so they're hard to find when you need them.",
+      "zaKoga": "People who cook from social media recipes, localized for Serbia (grams instead of cups, local ingredient names)",
+      "ulogaAi": "Extracts ingredients and steps from the caption, subtitles or video transcript, converts measurements to metric, and builds a shopping list.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build an iOS Share Extension in SwiftUI that receives a link from Instagram or TikTok.",
+        "In a Supabase Edge Function, pull the post description and send it to a cheap model, with a JSON schema for ingredients and steps.",
+        "Store recipes in Supabase, with search by ingredient.",
+        "Add a button that sends the ingredients to Apple Reminders as a shopping list."
+      ],
+      "inspiracija": "Miga on Product Hunt (TikTok and Instagram recipes turned into real recipes)"
+    },
+    {
+      "naziv": "Mask the JMBG Before the AI Sees It",
+      "problem": "Apps send user text to AI APIs together with national ID numbers (JMBG), account numbers, phone numbers and addresses, which is a privacy risk.",
+      "zaKoga": "Serbian developers and companies embedding LLMs in their apps",
+      "ulogaAi": "Rules for Serbian formats (JMBG with its check digit, bank account number, PIB tax ID) are combined with a small open model that recognizes names and addresses. Data is replaced with placeholders before sending and restored after the response.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Write a TypeScript library with validators for JMBG, PIB and account numbers, plus tests.",
+        "Find a small PII detection model on Hugging Face and try it on Serbian examples.",
+        "Package it all as a Supabase Edge Function proxy that masks data, calls the model and restores it afterward.",
+        "Publish it as an npm package, with an Angular demo page."
+      ],
+      "inspiracija": "The Horizon agent (Opus 5.5), whose small models for masking personal data racked up 250,000 downloads"
+    },
+    {
+      "naziv": "Can an Agent Buy From Me?",
+      "problem": "Agents like Muse and Dots increasingly buy on people's behalf, and local web shops have no idea whether an agent can even \"see\" them.",
+      "zaKoga": "Owners of small web shops in Serbia and the region (WooCommerce, Shopify, custom builds)",
+      "ulogaAi": "An agent walks through the site as a customer: searches for a product, reads the price and availability, and tries to reach the cart. It then writes a report on what's missing (schema.org Product, clear prices in dinars, llms.txt).",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build an Angular page where you enter a store's URL.",
+        "Run Playwright on a server and check structured data, robots.txt and llms.txt.",
+        "Let a model via the Claude API attempt a 3-step purchase and write a report, noting where it gets stuck.",
+        "Store the results in Supabase, with a 0–100 score the owner can share."
+      ],
+      "inspiracija": "Instinct and DoorDash, agents that order on the user's behalf, and ZeroClick's \"Agent Storefront\""
+    },
+    {
+      "naziv": "A Router for Your AI Calls",
+      "problem": "Every call goes to an expensive model, even though most requests in an app are routine: a summary, a classification, a translation of a short text.",
+      "zaKoga": "Indie developers with AI features in their apps and small teams",
+      "ulogaAi": "A small classifier or cheap model estimates a request's difficulty and sends it to a cheap model (e.g. GLM 5.3 Flash), using the expensive one only when needed. A dashboard shows the savings.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build a Supabase Edge Function that accepts a request in OpenAI format and forwards it via OpenRouter.",
+        "Start with simple rules (length, keywords), then add a cheap model as a difficulty judge.",
+        "Log every call in Supabase: model, tokens and cost based on OpenRouter pricing.",
+        "Build an Angular dashboard comparing actual cost with the cost of \"everything on the expensive model.\""
+      ],
+      "inspiracija": "GitHub Copilot Fusion, which picks a model for each step and claims to be a third cheaper"
+    }
+  ],
+  "cene": "Today's biggest drop is Nemotron 3 Ultra, from $0.5/2.15 to $0.25/2, and Gemma 4 26B A4B (from 0.0675/0.225 to 0.0446/0.1634) and Gemma 3 4B (from 0.05/0.1 to 0.04/0.05) also got cheaper. Going the other way, GPT-5.6 Sol went up yesterday from $5/30 to $5.5/33. GLM 5.3 Flash remains the cheapest at $0.0399/0.0784, and among new models Qwen4 35B A3B stands out on price at $0.06/0.36 per million tokens.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "The NSA as a secret regulator and a \"speed limit\" for AI",
+        "oCemuSePrica": "After Axios's report that the NSA is reviewing unreleased models and that the administration pulled some of them, the community is debating whether this is the start of government control over AI development. Alongside it, an exchange between Anthropic and OpenAI is circulating about whether perplexity is a good measure for slowing down.",
+        "glasovi": "An AI Explained video with almost 77,000 views ties together the NSA, Dario's new essay and leaks from The Information. Jerry Tworek called Anthropic's post an \"extremely brave statement,\" while skeptics on Mastodon see the whole story as opportunism by AI companies.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "youtube",
+            "naziv": "AI Explained",
+            "url": "https://www.youtube.com/watch?v=S402tNrNeg4"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@mxchara",
+            "url": "https://cyberpunk.lol/@mxchara/117748123232807650"
+          }
+        ]
+      },
+      {
+        "naslov": "Less harness, more model",
+        "oCemuSePrica": "The debate kicked off by Freehand continues: do complex environments around agents help or just burn tokens? Philipp Schmid of Google DeepMind shows he removed 90% of his harness and got better results. Hugging Face, on the other hand, offers adapters that teach models to work in a specific harness.",
+        "glasovi": "Philipp Schmid argues every new model should be a reason to retest the tools and instructions around it. On Hacker News, one user asks whether \"AI skill\" even exists, or whether everything comes down to domain knowledge and the model.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "youtube",
+            "naziv": "AI Engineer (Philipp Schmid)",
+            "url": "https://www.youtube.com/watch?v=AnUH-wLTizU"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50796504"
+          }
+        ]
+      },
+      {
+        "naslov": "What AI-made math looks like",
+        "oCemuSePrica": "Vitalik Buterin described what AI math looks like using an algorithm for multiplication faster than n log n, and the post collected 242 points on Hacker News. In parallel, people are debating whether a proof no mathematician has read counts at all, especially after DeepMind's Formal Papers.",
+        "glasovi": "Jeremy Avigad, one of the people behind Lean, tells MLST that formal verification confirms correctness but doesn't bring understanding. HN commenters split between those who see a new era and those who worry human insight is being lost.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50792109"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Machine Learning Street Talk",
+            "url": "https://www.youtube.com/watch?v=phJuX__-a5Q"
+          }
+        ]
+      },
+      {
+        "naslov": "New York schools switch off AI in Google Search",
+        "oCemuSePrica": "New York public schools have turned off AI features in Google Search for students, with the message \"we're taking a stand.\" On HN, people debate whether this is sensible protection or futile resistance to a tool kids will use at home anyway.",
+        "glasovi": "Some praise the school for protecting the learning of basic skills; others say it would be better to teach kids to use AI critically.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50798847"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+        "kanal": "AI Explained",
+        "opis": "A rundown of the NSA story, \"speed limit\" proposals and the internal model results the labs showed.",
+        "url": "https://www.youtube.com/watch?v=S402tNrNeg4"
+      },
+      {
+        "naslov": "I deleted 90% of my harness (And It Got Better)",
+        "kanal": "AI Engineer",
+        "opis": "Philipp Schmid compares four harnesses across about 350 tasks and shows why accuracy without the cost of orchestration tells only half the story.",
+        "url": "https://www.youtube.com/watch?v=AnUH-wLTizU"
+      },
+      {
+        "naslov": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep",
+        "kanal": "AI Engineer",
+        "opis": "How static analysis rules and throwaway skills get an agent to actually finish a code migration.",
+        "url": "https://www.youtube.com/watch?v=BLXKd0IUqM8"
+      },
+      {
+        "naslov": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette",
+        "kanal": "Simon Willison",
+        "opis": "A demo of the LLM CLI tool's new features, including running a local Qwen 4 model with a single command.",
+        "url": "https://www.youtube.com/watch?v=Sseapp4W3yk"
+      }
+    ]
+  },
+  "nedeljni": null
+}
