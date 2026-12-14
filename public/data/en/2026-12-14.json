@@ -1,0 +1,464 @@
+{
+  "datum": "2026-12-14",
+  "generisano": "2026-12-14T03:08:09.180Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "A calmer day after the big launches. The community is still putting GPT-6.3 Astra through its paces, showing it builds animations and 3D scenes by writing code. OpenAI released 12 math manuscripts, including a proposed proof of the extended Riemann hypothesis, and Anthropic published a survey of nearly half a million Claude users.",
+  "vesti": [
+    {
+      "naslov": "OpenAI releases 12 math manuscripts, including a proposed proof of the extended Riemann hypothesis",
+      "staSeDesilo": "OpenAI published 12 new math papers. The biggest is a proposed proof of the extended Riemann hypothesis, around 150 pages long. Math professor Abhishek Saha says the proof reads like a \"psychedelic dream conjured up by a superhuman AI\" and barely resembles the math humans write. MIT's Andrew Sutherland reports the proofs passed verification in Lean, a program that mechanically checks whether a proof is correct.",
+      "zastoJeBitno": "If it holds up, this is one of the biggest math results so far, and it comes from a machine. It also shows a trend: AI output that humans struggle to read is increasingly checked by other software rather than by people. Until experts review it, it remains a proposed proof.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+        }
+      ]
+    },
+    {
+      "naslov": "GPT-6.3 Astra in practice: it makes \"video\" and 3D by writing code, and taught itself to run a microfilm scanner",
+      "staSeDesilo": "Simon Willison showed that Astra has no video model (OpenAI shut down Sora earlier this year). Instead, Astra first creates reference images with an image tool, then writes a full animation program: about 1,600 lines of C++ plus Python and JavaScript, with fluid simulation, narration and music. It builds 3D scenes through Blender and Three.js via Codex. Historian Mark Humphries also showed that, through Computer Use (the AI operating a computer like a human), Astra learned to run a robotic microfilm scanner in 20 minutes: 3.7 seconds per page, about 50 cents per roll of microfilm.",
+      "zastoJeBitno": "For developers, the takeaway is that Astra creates content by writing code and running other tools, not by generating it directly. That means you can edit the result and rerun it. Willison used the $200-a-month plan in \"Ultra\" mode; check the link for other plans.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/"
+        },
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic asked 490,000 Claude users what they think about AI: they want safer AI most, and fear losing the ability to think for themselves",
+      "staSeDesilo": "Anthropic ran 15-minute interviews with 490,074 users of Claude and Claude Code across 180 countries. The most common wish is safer AI development (32%), followed by better access (27%). Users in richer countries ask more for safety, while those in poorer ones complain that AI is too expensive. Around 215,000 people brought up dependence on AI unprompted, and 62% of them had already noticed it in themselves or others. Programmers and IT workers see only a small benefit for themselves (5% more positive than negative answers), and self-employed IT workers even see a slight negative.",
+      "zastoJeBitno": "The survey isn't representative because people opted in, but it shows users' biggest fear is losing their own thinking. If you build AI apps, that's an opening for features that nudge users to try first on their own.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+        },
+        {
+          "naziv": "Anthropic Institute",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        }
+      ]
+    },
+    {
+      "naslov": "Nvidia Nanolize: AI agents rewrite bloated projects with almost half the code",
+      "staSeDesilo": "Nvidia Research introduced Nanolize, a method in which AI agents rewrite open-source projects from scratch. The result has 45 to 59% less code on average, with all features intact. The agent that writes the code and the agent that writes the tests are strictly separated, so the AI can't \"rig\" the tests. The code is on GitHub; check the article for the link.",
+      "zastoJeBitno": "AI-generated code grows and piles up fast, and this is a practical recipe against it: have different agents write the tests and the implementation. You can apply the same principle in your own Claude Code work.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+        }
+      ]
+    },
+    {
+      "naslov": "Aleph Alpha Bienenelfe-Mini: a small open model for English and German that runs on a laptop",
+      "staSeDesilo": "Germany's Aleph Alpha released Bienenelfe-Mini, an MoE model (many \"expert\" sub-networks, with only some activated per token). It has 11.9 billion parameters but uses only 0.65 billion per token. It's licensed under Apache 2.0, has a 262K-token context, and the Q4 GGUF version takes about 8 GB, so it runs on a laptop. On Aleph Alpha's benchmarks it scores 65.5, above Qwen3.5 4B (59.4) and below Inkling 2 Mini (77.5).",
+      "zastoJeBitno": "This is a realistically local model for a Mac, with tool support and four reasoning levels. It's handy for apps that work with German text without sending data to the cloud. Serbian is not supported.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/"
+        },
+        {
+          "naziv": "Aleph Alpha blog",
+          "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/"
+        }
+      ]
+    },
+    {
+      "naslov": "Estimate: every 15 days, AI writes as much text as exists on the entire public internet",
+      "staSeDesilo": "An analysis by sid.ai estimates that in 2026 language models produced about 1.7 times more tokens than humans have ever written in digital form. According to the authors, this happened in late summer or early autumn. The numbers rest on many assumptions: the share of output tokens, the average price, and Chinese data that can't be verified.",
+      "zastoJeBitno": "The exact numbers are shaky, but the direction is clear: new text on the internet is increasingly written by AI. That affects search, training data, and the value of verified human-written content.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "sid.ai",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        },
+        {
+          "naziv": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50879862"
+        }
+      ]
+    },
+    {
+      "naslov": "Google DeepMind AlphaFold Kinome: 154 million predictions of which enzyme \"switches on\" which protein",
+      "staSeDesilo": "Building on AlphaFold 3, DeepMind created a model that, for a given site on a protein, ranks kinases, the enzymes that add a phosphate group and thereby switch proteins on or off. Over 154 million predictions for 6 species were published in the AlphaFold database. Accuracy is modest: the right enzyme shows up in the top 10 suggestions 47% of the time, but that's still the best result among the 6 methods tested.",
+      "zastoJeBitno": "For labs, this narrows an expensive search down to a shorter list of candidates. Code and weights will come only after peer review.",
+      "kategorija": "istrazivanje",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/"
+        }
+      ]
+    },
+    {
+      "naslov": "Stanford: agent teams organized on management principles solve more, but cost almost three times as much",
+      "staSeDesilo": "Stanford researchers applied decades of research on organizing human teams to AI agents. A system organized this way solved 78% of hard math problems, while agents working fully on their own solved 35%. The cost was almost three times higher than for a team of four agents.",
+      "zastoJeBitno": "When you build a multi-agent system, roles and communication rules give better results, but the token bill goes up. You have to weigh whether it's worth it.",
+      "kategorija": "istrazivanje",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Bienenelfe-Mini (local on Mac)",
+      "tip": "model",
+      "opis": "A small open MoE model for English and German, with tool calling and reasoning levels. The GGUF Q4 version is about 8 GB.",
+      "kakoProbati": [
+        "Install llama.cpp (e.g. `brew install llama.cpp`).",
+        "Run: `llama-server --temp 1.0 --top-p 0.99 --top-k 128 -hf Aleph-Alpha/Bienenelfe-Mini-GGUF:Q4_K_M`",
+        "Open the local web interface that llama-server prints in the terminal and chat in English or German.",
+        "For Python, use `transformers` (version after 5.27.0) with the model name `Aleph-Alpha/Bienenelfe-Mini`."
+      ],
+      "link": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF",
+      "cena": "free (Apache 2.0)"
+    },
+    {
+      "naziv": "shot-scraper video",
+      "tip": "alat",
+      "opis": "Simon Willison's CLI tool that records a video demo of a web app from a YAML \"storyboard\" file. The format is designed so an agent can easily write it.",
+      "kakoProbati": [
+        "Install: `pip install shot-scraper`, then `shot-scraper install` (installs a browser).",
+        "Run `shot-scraper video --help` to see the syntax.",
+        "Ask Claude Code: \"Read shot-scraper video --help and write a storyboard.yml that shows the main flow of my Angular app on localhost:4200\".",
+        "Run the command with that file and you get a video demo. There's an example on Willison's blog."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "cena": "free"
+    },
+    {
+      "naziv": "GPT-6.3 Astra for animation and 3D",
+      "tip": "funkcija",
+      "opis": "Astra makes animated clips and 3D scenes by generating images and writing code that animates them (C++, Python, Blender, Three.js).",
+      "kakoProbati": [
+        "In the ChatGPT app on iPhone, open a new \"Work\" session and pick GPT-6.3 Astra.",
+        "Give it a short task, e.g. a 15-second animation for an app intro.",
+        "For 3D, try Codex with Blender, or ask for a Three.js scene you open in the browser.",
+        "Check the reasoning trace to see which tools it used."
+      ],
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "cena": "check the link (Willison uses the $200/month plan)"
+    },
+    {
+      "naziv": "llmfit",
+      "tip": "projekat",
+      "opis": "A single command checks your CPU, RAM and GPU and recommends which open models and quantizations will run decently on your machine. Popular on GitHub Trending.",
+      "kakoProbati": [
+        "Open the GitHub page and follow the install instructions for your OS.",
+        "Run `llmfit` in the terminal on your Mac.",
+        "Compare the recommendations with the models you already have in Ollama or LM Studio."
+      ],
+      "link": "https://github.com/AlexsJones/llmfit",
+      "cena": "free"
+    },
+    {
+      "naziv": "Shannon (AI pentester for your own apps)",
+      "tip": "projekat",
+      "opis": "An open-source tool that reads the source code of a web app or API, finds possible attacks, and tries to carry them out to prove a vulnerability before production. Use it only on apps that are yours.",
+      "kakoProbati": [
+        "Clone the repo and read the README: you need a model API key.",
+        "Run a scan against a local or staging version of your own app, never someone else's site.",
+        "Review the report and fix the findings, e.g. Supabase RLS policies."
+      ],
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "cena": "free (you pay for model tokens)"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Wired tested Nano Banana 3 and concluded that precise editing of lighting, layers and text in images now makes telling a real photo from an edited one a serious problem.",
+      "izvor": "Wired",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+    },
+    {
+      "naslov": "Researchers found that video games like Tetris can slow down and distract AI agents carrying out cyberattacks.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "naslov": "According to TechCrunch, Apple is preparing a slate of products for the iPhone's 20th anniversary in 2027, including smart glasses.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+    },
+    {
+      "naslov": "Benjamin Todd argues that AI is progressing on \"messy\" tasks like legal analysis too, just later, and METR data shows the length of tasks AI can complete doubles every 2 to 5 months.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/"
+    },
+    {
+      "naslov": "Viral AI videos featuring Vikings use imagery close to far-right movements, TechCrunch warns.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+    },
+    {
+      "naslov": "Unitree released RobotSkills, an open library of 18 skills that lets its robots learn new tasks without additional model training.",
+      "izvor": "Habr",
+      "url": "https://habr.com/ru/articles/1119648/"
+    },
+    {
+      "naslov": "Claris released a development kit that lets you build and modify FileMaker apps on Mac using Claude Code and Codex.",
+      "izvor": "Mynavi (via Mastodon)",
+      "url": "https://mastodon.crazynewworld.net/@hans/117782407930061588"
+    },
+    {
+      "naslov": "Databricks showed Omnigent, a system where agents review pull requests through GitHub Actions and propose tested fixes on their own, with human approval.",
+      "izvor": "AI Engineer (YouTube)",
+      "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk"
+    },
+    {
+      "naslov": "Baseten introduced the vLLM Agentic API, which lets existing coding tools work with open models while the server manages conversation state and tools.",
+      "izvor": "AI Engineer (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8qaJcrhTraA"
+    },
+    {
+      "naslov": "Simon Willison released datasette-auth-atproto, a plugin for signing in to Datasette with a Bluesky account.",
+      "izvor": "Bluesky",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4kvnjxv5k2d"
+    },
+    {
+      "naslov": "Singapore is first on Counterpoint's AI cities ranking for the second year in a row, ahead of Seoul, while Abu Dhabi moved up to third.",
+      "izvor": "ICT Business",
+      "url": "https://www.ictbusiness.info/vijesti/singapur-zadrzao-vrh-globalne-ljestvice-ai-gradova-abu-dhabi-napredovao-na-trece-mjesto"
+    },
+    {
+      "naslov": "Danas carries an analysis arguing that AI will widen the income gap between machine owners and workers, not just between different occupations.",
+      "izvor": "Danas",
+      "url": "https://www.danas.rs/svet/vestacka-inteligencija-masine-radnici-dohotci/"
+    },
+    {
+      "naslov": "MarkTechPost published a detailed guide to how an LLM is trained, from cleaning web text to RL training for reasoning models.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "StreamJIT: an AI that watches live video and speaks up when something happens",
+      "objasnjenje": "The model handles the response separately from deciding when to notify you. That lets it follow a video stream and speak up at the right time, without waiting for you to ask. Compared with the base Qwen3-VL-4B model, it fulfills requests on time more often.",
+      "zastoJeZanimljivo": "A foundation for apps like \"tell me when the courier arrives\" or \"tell me when the baby wakes up\", using a small 4B model.",
+      "url": "https://huggingface.co/papers/2612.15490",
+      "github": "https://github.com/YXY0807/StreamJIT"
+    },
+    {
+      "naslov": "AnyTool-Agent: how to teach an agent a new API when there are no examples",
+      "objasnjenje": "From an API spec, the system creates tasks on its own, runs them in a sandbox (an isolated environment), and keeps only the ones that actually work. It then trains the agent on those verified examples. This helps the agent adapt faster to new and lesser-known APIs.",
+      "zastoJeZanimljivo": "If you're building an agent for a local or niche service the model knows nothing about, this is a recipe for generating its training data.",
+      "url": "https://huggingface.co/papers/2612.12533",
+      "github": "https://github.com/Siaaaaaa1/anytool-agent"
+    },
+    {
+      "naslov": "Vibrics: where user requests get lost in a video generation pipeline",
+      "objasnjenje": "For each request, it builds a list of criteria up front, and a judge agent then checks both the rewritten prompt and the finished video. This shows whether the request was lost when the prompt was rewritten or the generator failed to deliver it. The paper comes with a benchmark of 6,000 videos from five generators.",
+      "zastoJeZanimljivo": "The same approach (criteria locked in up front, then checking each stage) works for any multi-stage AI pipeline, not just video.",
+      "url": "https://huggingface.co/papers/2612.12662",
+      "github": "https://github.com/Siaaaaaa1/vibrics-project"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "One-click demo video",
+      "problem": "Recording a demo video for the App Store, your site or LinkedIn takes time and has to be redone after every UI change.",
+      "zaKoga": "Indie developers and small teams building web apps",
+      "ulogaAi": "Claude reads the app's routes and writes a storyboard.yml for shot-scraper video, then updates it automatically after UI changes.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Install shot-scraper and try `shot-scraper video --help` on your Angular app.",
+        "Write a Claude Code command (skill) that generates the storyboard from the Angular router.",
+        "Add a GitHub Action that re-records the video after every deploy and saves it as an artifact."
+      ],
+      "inspiracija": "Simon Willison's shot-scraper video"
+    },
+    {
+      "naziv": "Me first, then AI",
+      "problem": "People fear that AI will make them stop thinking for themselves (62% of those who brought it up in the Anthropic survey).",
+      "zaKoga": "Students, programmers and anyone who wants to keep their skills sharp",
+      "ulogaAi": "The user first enters their own attempt at an answer, and only then gets the AI answer, with a comparison and a score for how close they came. The app tracks progress.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "SwiftUI screen: a question, a \"my attempt\" field, and a button that unlocks the AI answer.",
+        "Supabase table for attempts and an Edge Function that calls Claude Haiku and compares the answers.",
+        "An iPhone widget with a streak of \"I tried first\" days."
+      ],
+      "inspiracija": "Anthropic's survey of 490,000 Claude users"
+    },
+    {
+      "naziv": "Family archive from a box",
+      "problem": "Old letters, photos and documents (often handwritten in Cyrillic) sit in boxes, unorganized and unsearchable.",
+      "zaKoga": "Families in Serbia and the region, genealogy researchers",
+      "ulogaAi": "A vision model recognizes the text and date, suggests a file name and short description, and search works by people, places and years.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "An iOS scanner using VisionKit (VNDocumentCameraViewController) for quickly scanning multiple pages in a row.",
+        "An Edge Function that sends the image to a multimodal model and returns JSON (text, date, people, suggested name).",
+        "Supabase Storage and full-text search over the extracted text.",
+        "PDF export by person or year for sharing with relatives."
+      ],
+      "inspiracija": "GPT-6.3 Astra taught itself to operate a microfilm scanner for archives"
+    },
+    {
+      "naziv": "Code diet",
+      "problem": "Projects built with AI bloat quickly: dead code, duplicated services, unnecessary dependencies.",
+      "zaKoga": "Developers who use Claude Code or Codex heavily",
+      "ulogaAi": "One agent writes behavior tests for a module, and another, without access to those tests, writes a shorter version. The tool shows the savings in lines of code and whether the tests pass.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Look at Nanolize's code on GitHub (link in the article) and how it separates the agents.",
+        "Build a CLI that runs two separate Claude Code sessions with different file permissions for a chosen Angular module.",
+        "Markdown report: lines before and after, test results, a diff for review."
+      ],
+      "inspiracija": "Nvidia Nanolize"
+    },
+    {
+      "naziv": "German for work, locally",
+      "problem": "Many people from Serbia are learning German to work in Germany and Austria (care, trades, IT), and practicing conversation and getting letters corrected is expensive.",
+      "zaKoga": "People preparing for work in German-speaking countries",
+      "ulogaAi": "Bienenelfe-Mini runs locally and conducts mock interviews, correcting emails and cover letters in German. Explanations in Serbian come from a stronger model via API.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Run the Bienenelfe-Mini GGUF through llama-server and test correcting German texts.",
+        "An Angular web app with scenarios (interview, patient conversation, email to a boss).",
+        "For Serbian explanations, add a call to a cheap API model, and use Supabase for history and progress."
+      ],
+      "inspiracija": "Aleph Alpha Bienenelfe-Mini"
+    }
+  ],
+  "cene": "DeepSeek V4.1 Flash got cheaper today: output fell from $0.48 to $0.1992 per million tokens. Nemotron 3.5 Lightning dropped from $0.05/$0.16 to $0.02/$0.09, and Kimi K2.7 Code came down from $0.8892/$4.3 to $0.63/$3.5. Qwen3.8 27B (from $0.06/$1.96 to $0.45/$3) and DeepSeek V4.1 Flash 1017 (from $0.15/$0.6 to $0.3/$1.2) got pricier. The cheapest in the fast-model class is DeepSeek V4.1 Flash ($0.0498/$0.1992), the new Qwen4 35B A3B costs just $0.024/$0.144, and the new GPT-6.3 Astra ($8/$40) is cheaper than GPT-6 Astra ($10/$50).",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "GPT-6.3 Astra as a \"slop machine\" and 3D studio",
+        "oCemuSePrica": "After 48 hours of public availability, people are testing what Astra makes when asked for a video or a 3D scene. Matthew Berman gave it the prompt \"make the biggest AI slop video you can\", and Simon Willison repeated the test and showed that a hand-written C++ animation program is behind it all, not a video model. The debate is whether this is a real creative tool or just an impressive demo.",
+        "glasovi": "Simon Willison is thrilled with the capabilities but criticizes ChatGPT memory quietly injecting personal details into the prompt. Berman shares examples that are spreading across social media.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "Simon Willison",
+            "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z"
+          }
+        ]
+      },
+      {
+        "naslov": "Does AI write the entire internet every 15 days?",
+        "oCemuSePrica": "The sid.ai analysis collected 360 points and over 240 comments on Hacker News. People are debating what it means for the quality of the web, for search, and for training future models on AI-written text.",
+        "glasovi": "Some think the estimates lean too heavily on assumptions (Chinese figures, average token price), while others say the direction is undeniable regardless of the exact number.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50879862"
+          }
+        ]
+      },
+      {
+        "naslov": "AI agent and HDCP 2.x protection on HDMI",
+        "oCemuSePrica": "A post claiming an AI agent broke HDCP 2.x, the content protection on HDMI cables, using private keys from 303 monitor models, got 449 points on Hacker News. We couldn't verify the details because the original article wasn't available, so take this with a grain of salt.",
+        "glasovi": "The discussion centers on how much the AI contributed versus how much the keys were leaking from devices anyway. Also mentioned is that AI agents are increasingly doing security research.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50869724"
+          }
+        ]
+      },
+      {
+        "naslov": "How far ahead the labs are internally compared to what we've seen",
+        "oCemuSePrica": "After Amodei's 60 Minutes interview and an essay by Dwarkesh Patel, Matthew Berman posted a video saying Anthropic is \"way further ahead than we thought\". Patel argues that Anthropic and OpenAI should release their secret internal models. The video has over 135,000 views.",
+        "glasovi": "Berman and Patel see a big gap between internal and public models. Skeptics note that part of this is marketing and the claims can't be verified from the outside.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "youtube",
+            "naziv": "Matthew Berman",
+            "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
+          }
+        ]
+      },
+      {
+        "naslov": "Bienenelfe-Mini: a small MoE model punching above its class",
+        "oCemuSePrica": "The community notes that a model with 0.65 billion active parameters beats Qwen3.5 4B on Aleph Alpha's benchmarks. The release of checkpoints from every training stage is especially praised, which is useful for researchers.",
+        "glasovi": "The Machine Learning account on Bluesky highlights the ratio of size to results. Others point out that the benchmarks were published by Aleph Alpha itself.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "Machine Learning",
+            "url": "https://bsky.app/profile/machinelearning.bsky.social/post/3n4kpydjnq22l"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Anthropic Is WAY Further Ahead Than We Thought",
+        "kanal": "Matthew Berman",
+        "opis": "Commentary on Amodei's 60 Minutes interview and the debate about the labs' secret internal models.",
+        "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
+      },
+      {
+        "naslov": "Keep the Harness, Own Your Inference",
+        "kanal": "AI Engineer",
+        "opis": "How to keep the coding tools you already use while running them on open models through the vLLM Agentic API.",
+        "url": "https://www.youtube.com/watch?v=8qaJcrhTraA"
+      },
+      {
+        "naslov": "Agentic Code Review with Omnigent",
+        "kanal": "AI Engineer",
+        "opis": "Databricks shows how agents review pull requests and propose tested fixes on their own through GitHub Actions.",
+        "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk"
+      }
+    ]
+  },
+  "nedeljni": null
+}
