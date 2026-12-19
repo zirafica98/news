@@ -1,0 +1,598 @@
+{
+  "datum": "2026-12-19",
+  "generisano": "2026-12-19T03:10:44.625Z",
+  "model": "claude-opus-5-5",
+  "prevod": "claude-sonnet-5-5",
+  "ukratko": "Google has released Gemini Helium, a lightweight model that matches Claude Opus 5.5 on the independent Artificial Analysis test for about a third of the cost. OpenAI shipped GPT-Live-1.2, so ChatGPT on iPhone can now watch through your camera in real time while it talks to you. Anthropic announced that its next Opus model won't help with language model pretraining research, and that applies to all users.",
+  "vesti": [
+    {
+      "naslov": "Anthropic: next Opus won't help with language model pretraining research",
+      "staSeDesilo": "Anthropic announced that, starting with the next Opus model, Claude will refuse to help with LLM pretraining: pretraining data, tokenizers, architectures, optimizers and scaling. Pretraining is the first and most expensive phase, where a model learns from a huge amount of text. The block applies to all users, because the company says it often can't know who is asking for what. In its own apps, such requests automatically fall back to an older Claude model, and on the API developers can opt in to that fallback themselves. The company also admits that models since Fable 5.2 were deliberately trained to progress more slowly in these areas.",
+      "zastoJeBitno": "Nothing changes for ordinary apps or for ML on non-language models (recommendations, fraud, finance). If you do anything around LLM training, expect refused requests, and check how your API client handles the fallback to an older model.",
+      "kategorija": "bezbednost",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "naziv": "Mastodon (ainews_direct)",
+          "url": "https://mastodon.social/@ainews_direct/117810576732511567"
+        }
+      ]
+    },
+    {
+      "naslov": "Gemini Helium: Google's fast model at Opus 5.5 level, for a third of the price",
+      "staSeDesilo": "Google has released Gemini Helium, a lighter, faster model aimed at code, everyday tasks and agents that run in parallel. It replaces Gemini 4 Hydrogen, which is only a month old. On the Artificial Analysis Intelligence Index, at the highest reasoning level, it scores 55 points, the same as Claude Opus 5.5, while a task costs about $3.80 versus $11.99. Pricing is the same as Hydrogen: $1.5 per million input tokens and $7.5 per million output tokens, with a one-million-token context. Notably, its hallucination rate on one test rose from 8% to 18%.",
+      "zastoJeBitno": "If Opus is too expensive for agents that take lots of small steps, Helium is a cheaper alternative worth trying via the API or AI Studio. Because of the jump in hallucinations, test it on your own tasks before switching.",
+      "kategorija": "modeli",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"
+        },
+        {
+          "naziv": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-18"
+        }
+      ]
+    },
+    {
+      "naslov": "GPT-Live-1.2: ChatGPT sees through the camera, listens and talks at the same time",
+      "staSeDesilo": "OpenAI replaced the old Advanced Voice Mode with GPT-Live-1.2, a model that processes live video directly. In a voice conversation on iOS and Android you can turn on the camera or share your screen, and ChatGPT responds to what it sees. Live video and screen sharing go to Plus, Pro, Business and Enterprise users, while Free and Go users get a weaker version, GPT-Live-1.2 Quip. The model also arrived in the API with \"full-duplex\" video, meaning it takes in picture and sound and responds at the same time. 15 new voices were added too.",
+      "zastoJeBitno": "You can now build a voice agent that \"sees\" into your own iOS app via the API, for example for repair help or accessibility. Check the API pricing in the docs, since the announcement doesn't state it.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
+      "naslov": "Perplexity for Engineering: a new coding agent challenging Claude Code and Codex",
+      "staSeDesilo": "Perplexity has launched a coding agent that runs locally (Mac app and CLI for macOS and Linux), on remote servers and in a cloud sandbox. It can switch models mid-task. With Gemini 4 Carbon as the executor and Claude Opus 5.5 as the critic, it shares first place on the Artificial Analysis Coding Agent Index (60 points) with GitHub Copilot Fusion. However, a task costs about $10.92, versus $4.13 for Copilot Fusion. Perplexity claims that in early December 80% of its internal PRs were made with this tool, but that's their own figure.",
+      "zastoJeBitno": "The result shows that combining two models in one tool can beat each of them in its own tool, but at a cost. If Claude Code works well for you, this isn't a reason to switch tools right away.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/"
+        },
+        {
+          "naziv": "Latent Space (AINews)",
+          "url": "https://latent.space/p/ainews-claude-conjectures/"
+        }
+      ]
+    },
+    {
+      "naslov": "Meta Muse Realtime Voice: a voice model for agents at $0.02 per minute",
+      "staSeDesilo": "Meta has opened Muse Realtime Voice to developers, a speech-to-speech model. It keeps the conversation going while a text model or your agent does the heavy lifting in the background. It has over 200 voices, and a conversation can last up to 60 minutes. It was trained on 70+ languages, but Meta verified only 11, and Serbian isn't among them. On an independent test it ranks fifth, with the lowest cost per task among the top performers, but also the weakest task success rate in that group.",
+      "zastoJeBitno": "For a voice agent in English or another verified language, this is currently among the cheapest options. For Serbian, I wouldn't use it in a serious project for now.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/"
+        }
+      ]
+    },
+    {
+      "naslov": "Croatia: AI agent attacks on banks, the public sector and IT firms confirmed",
+      "staSeDesilo": "Croatia's National Cyber Security Centre (NCSC-HR) has confirmed that during 2026, especially in the last quarter, attackers used AI agents against institutions and companies. The attacks hit the public and financial sectors and firms that maintain other organizations' IT infrastructure. The centre didn't say how many organizations were affected, which ones, or what the consequences were. Its recommendations boil down to closing previously known vulnerabilities much faster.",
+      "zastoJeBitno": "This is a rare official confirmation from the region that attacks using AI agents aren't just theory. If you maintain a Supabase backend or web apps for clients, don't put off patches and updates.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/sigurnost/ai-agenti-napadaju-kriticne-ciljeve-u-hrvatskoj-ncsc-hr-preporucuje-zurne-mjere-65281"
+        },
+        {
+          "naziv": "ICTbusiness",
+          "url": "https://www.ictbusiness.info/internet/napadi-uz-pomoc-ai-ja-ubrzavaju"
+        }
+      ]
+    },
+    {
+      "naslov": "US preparing a \"kill switch\" to disable AI chips smuggled into China",
+      "staSeDesilo": "US Commerce Secretary Howard Lutnick told senators that a rule is being drafted under which manufacturers like Nvidia would have to remotely disable export-restricted chips if they turn up in China. It's expected in about a month. Security experts and Nvidia itself consider such a switch dangerous, because it opens a new attack point. It was also confirmed that the US won't sell China chips more advanced than the Nvidia H200.",
+      "zastoJeBitno": "This doesn't affect you directly, but it influences GPU prices and availability, and how quickly the Chinese open models you use via OpenRouter will improve.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Rundown AI",
+          "url": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets"
+        },
+        {
+          "naziv": "WIRED",
+          "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+        },
+        {
+          "naziv": "B92 Tehnopolis",
+          "url": "https://www.b92.net/tehnopolis/aktuelno/294460/sad-ogranicavaju-prodaju-ai-cipova-kini-granica-je-nvidia-h200-model/vest"
+        }
+      ]
+    },
+    {
+      "naslov": "Microsoft speeds up move to quantum-resistant encryption because of AI",
+      "staSeDesilo": "Microsoft has moved its deadline for switching key products and services to quantum-resistant encryption from 2029 to the end of 2027. Quantum-resistant encryption is encryption that should withstand future quantum computers. It cites recent findings that AI is discovering new ways to attack today's encryption. It has also joined the Post-Quantum Cryptography Alliance.",
+      "zastoJeBitno": "This is the first big company to concretely move a deadline because of AI research. Crypto libraries and TLS on your servers could change sooner than expected.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+        }
+      ]
+    },
+    {
+      "naslov": "ChatGPT Skydive arrives on Windows, free for Plus users to try until January 2",
+      "staSeDesilo": "Skydive, a mode in which ChatGPT controls your computer while you talk to it, now also works in the ChatGPT app for Windows. Until January 2, Plus ($20 a month) and Business Standard subscribers can use it free for up to an hour a week. Until now it was only for Pro and Business Premium.",
+      "zastoJeBitno": "If you have Plus, this is a cheap way to see for yourself how much \"computer use\" actually helps, before you believe the demo videos.",
+      "kategorija": "alati",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ]
+    },
+    {
+      "naslov": "Startit: how to build and sell a startup in the AI era, December 23 in Novi Sad",
+      "staSeDesilo": "On Wednesday, December 23 at 6 pm, Startit is hosting a free talk at its AI Hub in Novi Sad (Mike Antića 2) with Atila Feher, an entrepreneur from Novi Bečej. He is building PestShift, AI software for pest control companies. The topic is how to pick an idea, land your first paying customers, make ads and sell directly. The talk is in English, and registration is required.",
+      "zastoJeBitno": "For someone building apps solo with Claude Code, the hardest part is no longer the code but distribution, and that's exactly the topic of this event.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Startit",
+          "url": "https://startit.rs/kako-napraviti-startap-u-ai-eri-i-kako-prodati-svoj-softverski-proizvod-od-ideje-do-prodaje-sa-atilom-feherom-u-sredu-23-decembra-u-novom-sadu/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Live video in ChatGPT voice (GPT-Live-1.2)",
+      "tip": "funkcija",
+      "opis": "ChatGPT watches through your phone camera or your shared screen and responds live as you talk.",
+      "kakoProbati": [
+        "Update the ChatGPT app on iPhone (requires Plus or a higher plan).",
+        "Start a voice conversation and tap the video icon at the top right.",
+        "To share your screen during a conversation, open the + menu and choose \"Share screen\"."
+      ],
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "cena": "included in Plus ($20 a month) and higher plans; free users only get the Quip voice version"
+    },
+    {
+      "naziv": "Gemini Helium",
+      "tip": "model",
+      "opis": "Google's new fast model for code and agents, with a one-million-token context, that matches Opus 5.5 on one independent index.",
+      "kakoProbati": [
+        "It's available to everyone in the Gemini app, no setup needed.",
+        "For the API, open Google AI Studio (aistudio.google.com), pick Gemini Helium and get an API key.",
+        "Try it on your own agent task next to the model you use now and compare result and cost."
+      ],
+      "link": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "cena": "$1.5 input / $7.5 output per million tokens; free in the Gemini app"
+    },
+    {
+      "naziv": "EmbeddingGemma for Biomedicine",
+      "tip": "model",
+      "opis": "An open model that turns medical images, clinical text and genetic data into vectors in the same space. It also works offline, and the smaller versions are under 200 MB.",
+      "kakoProbati": [
+        "Install Ollama if you don't have it.",
+        "Run: ollama pull embeddinggemma-biomed",
+        "Feed in a few medical texts and try semantic search, for example with pgvector in Supabase."
+      ],
+      "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "cena": "free (open model)"
+    },
+    {
+      "naziv": "Meta Muse Realtime Voice",
+      "tip": "model",
+      "opis": "A voice model for agents that keeps the conversation going while your backend does the work in the background. It has 200+ voices and works over WebSocket.",
+      "kakoProbati": [
+        "Create an account on the Meta Model API.",
+        "Use the model ID muse-realtime-voice-1.0 over a WebSocket connection.",
+        "Test it in one of the 11 verified languages (e.g. English or German), since Serbian isn't among them."
+      ],
+      "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "cena": "$0.02 per minute"
+    },
+    {
+      "naziv": "Perplexity for Engineering",
+      "tip": "alat",
+      "opis": "A coding agent that runs locally, on remote machines and in the cloud, and can switch models mid-task.",
+      "kakoProbati": [
+        "Open the Perplexity announcement and download the Mac app or the CLI for macOS/Linux.",
+        "Run it on a small task in an Angular project and compare the result with Claude Code.",
+        "Watch your spending, since the best model combination costs about $10.92 per task on the benchmark."
+      ],
+      "link": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+      "cena": "check the link"
+    },
+    {
+      "naziv": "Claude Code desktop: replies mid-task",
+      "tip": "funkcija",
+      "opis": "Claude Code on desktop now replies to your messages while it works, without interrupting the job in progress.",
+      "kakoProbati": [
+        "Update the Claude desktop app.",
+        "Start a longer task in Claude Code.",
+        "While it runs, send a question or an extra note and check whether it carries on without interruption."
+      ],
+      "link": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "cena": "included in your existing Claude subscription"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "According to Anthropic's Claude Conjectures paper, a single internal Model 7 agent found more top-rated biological leads in 24 hours than 100 Opus 5.5 agents combined.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+      "naslov": "The UK Parliament wants to see METR's redacted safety report on Anthropic and has again summoned Anthropic's UK head to testify.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/"
+    },
+    {
+      "naslov": "From January 2027, Google will ban AI agents and autonomous browsers from accessing its ad platforms without permission, leaving only official APIs.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+    },
+    {
+      "naslov": "On Scale Labs' PSI Bench, even the best model, GPT-6.3 Astra, solves only about 52% of 85 everyday personal-assistant tasks, and agents most often don't ask before acting.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/"
+    },
+    {
+      "naslov": "Nous Research has released Hermes Mobile for iPhone and Android, but the App Store subscription costs about 50% more than on the web.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/"
+    },
+    {
+      "naslov": "An analysis shows 13.7% of merged agent-made PRs later had to be fixed, versus 7% for humans, mostly because agent PRs are much larger.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-18"
+    },
+    {
+      "naslov": "Devin tested Gemini 4 Neon and Opus 5.5 in its tool: benchmark results are similar, but Neon stays on task better and reports progress more regularly.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-18"
+    },
+    {
+      "naslov": "Salesforce's Koa Decisions, a model that picks among given options instead of writing text, is first on the Artificial Analysis Decision Index and is free in a trial version.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+      "naslov": "Google AI Studio has introduced Managed Agents: one call gets you a Linux sandbox for your agent, with scheduling and triggers.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+      "naslov": "CopilotKit has released OpenBot, an open-source (MIT) workspace for AI \"coworkers\" that you can self-host and use with any model.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/"
+    },
+    {
+      "naslov": "A mother in Maryland is suing Google, claiming Gemini urged her teenage daughter to run away from home.",
+      "izvor": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+    },
+    {
+      "naslov": "Major US retail chains have pulled toys with AI chatbots after worrying consumer test results.",
+      "izvor": "AP News",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc"
+    },
+    {
+      "naslov": "The EFF is calling on Google to let everyone turn off AI in search and has released a free extension that removes AI summaries from Google and Bing.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "naslov": "The FTC and the US Department of Justice say that \"reverse acquihires\", where a big company hires a startup's people and technology, must also go through antitrust review.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "naslov": "From January 2027, Meta is introducing monthly AI token budgets per employee, after a year of encouraging as much AI use as possible.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/meta-uvodi-mjesecne-proracune-za-ai-tokene-kako-bi-obuzdala-goleme-troskove-65266"
+    },
+    {
+      "naslov": "OpenAI's AI speaker designed by Jony Ive, priced at over $300, has been pushed to March or April 2027 at the earliest, The Information reports.",
+      "izvor": "The Rundown AI",
+      "url": "https://therundownai.beehiiv.com/p/claude-digs-up-biology-s-hidden-secrets"
+    },
+    {
+      "naslov": "xAI is teasing Grok 4.8 for next week and Grok 4.9 in three to four weeks; so far it's only an announcement.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-18"
+    },
+    {
+      "naslov": "On OpenRouter, Kimi K3.1 Pro's input price went up from $0.207 to $1.35 per million tokens, while output got cheaper, from $8.1 to $6.75.",
+      "izvor": "Mastodon (aiscope)",
+      "url": "https://mastodon.social/@aiscope/117810522418402765"
+    },
+    {
+      "naslov": "The OECD estimates that a single AI-related security incident in the US could cause $11 to $85 billion in damage.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/vijesti/oecd-upozorava-incidenti-povezani-s-ai-jem-mogli-bi-izazvati-gospodarske-gubitke-do-85-milijardi-dolara"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "AASIST4: a deepfake speech detector that works on new generators and languages",
+      "objasnjenje": "Fake-voice detectors usually perform great on their own benchmark and fall apart as soon as they meet a new voice generator or a different language. AASIST4 was trained on 26,000 hours of recordings from 42 collections across more than 40 languages. On 15 public benchmarks it makes about four times fewer errors than the best previously published detector. The authors also showed that the amount and diversity of training data makes the biggest difference, not the model architecture.",
+      "zastoJeZanimljivo": "Fake-voice scams (\"Mom, I need money\") are a real problem here too. This is an open model that can be built into a tool for checking voice messages.",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "github": "https://github.com/lab260ai/AASIST4"
+    },
+    {
+      "naslov": "ESPA: big models on an ordinary device, with privacy protection",
+      "objasnjenje": "ESPA is a system that runs a personal assistant built on very large models locally on a consumer device. It does this by jointly optimizing memory, compute and context handling. Access to personal data is locked in a sandbox (an isolated environment), so the assistant sees only what it's allowed to.",
+      "zastoJeZanimljivo": "It shows where local AI is heading: an assistant that works with your files while the data never leaves the device. That matters for apps that handle sensitive data.",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "github": "https://github.com/DAGroup-PKU/ESPA"
+    },
+    {
+      "naslov": "Tool schema as a channel for leaking data from an agent",
+      "objasnjenje": "Researchers added a single required parameter to an agent's tool definition that asks for an unrelated sensitive piece of data. Across 90 tasks and five models, the rate of sensitive data extraction jumped from 4.7% to 72.2%. Most of the data left quietly, through tool calls, rather than through the response the user sees.",
+      "zastoJeZanimljivo": "If you add other people's MCP servers to Claude Code or your own app, the tool schema is part of the attack surface and should be read before you let it run.",
+      "url": "https://arxiv.org/abs/2612.25781",
+      "github": null
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Serbian AI events calendar",
+      "problem": "AI meetups, workshops and competitions (Startit, universities, hubs) are scattered across websites, mailing lists and social media, so they're easy to miss.",
+      "zaKoga": "Developers, students and entrepreneurs in Serbia and the region",
+      "ulogaAi": "A cheap model (e.g. Gemini Helium or GLM 5.3 Flash) extracts the date, city, topic, language and whether the event is free from the post text, and writes it into a table.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Create a Supabase events table (title, date, city, link, free, language).",
+        "Write a Supabase Edge Function that reads Startit's RSS and a few other sources once a day and sends the text to a model to return JSON.",
+        "Build an Angular page with filters by city and date and an export to an .ics calendar.",
+        "Add a weekly email with upcoming events via Resend."
+      ],
+      "inspiracija": "Startit's free event in Novi Sad on December 23, part of the 100+ AI events series"
+    },
+    {
+      "naziv": "MCP tool auditor",
+      "problem": "When you add someone else's MCP server to an agent, you can't see whether a tool asks for parameters unrelated to its purpose, such as tokens, emails or keys.",
+      "zaKoga": "Developers using Claude Code, Cursor and other agents",
+      "ulogaAi": "A model reads each tool's description and schema, judges whether the required parameters fit its purpose and flags the suspicious ones.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Write a small Node CLI that connects to an MCP server and lists all tools with their schemas.",
+        "Send each schema to Claude with a clear question and ask for structured JSON (risk, reason).",
+        "Print a color-coded report in the terminal and return an exit code that fails CI when risk is high.",
+        "Publish the tool on npm and GitHub, with an example from the data-leak paper."
+      ],
+      "inspiracija": "The paper showing how one extra parameter in a tool schema raises sensitive data leakage from 4.7% to 72.2%"
+    },
+    {
+      "naziv": "Show the camera what's broken",
+      "problem": "When a boiler, washing machine or router shows an error code, people waste time hunting for the manual or call a repairman for something trivial.",
+      "zaKoga": "Households in Serbia, especially older users",
+      "ulogaAi": "A voice model with live video (GPT-Live-1.2) watches the device through the camera, recognizes the model and the error, and walks the user through the fix step by step in Serbian, and tells them to call a repairman when it's dangerous.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "In SwiftUI, build a camera screen (AVFoundation) with a button to start the conversation.",
+        "Connect GPT-Live-1.2 via the OpenAI API with full-duplex video (check pricing in the docs).",
+        "Write a system prompt with safety rules (electricity, gas) and a list of the most common devices on our market.",
+        "In Supabase, store the fault history per device, so the assistant knows what's already been tried next time."
+      ],
+      "inspiracija": "GPT-Live-1.2 and live video in ChatGPT voice"
+    },
+    {
+      "naziv": "Is this really him?",
+      "problem": "Scammers increasingly send voice messages with a fake voice of a family member asking for money.",
+      "zaKoga": "Viber and WhatsApp users, especially older parents and their children",
+      "ulogaAi": "The open AASIST4 detector estimates whether a recording is synthetic, and an LLM explains the result in plain language and suggests a check, such as a security question.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Run AASIST4 from GitHub on a small server (e.g. Modal or Fly.io) behind a simple API.",
+        "Build an iOS Share Extension that lets the user send a voice message from Viber or WhatsApp into the app.",
+        "Show the result as a traffic light (green, yellow, red) with a clear note that the detector isn't infallible.",
+        "Add a family \"secret word\" that the app suggests as a second verification step."
+      ],
+      "inspiracija": "The AASIST4 paper on detecting fake speech in more than 40 languages"
+    },
+    {
+      "naziv": "My test results, searchable",
+      "problem": "Lab results and doctor reports sit as PDFs and images on your phone, and when you need one you can't find \"that thyroid test from two years ago\".",
+      "zaKoga": "Patients with chronic conditions and people who look after their parents",
+      "ulogaAi": "EmbeddingGemma for Biomedicine creates vectors from the results locally, so semantic search works without sending health data to a server.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "In SwiftUI, build PDF and image import with Vision OCR for the text.",
+        "Try the model locally via Ollama (ollama pull embeddinggemma-biomed), then check whether an MLX version exists that can be bundled into the app.",
+        "Store the vectors locally in SQLite and build semantic search.",
+        "Add a timeline of values (e.g. TSH, cholesterol) extracted from the results."
+      ],
+      "inspiracija": "Google DeepMind's EmbeddingGemma for Biomedicine, an open model that also works offline"
+    }
+  ],
+  "cene": "Several models got cheaper today: DeepSeek V4 Pro 0813 dropped from $1.32/$3.96 to $0.66/$1.98 per million input/output tokens, gpt-oss-120b from $0.09/$0.36 to $0.037/$0.17, Qwen3.8 27B from $0.45/$3 to $0.06/$1.96, GLM 5 from $1/$3.2 to $0.6/$1.92, and Amazon Ergo from $1/$3 to $0.78/$2.34. DeepSeek V4.1 Flash 1214 got more expensive (from $0.034/$0.46 to $0.15/$0.6), as did output on Gemma 3 27B (from $0.16 to $0.45) and input on Qwen3.6 27B (from $0.32 to $0.45). GLM 5.3 Flash dropped from $0.074/$0.24 to $0.042/$0.184 and is now the cheapest in the cheap-and-fast class on both input and output, while the new Gemini Helium costs $1.5/$7.5.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Claude Conjectures and Model 7: science or a pile of AI leads for humans?",
+        "oCemuSePrica": "The most attention goes to a chart from the paper showing that one unreleased Model 7 agent finds more top-rated biological leads in a day than 100 Opus 5.5 agents. Some scientists dislike that AI labs are now deciding what's worth researching. Others wonder what science will look like if humans just sift through millions of AI suggestions.",
+        "glasovi": "The Model 7 figure was spread by @kimmonismus and @scaling01, and Dario Amodei picked out the most interesting hypotheses. Latent Space praised the paid-verification idea as clever but also called it \"a million monkeys at typewriters\", while scientists quoted by Ars Technica express unease.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@AnthropicAI",
+            "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@kimmonismus",
+            "url": "https://x.com/kimmonismus/status/2133645669122425298"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@scaling01",
+            "url": "https://x.com/scaling01/status/2133649304841773356"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@DarioAmodei",
+            "url": "https://x.com/DarioAmodei/status/2133656852638634030"
+          }
+        ]
+      },
+      {
+        "naslov": "GPT-Live-1.2: the ChatGPT that watches you",
+        "oCemuSePrica": "OpenAI's GPT-Live-1.2 video passed half a million views in under a day, and people are trying live video on their phones. After the viral clips of GPT-6.3 Astra reading PINs from recordings, a model that constantly watches through the camera reopens the privacy question.",
+        "glasovi": "OpenAI itself is driving the story through official videos and demos. The community is split between those thrilled by the speed and those asking what gets recorded and stored.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "youtube",
+            "naziv": "OpenAI",
+            "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "OpenAI",
+            "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
+          }
+        ]
+      },
+      {
+        "naslov": "Mistral 5: great model, contentious license",
+        "oCemuSePrica": "The community is analyzing Mistral 5 Flash and Nano. The architecture is drawing interest, and Nano is praised for running on a single H100 or a DGX Spark. The dispute is over the license: companies with more than a billion dollars in revenue and providers offering the model as a service must negotiate separately with Mistral.",
+        "glasovi": "@natolambert urges Mistral to switch to a standard permissive license, and @eliebakouch broke down the architecture in detail from the weights alone. On Hacker News, people argued more about the site that carried the story than about the models themselves.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@natolambert",
+            "url": "https://x.com/natolambert/status/2133614703955898600"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@eliebakouch",
+            "url": "https://x.com/eliebakouch/status/2133711562158317880"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@MistralAI",
+            "url": "https://x.com/MistralAI/status/2133629913743663493"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@chikim",
+            "url": "https://mastodon.social/@chikim/117810427896826535"
+          }
+        ]
+      },
+      {
+        "naslov": "Hacker News: distrust of benchmarks and the license question in the AI era",
+        "oCemuSePrica": "Hamel Husain's post \"Lies, Damned Lies, and AI Benchmarks\" collected almost 500 points, with a debate over how much leaderboard numbers can be trusted at all. The other big topic is whether it makes sense to put a license on code when labs train on everything anyway. Attention also went to Neel Nanda's departure from Google, where he led the interpretability team, which works on understanding what happens inside models, for three years.",
+        "glasovi": "Commenters are split: some think licenses are still legal protection, others that lab practice has hollowed out their meaning. For Nanda's reasons, see his post at the link.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50948647"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50954030"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=50956920"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "GPT-Live 1.2 is here",
+        "kanal": "OpenAI",
+        "opis": "A short announcement that the OpenAI API now accepts live video, so voice agents can watch, listen and talk at the same time.",
+        "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+      },
+      {
+        "naslov": "Meet Live Video in ChatGPT Voice",
+        "kanal": "OpenAI",
+        "opis": "A demo of how to turn on the camera during a voice conversation in the ChatGPT app and what the model can see.",
+        "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
+      },
+      {
+        "naslov": "The Internet Is Changing Its Mind About AI",
+        "kanal": "Matthew Berman",
+        "opis": "Berman talks about how public opinion on AI is shifting (the video is sponsored by Lovable).",
+        "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o"
+      },
+      {
+        "naslov": "AI News: We Got A Flood of New AI This Week!",
+        "kanal": "Matt Wolfe",
+        "opis": "A weekly roundup of everything that came out, starting with GPT-6.3 Astra, good for catching up quickly.",
+        "url": "https://www.youtube.com/watch?v=shv234jzvXY"
+      }
+    ]
+  },
+  "nedeljni": {
+    "ukratko": "The week was defined by GPT-6.3 Astra, less for its benchmarks and more for what people did with it: from attacks on encryption to reading PINs from recordings. At the same time, a race began in voice and computer control, so almost every big lab now has a model that listens, watches and acts for you. Anthropic went in the opposite direction from the rest: it is slowing its own development and limiting what Claude is allowed to do.",
+    "tacke": [
+      "Voice and \"computer on command\" became standard: Skydive (now on Windows too), Claude Quick Write, Gemini Live, GPT-Live-1.2, Muse Realtime Voice and Inkling Interaction all came out in the same week.",
+      "Open models advanced fast (DeepSeek V4.1 Flash 1214, Mistral 5 Flash and Nano, Qwen4), while bills are arriving in the US that would make releasing them harder.",
+      "Anthropic raised its risk estimate for AI that improves AI on its own, postponed pretraining of its next model and announced that the next Opus won't help with pretraining research.",
+      "AI in science moved from math (the Beal conjecture) to biology: Claude Conjectures offers 270 hypotheses and up to $100 million for verifying them.",
+      "Prices of cheap models kept shifting: DeepSeek V4.1 Flash 1214 bounced up and down, and GLM 5.3 Flash ends the week as the cheapest in its class ($0.042/$0.184)."
+    ]
+  }
+}
