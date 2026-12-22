@@ -25,6 +25,7 @@ export const routes: Routes = [
   { path: 'brief/:datum/ideas', data: naslov('nav.ideje'), loadComponent: ideje },
   { path: 'brief/:datum/social', data: naslov('nav.mreze'), loadComponent: mreze },
   { path: 'archive', data: naslov('nav.arhiva'), loadComponent: () => import('./pages/arhiva-page').then((m) => m.ArhivaPage) },
+  { path: 'search', data: naslov('nav.pretraga'), loadComponent: () => import('./pages/pretraga-page').then((m) => m.PretragaPage) },
   { path: 'saved', data: naslov('nav.sacuvano'), loadComponent: () => import('./pages/sacuvano-page').then((m) => m.SacuvanoPage) },
 
   // Stare srpske adrese (linkovi iz notifikacija, Telegrama i pretrage). Na sajtu ih preusmerava i vercel.json (301).

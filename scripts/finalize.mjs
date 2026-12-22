@@ -8,6 +8,7 @@
 //             npm run finalize -- --provera      (samo provera, bez objavljivanja)
 
 import { azurirajIndex, proveriIzdanje } from './izdanje.mjs';
+import { napraviPretragu } from './pretraga.mjs';
 import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { PUBLIC_DIR, STATE_FILE, datumIzArgumenata, normalizeUrl, paths, readJson, writeJson } from './lib.mjs';
@@ -124,30 +125,4 @@ ${[...strane.map((s) => url(s, danas)), ...sviDani.map((e) => url(`/brief/${e.da
 </urlset>
 `,
   );
-}
-
-/**
- * Sitan spisak svega objavljenog, za pretragu na sajtu bez servera.
- * Pravi se iznova od svih izdanja, da bi obuhvatio i ranije dane.
- */
-async function napraviPretragu() {
-  const index = await readJson(paths.index, []);
-  const kratko = (t) => (t.length > 160 ? `${t.slice(0, 160).trimEnd()}…` : t);
-  const dani = [];
-  for (const { datum: d } of index) {
-    const iz = await readJson(paths.izdanje(d), null);
-    if (!iz) continue;
-    dani.push({
-      datum: d,
-      stavke: [
-        ...iz.vesti.map((v) => ({ tip: 'vest', naslov: v.naslov, tekst: kratko(v.staSeDesilo) })),
-        ...(iz.kratkeVesti ?? []).map((v) => ({ tip: 'kratka', naslov: v.naslov, url: v.url })),
-        ...iz.novo.map((n) => ({ tip: 'novo', naslov: n.naziv, tekst: kratko(n.opis) })),
-        ...iz.istrazivanje.map((r) => ({ tip: 'istrazivanje', naslov: r.naslov, tekst: kratko(r.objasnjenje) })),
-        ...iz.ideje.map((i) => ({ tip: 'ideja', naslov: i.naziv, tekst: kratko(i.problem) })),
-        ...(iz.mreze?.teme ?? []).map((t) => ({ tip: 'tema', naslov: t.naslov, tekst: kratko(t.oCemuSePrica) })),
-      ],
-    });
-  }
-  await writeJson(paths.pretraga, dani);
 }

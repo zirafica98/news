@@ -1,5 +1,5 @@
 <header class="sticky top-0 z-20 border-b border-slate-900 bg-slate-950/90 pt-[env(safe-area-inset-top)] backdrop-blur">
-  <div class="mx-auto flex h-14 max-w-2xl items-center justify-between gap-4 px-4 lg:h-16 lg:max-w-5xl">
+  <div class="mx-auto flex h-14 max-w-2xl items-center justify-between gap-2 px-4 sm:gap-4 lg:h-16 lg:max-w-5xl">
     <a routerLink="/" class="flex shrink-0 items-center gap-2 font-semibold text-white">
       <img src="/icon-192.png" alt="" width="28" height="28" class="size-7 rounded-lg" /> AI Morning Brief
     </a>
@@ -28,9 +28,25 @@
       </ul>
     </nav>
 
+    <!-- Na telefonu ikonice: sa tekstom zaglavlje ne staje u širinu ekrana. -->
     <div class="flex items-center gap-1 text-sm">
-      <a routerLink="/archive" routerLinkActive="bg-slate-800 text-white" ariaCurrentWhenActive="page" class="rounded-full px-3 py-1.5 text-slate-400 hover:text-white">{{ t('nav.arhiva') }}</a>
-      <a routerLink="/saved" routerLinkActive="bg-slate-800 text-white" ariaCurrentWhenActive="page" class="rounded-full px-3 py-1.5 text-slate-400 hover:text-white">{{ t('nav.sacuvano') }}</a>
+      <a routerLink="/archive" routerLinkActive="bg-slate-800 text-white" ariaCurrentWhenActive="page" class="grid size-9 shrink-0 place-items-center rounded-full text-slate-400 hover:text-white sm:block sm:size-auto sm:px-3 sm:py-1.5">
+        <svg viewBox="0 0 24 24" class="size-5 sm:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 4h18v5H3zM5 9v11h14V9M10 13h4" />
+        </svg>
+        <span class="sr-only sm:not-sr-only">{{ t('nav.arhiva') }}</span>
+      </a>
+      <a routerLink="/saved" routerLinkActive="bg-slate-800 text-white" ariaCurrentWhenActive="page" class="grid size-9 shrink-0 place-items-center rounded-full text-slate-400 hover:text-white sm:block sm:size-auto sm:px-3 sm:py-1.5">
+        <svg viewBox="0 0 24 24" class="size-5 sm:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 3h12v18l-6-4.5L6 21z" />
+        </svg>
+        <span class="sr-only sm:not-sr-only">{{ t('nav.sacuvano') }}</span>
+      </a>
+      <a routerLink="/search" routerLinkActive="bg-slate-800 text-white" ariaCurrentWhenActive="page" [attr.aria-label]="t('nav.pretraga')" class="grid size-9 shrink-0 place-items-center rounded-full text-slate-400 hover:bg-slate-800 hover:text-white">
+        <svg viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zM16 16l4.5 4.5" />
+        </svg>
+      </a>
       <app-podesavanja-meni />
     </div>
   </div>

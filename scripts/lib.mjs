@@ -17,6 +17,7 @@ export const paths = {
   izdanje: (datum) => join(DATA_DIR, `${datum}.json`),
   index: join(DATA_DIR, 'index.json'),
   pretraga: join(DATA_DIR, 'pretraga.json'),
+  pretragaEn: join(DATA_DIR, 'en', 'pretraga.json'),
 };
 
 /** Današnji datum po beogradskom vremenu (YYYY-MM-DD), ili onaj prosleđen kao --datum=YYYY-MM-DD. */

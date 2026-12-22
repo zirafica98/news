@@ -35,7 +35,7 @@ export class App {
 
   protected readonly aktivna = computed<Kartica | null>(() => {
     const putanja = this.url().split(/[?#]/)[0];
-    if (putanja === '/' || putanja.startsWith('/archive') || putanja.startsWith('/saved')) return null;
+    if (putanja === '/' || putanja.startsWith('/archive') || putanja.startsWith('/search') || putanja.startsWith('/saved')) return null;
     if (putanja.endsWith('/research')) return 'istrazivanje';
     if (putanja.endsWith('/ideas')) return 'ideje';
     if (putanja.endsWith('/social')) return 'mreze';

@@ -4,7 +4,8 @@ import { appConfig } from './app/app.config';
 import { App } from './app/app';
 
 // Vercel Web Analytics (posete). Uključuje se i u Vercel → projekat → Analytics.
-inject();
+// Upit iz pretrage (?q=…) se ne šalje.
+inject({ beforeSend: (e) => ({ ...e, url: e.url.replace(/([?&])q=[^&#]*/, '$1q=') }) });
 
 // Service worker (bez keširanja, samo push) da bi telefon ponudio instalaciju aplikacije.
 if ('serviceWorker' in navigator) {

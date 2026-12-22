@@ -9,6 +9,7 @@ import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { pitajClaude } from './claude.mjs';
 import { azurirajIndex, proveriIzdanje } from './izdanje.mjs';
+import { napraviPretragu } from './pretraga.mjs';
 import { DATA_DIR, SCRIPTS_DIR, datumIzArgumenata, paths, readJson, writeJson } from './lib.mjs';
 
 const EN_DIR = join(DATA_DIR, 'en');
@@ -61,5 +62,7 @@ if (greske.length) {
 
 await writeJson(join(EN_DIR, `${datum}.json`), prevod);
 await azurirajIndex(join(EN_DIR, 'index.json'), prevod);
+// finalize.mjs je pretragu napravio pre prevoda; sad u nju ulazi i engleski tekst.
+await napraviPretragu();
 
 console.log(`Prevod objavljen za ${((Date.now() - started) / 60_000).toFixed(1)} min: ${join(EN_DIR, `${datum}.json`)}`);

@@ -41,7 +41,7 @@ Ranije je posao radio launchd na Mac-u, ali MacBook sa zatvorenim poklopcem macO
 | Mreže | teme sa X-a, Reddita, HN-a, Bluesky-ja, Mastodona i novi YouTube snimci |
 | Cene | cene tokena, krivulje kretanja, kalkulator troškova |
 
-Uz to: arhiva sa pretragom kroz sva izdanja, sačuvane stavke, palac gore/dole (utiče na sledeća izdanja),
+Uz to: pretraga kroz sva izdanja (`/search?q=…`), arhiva, sačuvane stavke, palac gore/dole (utiče na sledeća izdanja),
 tema i jezik (sr/en) u ⚙ meniju, push notifikacija o novom izdanju, RSS na `/feed.xml`.
 
 ## Komande
@@ -54,6 +54,7 @@ tema i jezik (sr/en) u ⚙ meniju, push notifikacija o novom izdanju, RSS na `/f
 | `npm run digest` | Claude napiše nacrt izdanja |
 | `npm run translate` | engleski prevod objavljenog izdanja |
 | `npm run finalize` | proveri i objavi nacrt, osveži pretragu, feed i sitemap (`-- --provera` samo proverava) |
+| `npm run pretraga` | napravi iznova indeks za pretragu (inače ga prave `finalize` i `translate`) |
 | `npm run obavesti` | pošalji push notifikaciju o izdanju |
 | `npm run insta-slike` | napravi slike za Instagram karusel (public/insta) |
 | `npm run instagram` | objavi izdanje na Instagram (`-- --provera` samo proveri token) |
