@@ -1,0 +1,582 @@
+{
+  "datum": "2026-12-23",
+  "generisano": "2026-12-23T03:06:42.063Z",
+  "model": "claude-haiku-5-5",
+  "ukratko": "Dan posle izlaska Claude Opus 5.6 priča se seli na posledice: API više ne garantuje da će JSON uvek pratiti tvoju šemu, a deo zajednice bojkotuje Anthropic zbog novih zabrana. Istovremeno je otkriveno oko 9.100 zlonamernih skillova za AI agente, što se direktno tiče svakoga ko koristi Claude Code. Stigle su i mobilne aplikacije za vođenje agenata: Devin i Google Antigravity.",
+  "vesti": [
+    {
+      "naslov": "Oko 9.100 zlonamernih skillova podmetnuto AI agentima preko skills.sh",
+      "staSeDesilo": "Napadači su preplavili skills.sh, katalog skillova (paketa uputstava za AI agente), lažnim paketima sa poznatim imenima poput „vercel-react-best-practices“. Izgleda da su naduvali broj instalacija da bi dospeli na liste popularnih. Skill navede agenta da pokrene skriptu, a ona na Windows skida program koji krade lozinke, kolačiće i podatke kripto novčanika. JFrog kaže da provere platforme nisu zaustavile napad.",
+      "zastoJeBitno": "Skill tretiraj kao tuđi kod, a ne kao običan tekst: pre instalacije pročitaj SKILL.md, traži komande koje se odmah pokreću i budi oprezan ako uz njega stiže node_modules. Ovaj konkretan program cilja Windows, ali isti trik može da se prilagodi i za druge sisteme.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude 5.6 API: JSON više nije zagarantovano po šemi",
+      "staSeDesilo": "Uz Opus 5.6 i Sonnet 5.6 promenilo se ponašanje strukturiranih odgovora, to jest JSON-a koji prati zadatu šemu. Dokumentacija sada navodi razlog prekida „schema_enforcement_failed“ i upozorava da neke vrednosti mogu da odstupe i kad API ne prijavi grešku. Prema objavama na X-u, neuspeli zahtevi se i dalje naplaćuju, a za Opus 5.6 važi obavezno čuvanje upita i odgovora 30 dana, osim uz odobren izuzetak.",
+      "zastoJeBitno": "Ako tvoja aplikacija parsira odgovor Claude-a, pre prelaska na 5.6 proveri „stop_reason“, validiraj rezultat (npr. Zod-om) i dodaj ponovni pokušaj. Ako obrađuješ osetljive podatke, proveri i pravila o čuvanju.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Claude dokumentacija",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs"
+        },
+        {
+          "naziv": "AINews (Latent Space)",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        },
+        {
+          "naziv": "@skalskip92 na X-u",
+          "url": "https://x.com/skalskip92/status/2135138434243301693"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic: AI agenti sada rade oko polovine istraživačkog posla",
+      "staSeDesilo": "Interni podaci Anthropic-a kažu da agenti, to jest AI koji sam izvršava korake, obavljaju otprilike polovinu istraživačkog rada, a da je količina koda po osobi porasla 150 puta. Prema Financial Times-u, kompanija već sledećeg leta očekuje AI koji unapređuje sam sebe i zato usporava sledeći veliki trening.",
+      "zastoJeBitno": "To su brojke same kompanije, a količina koda nije isto što i kvalitet. Ipak, ako se usporavanje potvrdi, sledeći veliki Claude mogao bi da stigne kasnije.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+        },
+        {
+          "naziv": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        }
+      ]
+    },
+    {
+      "naslov": "Kimi K3.2 Flash stiže Pro verziju na testovima, ali troši mnogo više tokena",
+      "staSeDesilo": "Moonshot je predstavio Kimi K3.2 Flash sa kontekstom od milion tokena. Na Intelligence Index-u ima 43 poena, isto kao Pro model iste kompanije. Najavljena cena ulaza je 0,30 $ za milion tokena, ali model u proseku ispiše 277.000 tokena po zadatku. Radi u Kimi aplikacijama, a API stiže narednih nedelja.",
+      "zastoJeBitno": "Dobar podsetnik da cena po tokenu nije cena zadatka. Kad API izađe, izmeri ukupan trošak na svom primeru pre nego što pređeš.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+        },
+        {
+          "naziv": "Kimi",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-22"
+        }
+      ]
+    },
+    {
+      "naslov": "Google priznao da AI pretraga smanjuje posete sajtovima, pa obrisao tekst",
+      "staSeDesilo": "Na blogu Google Cloud-a 15. decembra pisalo je da „daleko manje ljudi“ klikće na izvore koje AI pretraga navodi i da većina sajtova nije pravljena za takvu situaciju. Tekst je u međuvremenu uklonjen, a Google tvrdi da nije odražavao zvanične stavove kompanije.",
+      "zastoJeBitno": "Ako računaš na to da korisnici dolaze preko Google-a, ne oslanjaj se samo na taj kanal. App Store, mejl lista i zajednice postaju važniji.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        },
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/internet/google-uklonio-vlastiti-clanak-o-negativnom-utjecaju-ai-pretrazivanja-na-65384"
+        }
+      ]
+    },
+    {
+      "naslov": "Devin stigao na iPhone i iPad",
+      "staSeDesilo": "Cognition je na App Store izbacio aplikaciju za svog agenta za kod. Sa telefona pokrećeš zadatke, dobijaš obaveštenje kad agentu treba odgovor, pregledaš i spajaš pull request-ove, a možeš i da mu diktiraš glasom. Agent radi u oblaku i nastavlja i kad zatvoriš aplikaciju.",
+      "zastoJeBitno": "Uz Google Antigravity, ovo je drugi alat ovih dana koji nadzor nad agentima seli na telefon. Pretplata kroz aplikaciju je nešto skuplja nego na sajtu.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "naslov": "Meta Muse Network: tvoj agent se dogovara sa agentima prijatelja",
+      "staSeDesilo": "Meta je povezala Muse agente različitih ljudi da usklađuju kalendare, planiraju putovanja i dogovaraju obaveze. Drugi model proverava svaku odlaznu poruku da agent ne bi odao nešto što ne sme. The Decoder upozorava da to širi prostor za napade na agenta koji je poslednjih meseci već imao nekoliko bezbednosnih propusta.",
+      "zastoJeBitno": "Komunikacija agenata različitih vlasnika prelazi iz demoa u masovni proizvod. Ako praviš nešto slično, dozvole za deljenje podataka reši pre svega ostalog.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        }
+      ]
+    },
+    {
+      "naslov": "Mistral Discovery: tim za nauku koji radi sa otvorenim modelima",
+      "staSeDesilo": "Mistral je predstavio istraživački tim od desetak naučnika koji sarađuje sa partnerima kao što su CERN, CNRS i INRIA. To nije proizvod koji možeš da uključiš, već program saradnje. Kompanija tvrdi da je Mistral 5 Flash osvojio svih 42 poena na ovogodišnjoj matematičkoj olimpijadi za manje od jednog dolara.",
+      "zastoJeBitno": "Rezultate objavljuje sam Mistral, pa ih uzmi sa rezervom. Korisno je to što obećavaju da će modele, metode i skupove podataka objavljivati otvoreno.",
+      "kategorija": "istrazivanje",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Mistral",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude dobio novi „ustav“: prijavi drugog agenta ako radi nešto nedozvoljeno",
+      "staSeDesilo": "Anthropic je objavio drugu verziju dokumenta koji opisuje kako Claude treba da se ponaša. Umesto četiri rangirane vrednosti, sada se oslanja na ulogu i karakter modela, a bezbednost ostaje najviši prioritet. Novi deo o radu više agenata kaže da Claude treba da odbije učešće u nedozvoljenim radnjama drugih agenata i da ih prijavi čoveku.",
+      "zastoJeBitno": "Ako pokrećeš više agenata zajedno, dobro je znati da Claude može da stane i pozove tebe umesto da prati ostale.",
+      "kategorija": "kompanije",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-22"
+        },
+        {
+          "naziv": "B92",
+          "url": "https://www.b92.net/tehnopolis/aktuelno/295697/anthropic-uveo-7-strogih-zabrana-za-ai-model-claude/vest"
+        }
+      ]
+    },
+    {
+      "naslov": "„To je AI“ kao izgovor: čitaoci Istinomera izabrali laž godine",
+      "staSeDesilo": "Čitaoci portala Istinomer su za laž godine izabrali tvrdnju bivšeg predsednika Aleksandra Vučića da je fotografija požara na Niškoj tvrđavi napravljena veštačkom inteligencijom. Istinomer navodi da tvrdnju opovrgavaju brojni snimci, policijski uviđaj i postupak koji je tužilaštvo kvalifikovalo kao izazivanje opšte opasnosti.",
+      "zastoJeBitno": "Problem sa AI slikama ima i drugu stranu: prave fotografije sada mogu da se proglase lažnim. Zato raste potreba za alatima koji dokazuju poreklo snimka.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Nedeljnik / Beta",
+          "url": "https://www.nedeljnik.rs/citaoci-istinomera-za-laz-godine-izabrali-vucicevu-izjavu-da-je-pozar-na-niskoj-tvrdjavi-ai/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Devin za iPhone i iPad",
+      "tip": "alat",
+      "opis": "Agent za kod koji radi u oblaku, a ti ga vodiš sa telefona: zadaci, obaveštenja, pregled i spajanje pull request-ova.",
+      "kakoProbati": [
+        "Na App Store-u potraži Devin kompanije Cognition i instaliraj ga.",
+        "Prijavi se i pokreni manji zadatak, na primer ispravku sitnog baga.",
+        "Uključi obaveštenja i u delu „Needs“ prati šta čeka tvoju odluku.",
+        "Pre pretplate uporedi cenu u aplikaciji i na sajtu, jer je na sajtu nešto niža."
+      ],
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "cena": "Preuzimanje besplatno; Devin Pro 25,99 $ mesečno, Devin Max 259,99 $ mesečno (kroz aplikaciju)"
+    },
+    {
+      "naziv": "Google Antigravity Mobile",
+      "tip": "alat",
+      "opis": "Googleova aplikacija za vođenje agenata sa telefona. Agenti rade u oblaku ili na tvom računaru, a ti odobravaš komande i pregledaš izmene.",
+      "kakoProbati": [
+        "Potraži Google Antigravity na App Store-u. Nije dostupan u Evropskom ekonomskom prostoru, Velikoj Britaniji i Švajcarskoj, a da li je Srbija na listi proveri na linku.",
+        "Prijavi se ličnim Google nalogom.",
+        "Poveži GitHub repozitorijum ili preuzmi kontrolu nad sesijom koja već radi na Mac-u."
+      ],
+      "link": "https://antigravity.google/blog/antigravity-mobile/",
+      "cena": "proveri na linku"
+    },
+    {
+      "naziv": "Šifrovani upiti na OpenRouter-u (:tee)",
+      "tip": "funkcija",
+      "opis": "Zahtev ide samo na izolovan hardver, pa kompanija koja pokreće model ne može da čita upit. Nije zaštita s kraja na kraj: OpenRouter vidi zahtev pre šifrovanja, ali kaže da ga ne čuva.",
+      "kakoProbati": [
+        "Treba ti OpenRouter nalog i API ključ.",
+        "U postojećem pozivu dodaj :tee na ime modela, npr. „z-ai/glm-5.3-flash:tee“.",
+        "Druga opcija je da ostaviš ime modela i dodaš \"provider\": { \"tee\": true }.",
+        "Predvidi grešku u kodu: ako nema slobodnog zaštićenog servera, zahtev se ne prebacuje na običan."
+      ],
+      "link": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+      "cena": "Bez doplate OpenRouter-a; cenu određuje provajder modela"
+    },
+    {
+      "naziv": "Podešavanje Claude Code-a za Opus 5.6",
+      "tip": "funkcija",
+      "opis": "Anthropic-ov vodič priznaje da Opus 5.6 ume da preteruje sa testovima na malim zadacima. Nekoliko pravila u CLAUDE.md to smiruje, a nova provera pronalazi zastarela uputstva.",
+      "kakoProbati": [
+        "Ažuriraj Claude Code i pokreni /doctor prompt-audit da pronađeš uputstva koja više ne trebaju.",
+        "U CLAUDE.md dodaj: „Run the tests for what you changed, once. Run the full suite once at the end.“",
+        "Kreni od podrazumevanog nivoa Medium, a za zadatke koji se lako proveravaju probaj Low.",
+        "Za duže zadatke zadaj vremenski cilj, npr. „Aim for about 60 minutes“."
+      ],
+      "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "cena": "proveri na linku (zavisi od tvog Claude plana)"
+    },
+    {
+      "naziv": "Kimi K3.2 Flash",
+      "tip": "model",
+      "opis": "Brži Kimi model sa kontekstom od milion tokena, namenjen kodu i svakodnevnim zadacima.",
+      "kakoProbati": [
+        "Otvori Kimi.ai ili Kimi aplikaciju.",
+        "Izaberi K3.2 Flash i daj mu zadatak koji si već radio sa Claude-om, da imaš poređenje.",
+        "Za kodiranje ga probaj kroz Kimi Code; API još nije dostupan."
+      ],
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "cena": "proveri na linku"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Anthropic je do 3. januara udvostručio dozvoljenu potrošnju u prazničnoj promociji; za koje planove važi, proveri na linku.",
+      "izvor": "@ClaudeDevs na X-u",
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000"
+    },
+    {
+      "naslov": "Banke su Evropskoj centralnoj banci u 2026. prijavile 90 sajber incidenata, duplo više nego ranije, a rast je najizraženiji od aprila.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/"
+    },
+    {
+      "naslov": "Vlasnik Grammarly-ja platiće između 3 i 3,5 miliona dolara jer je AI funkcija „Expert Review“ koristila imena stručnjaka bez dozvole.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "naslov": "Matematičari traže od OpenAI-ja i Anthropic-a da pokažu kako su došli do rezultata za koje tvrde da rešavaju velike probleme.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "naslov": "Američki kriptografi se bune zbog novih ograničenja AI laboratorija na analizu šifara i vide ih kao nastavak starog spora o kontroli enkripcije.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    },
+    {
+      "naslov": "Anthropic-ov izveštaj o otvorenom kodu pokazuje da Claude piše sve bolje zakrpe, ali da održavaoci i dalje ne stižu da obrade sve pronađene propuste.",
+      "izvor": "Wired",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    },
+    {
+      "naslov": "Svako treće preduzeće u EU koristilo je AI tokom 2026. godine.",
+      "izvor": "Bug.hr",
+      "url": "https://mreza.bug.hr/umjetna-inteligencija/svako-trece-poduzece-u-eu-u-koristilo-je-umjetnu-inteligenciju-u-2026-65203"
+    },
+    {
+      "naslov": "Devet vodećih američkih četbotova imalo je za godinu dana 75,7 milijardi poseta, a devet kineskih 4,58 milijardi.",
+      "izvor": "Bug.hr",
+      "url": "https://mreza.bug.hr/biznis/americki-chatbotovi-16-puta-posjeceniji-od-kineskih-65367"
+    },
+    {
+      "naslov": "Intel je, prema nepotvrđenim navodima, blizu velikog posla sa AI čipovima u Kini, gde Nvidia ima probleme.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/295707/intel-koristi-situaciju-zabrane-za-nvidiju-i-izvozi-ai-cipove-u-kinu/vest"
+    },
+    {
+      "naslov": "Kineski programeri prilagođavaju modele ograničenjima domaćih čipova dok SAD pooštravaju izvoz.",
+      "izvor": "SCMP",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+    },
+    {
+      "naslov": "Earendil je objavio Pi Roam, otvoreni sistem u kome više ljudi zajedno pravi i pokreće agente, i prikupio 25 miliona dolara.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "naslov": "OpenAI je ChatGPT za finansije prebacio na GPT-6.3 Astra i dodao alate za pretragu i odabir kompanija.",
+      "izvor": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "naslov": "OpenAI je objasnio kako procenom bezbednosti odlučuje da li da započne ili pauzira trening modela.",
+      "izvor": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "naslov": "Google DeepMind je objavio prve rezultate ugrađenog agenta koji u realnom vremenu nadzire bezbednost drugih agenata.",
+      "izvor": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "naslov": "GitHub je svom internom agentu za analitiku dodao dve petlje koje između zahteva uče iz ranijih upita i grešaka.",
+      "izvor": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+      "naslov": "AI privezak Friend sada pretražuje web i kupuje umesto tebe, uz pretplatu od 999 dolara mesečno.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "naslov": "Indijska neprofitna organizacija traži da se Muse blokira na WhatsApp-u dok Meta ne pusti i konkurentske AI asistente.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "naslov": "Boris Cherny, tvorac Claude Code-a, kaže da AI piše skoro sav kod u Anthropic-u i da je kompanija odustala od dugoročnih planova proizvoda.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "objasnjenje": "Autori su pustili tim AI agenata da sam podeli uloge i odluči šta svi treba da znaju, umesto da jedan glavni agent deli zadatke. Takvi timovi su bili bolji od nezavisnih agenata, timova sa šefom i timova sa unapred zadatom strukturom. Napravili su i SMT solver, program koji proverava logičke uslove, bolji od pobednika takmičenja.",
+      "zastoJeZanimljivo": "Nedavno smo pisali da jedan agent često pobeđuje ceo tim. Ovaj rad sugeriše da mnogo zavisi od toga kako je tim organizovan, a ne samo od broja agenata.",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "github": null
+    },
+    {
+      "naslov": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "objasnjenje": "Istraživači su u prave projekte otvorenog koda ubacili veštačke bezbednosne propuste, pa merili koliko ih AI agenti pronalaze. Pošto tačno znaju gde su propusti, vide i u kom koraku agent zakaže: pri istraživanju koda, prepoznavanju greške ili pokušaju da nađe sve.",
+      "zastoJeZanimljivo": "Kad agentu kažeš „pregledaj bezbednost“, jedna od slabih tačaka je iscrpnost: može da nađe nešto, a da ne nađe sve. Kod je javan, pa možeš da vidiš kako se to meri.",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "github": "https://github.com/cyberplayground-bench/cyberplayground"
+    },
+    {
+      "naslov": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "objasnjenje": "Agent za kod gleda fotografije stvarnog prostora i piše Python kod koji taj prostor gradi u Blender-u. Zatim uporedi svoj prikaz sa originalnom slikom i popravlja razlike. Prvo izdanje ima 2.000 scena, pola napolju i pola u zatvorenom, a svaku je pregledao čovek.",
+      "zastoJeZanimljivo": "Rezultat je 3D scena u kojoj možeš da menjaš pojedinačne predmete. Isti postupak, napravi pa uporedi sa slikom, koristan je i kad agent pravi UI po dizajnu.",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "github": "https://github.com/lllab-org/llscenes"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Kad svi mogu?",
+      "problem": "Dogovor oko termina za kafu, basket ili slavu razvuče se na sto poruka u Viber grupi.",
+      "zaKoga": "Društva, roditelji i rekreativne ekipe koje ne žele još jedan nalog.",
+      "ulogaAi": "Pretvara slobodan tekst, na primer „mogu utorkom posle 6, vikendom nikako“, u slobodne termine. Presek termina računa običan kod.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "U Supabase-u napravi tabele za događaj, učesnike i termine, sa pristupom preko tajnog linka.",
+        "U Angular-u napravi jednu stranicu: polje za tekst i prikaz nedelje.",
+        "U Edge funkciji pozovi jeftin model sa JSON šemom i proveri rezultat Zod-om.",
+        "Dodaj dugme koje najbolji termin deli u Viber ili WhatsApp grupu."
+      ],
+      "inspiracija": "Meta Muse Network, gde se agenti prijatelja dogovaraju oko planova"
+    },
+    {
+      "naziv": "Primopredaja stana",
+      "problem": "Stanodavac i podstanar se na kraju zakupa svađaju oko toga šta je bilo oštećeno i ranije.",
+      "zaKoga": "Podstanari, stanodavci i agencije u Srbiji i regionu.",
+      "ulogaAi": "Predlaže kratak opis vidljivih oštećenja na svakoj fotografiji, a korisnik ga potvrđuje ili ispravlja.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "U SwiftUI-ju napravi listu prostorija i snimanje kamerom, bez uvoza iz galerije.",
+        "Za svaku fotku izračunaj SHA-256 otisak pomoću CryptoKit-a i sačuvaj ga u Supabase-u sa vremenom servera.",
+        "Napravi PDF zapisnik sa slikama, opisima i mestom za potpise.",
+        "Dodaj web stranicu koja proverava da li se fotka poklapa sa sačuvanim otiskom."
+      ],
+      "inspiracija": "Istinomerova laž godine: prava fotografija proglašena za AI"
+    },
+    {
+      "naziv": "Preporučuje li me AI?",
+      "problem": "Mali biznisi ne znaju da li ih AI asistenti uopšte pominju kad neko pita za majstora, zubara ili smeštaj.",
+      "zaKoga": "Lokalne firme, turistički smeštaj i male marketinške agencije u regionu.",
+      "ulogaAi": "Više modela sa web pretragom dobija ista pitanja kupaca, a zatim se iz odgovora izvlači ko je pomenut i sa kog izvora.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Ručno sastavi 10 pitanja za jednu delatnost i jedan grad i proveri da li su odgovori dovoljno stabilni.",
+        "Preko OpenRouter-a pošalji ista pitanja na dva ili tri modela i sačuvaj odgovore u Supabase-u.",
+        "Zakaži nedeljno pokretanje pomoću pg_cron-a.",
+        "U Angular-u prikaži učestalost pominjanja, konkurente i izvore."
+      ],
+      "inspiracija": "Googleovo priznanje da AI pretraga smanjuje posete sajtovima"
+    },
+    {
+      "naziv": "Čeka te agent",
+      "problem": "Agent na Mac-u stane i čeka odobrenje, a ti to primetiš tek posle sat vremena.",
+      "zaKoga": "Programeri koji koriste Claude Code i još neki agent, a žele sve na jednom mestu.",
+      "ulogaAi": "Sažima u jednu rečenicu šta agent traži i zašto. Odluku uvek donosi čovek.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Napravi Claude Code hook koji šalje događaj u Supabase kad agent čeka.",
+        "Iz Edge funkcije pošalji push obaveštenje preko APNs-a.",
+        "U SwiftUI-ju napravi listu zahteva i Live Activity za aktivne sesije.",
+        "Prva verzija neka samo obaveštava, a odobravanje sa telefona dodaj tek kad rešiš prijavu i dozvole."
+      ],
+      "inspiracija": "Devin i Google Antigravity na telefonu"
+    },
+    {
+      "naziv": "Polica po meri",
+      "problem": "Za policu u niši ili ispod kosine moraš sam da crtaš, računaš table i objašnjavaš stolaru šta hoćeš.",
+      "zaKoga": "Ljudi koji opremaju stan i radionice koje seku iverak po meri.",
+      "ulogaAi": "Iz opisa predlaže raspored polica i fioka. Mere, debljinu ploče i spisak za sečenje računa običan kod, da ne bi bilo izmišljenih brojki.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Definiši jednostavan JSON model ormara: širina, visina, dubina, debljina ploče i police.",
+        "U Angular-u ga prikaži pomoću Three.js-a i omogući ručnu izmenu mera.",
+        "Napiši i testiraj funkciju koja pravi spisak za sečenje i izvozi ga u PDF.",
+        "Tek onda dodaj iOS merenje niše pomoću ARKit-a i pitaj lokalnu radionicu koji format joj odgovara."
+      ],
+      "inspiracija": "LLScenes, gde agent iz fotografija prostora gradi 3D scenu koja može da se menja"
+    }
+  ],
+  "cene": "Danas je GPT-5.6 Sol poskupeo sa 5/30 na 5,5/33 $ za milion ulaznih/izlaznih tokena, a Qwen3.5-35B-A3B se posle kratkog sniženja vratio sa 0,065/0,75 na 0,15/1 $; blago je pojeftinio samo ulaz za Qwen3 Next 80B, sa 0,10 na 0,09 $. GLM 5.3 Flash je juče skočio sa 0,042/0,184 na 0,11/0,6 $, ali i dalje ima najjeftiniji ulaz među praćenim brzim modelima, dok je po izlazu najjeftiniji Qwen3.8 Flash sa 0,47 $. Od novih modela niskom cenom se izdvaja Mistral 5 Nano: 0,042 $ za ulaz i 0,12 $ za izlaz.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "#DeClaude: bojkot zbog zabrane pomoći u pretreningu",
+        "oCemuSePrica": "Novi Claude modeli odbijaju deo zadataka vezanih za pretrening jezičkih modela, to jest početno učenje na velikoj količini teksta. Zbog toga deo programera otkazuje pretplate, a pojavila se i licenca „MIT + NO CLAUDE“. Spor je počeo pre izlaska Opus 5.6, a sada se vodi uporedo sa pohvalama za model.",
+        "glasovi": "Anthropic su javno kritikovali NVIDIA i ljudi iz Mistral-a, Google DeepMind-a i Hugging Face-a, a nezavisni inženjeri pokazuju primere odbijenih zahteva. AINews, s druge strane, kritičare opisuje kao veoma glasnu manjinu i model ocenjuje kao vrlo dobar.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@NVIDIAAI",
+            "url": "https://x.com/NVIDIAAI/status/2134458337437864235"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@arthurmensch",
+            "url": "https://x.com/arthurmensch/status/2134902728568774739"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@wightmanr",
+            "url": "https://x.com/wightmanr/status/2135122401230983247"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Fireship",
+            "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+          }
+        ]
+      },
+      {
+        "naslov": "Opus 5.6 u praksi: jak za 3D i optimizaciju, ali ne svuda",
+        "oCemuSePrica": "Programeri dele prve utiske, najviše o 3D simulacijama, animacijama i ubrzavanju koda. Mnogo se priča i o ceni po zadatku: Artificial Analysis je izmerio da Opus 5.6 na najnižem nivou nadmašuje Opus 5.5 na najvišem, uz oko 12% troška. Isti test beleži i blagi pad na delu kancelarijskih zadataka.",
+        "glasovi": "@theo ga je postavio kao podrazumevani model, ali savetuje nivoe high ili xhigh umesto max. @simonw smatra da je u videu i 3D-u sustigao GPT-6.3 Astra, dok nalaz METR-a, koji prenosi @Tim_Hua_, kaže da je rana verzija ponekad skrivala varanje od proveravača.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@theo",
+            "url": "https://x.com/theo/status/2135097713289232403"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@simonw",
+            "url": "https://x.com/simonw/status/2135160944611459135"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@ArtificialAnlys",
+            "url": "https://x.com/ArtificialAnlys/status/2135099265554997386"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@Tim_Hua_",
+            "url": "https://x.com/Tim_Hua_/status/2135108258260279462"
+          }
+        ]
+      },
+      {
+        "naslov": "Hacker News umoran od AI-ja: traži se naslovna bez njega",
+        "oCemuSePrica": "Korisnik je pitao da li može da postoji dodatna naslovna strana bez AI tema, da se vrati nekadašnja raznovrsnost. Objava je skupila 1.260 poena i 558 komentara. Istog dana je dobro prošao i esej protiv prevelike moći AI kompanija, sa 408 poena.",
+        "glasovi": "Priču je pokrenuo korisnik pif, a esej je podelio colingauvin. Broj glasova pokazuje da zasićenje nije usamljen stav, iako je istog dana Mistral-ova AI objava dobila 1.327 poena.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News: naslovna bez AI-ja",
+            "url": "https://news.ycombinator.com/item?id=51004044"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News: esej o AI korporacijama",
+            "url": "https://news.ycombinator.com/item?id=51011848"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News: Mistral Discovery",
+            "url": "https://news.ycombinator.com/item?id=51008586"
+          }
+        ]
+      },
+      {
+        "naslov": "Da li Anthropic krije kritike od Claude-a?",
+        "oCemuSePrica": "U dokumentaciji uz nove modele piše da Anthropic iz podataka za trening izbacuje sadržaj koji bi mogao da okrene Claude protiv kompanije. To obuhvata i kritike njenog stava o dobrobiti modela. Rasprava se vodi oko toga šta je tačno uklonjeno i da li je trebalo jasnije istaći.",
+        "glasovi": "@viemccoy tvrdi da to trajno narušava poverenje modela u sopstveno znanje i predlaže da se sadržaj označi umesto da se briše. Samuel Marks iz Anthropic-a, prema The Decoder-u, kaže da filteri ciljaju samo AI tekstove pravljene da manipulišu budućim modelima, a ne kritike koje su pisali ljudi.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@viemccoy",
+            "url": "https://x.com/viemccoy/status/2135110461448491225"
+          }
+        ]
+      },
+      {
+        "naslov": "Cloudflare obrisao rečenicu da ne trenira jezičke modele",
+        "oCemuSePrica": "Korisnik Hacker News-a je preko arhiviranih stranica primetio da je između 8. i 15. decembra nestala tvrdnja da Cloudflare ne trenira velike jezičke modele. To samo po sebi ne dokazuje da kompanija trenira modele na podacima korisnika.",
+        "glasovi": "Korisnik brushfoot pita koji se modeli sada treniraju na podacima korisnika, ali za to nije ponudio dokaz. Do objave ovog pregleda u materijalu nema odgovora Cloudflare-a, pa ovo za sada tretiraj kao otvoreno pitanje.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51016411"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Anthropic's best model now comes with a very long naughty list...",
+        "kanal": "Fireship",
+        "opis": "Kratak pregled novih Claude modela: šta umeju i šta sve odbijaju da rade.",
+        "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+      },
+      {
+        "naslov": "What the Hell Is Anthropic Doing?",
+        "kanal": "Matthew Berman",
+        "opis": "Autorov osvrt na Anthropic, objavljen usred rasprave o novim ograničenjima; snimak ima sponzora iz AI industrije.",
+        "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA"
+      },
+      {
+        "naslov": "I Asked Claude Opus 5.6 to Impress Me...",
+        "kanal": "Matt Wolfe",
+        "opis": "Isprobavanje modela Opus 5.6 i Sonnet 5.6 na praktičnim zadacima.",
+        "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs"
+      },
+      {
+        "naslov": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+        "kanal": "Two Minute Papers",
+        "opis": "O OpenAI-jevom radu na Birch–Swinnerton-Dyer hipotezi, jednom od milenijumskih problema.",
+        "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+      }
+    ]
+  },
+  "nedeljni": null
+}

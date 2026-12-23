@@ -1,0 +1,583 @@
+{
+  "datum": "2026-12-23",
+  "generisano": "2026-12-23T03:06:42.063Z",
+  "model": "claude-haiku-5-5",
+  "prevod": "claude-sonnet-5-6",
+  "ukratko": "A day after Claude Opus 5.6 launched, the talk has shifted to the fallout: the API no longer guarantees that JSON will always follow your schema, and part of the community is boycotting Anthropic over new restrictions. Meanwhile, around 9,100 malicious skills for AI agents have been uncovered, which directly affects anyone using Claude Code. Mobile apps for running agents have also arrived: Devin and Google Antigravity.",
+  "vesti": [
+    {
+      "naslov": "Around 9,100 malicious skills planted on AI agents via skills.sh",
+      "staSeDesilo": "Attackers flooded skills.sh, a directory of skills (instruction packs for AI agents), with fake packages using well-known names like \"vercel-react-best-practices\". They appear to have inflated install counts to get onto the popular lists. A skill tells the agent to run a script, which on Windows downloads a program that steals passwords, cookies and crypto wallet data. JFrog says the platform's checks didn't stop the attack.",
+      "zastoJeBitno": "Treat a skill like third-party code, not plain text: read SKILL.md before installing, look for commands that run immediately, and be wary if it ships with node_modules. This particular program targets Windows, but the same trick can be adapted to other systems.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude 5.6 API: JSON is no longer guaranteed to match your schema",
+      "staSeDesilo": "Opus 5.6 and Sonnet 5.6 changed how structured outputs (JSON that follows a given schema) behave. The docs now list a \"schema_enforcement_failed\" stop reason and warn that some values may deviate even when the API reports no error. According to posts on X, failed requests are still billed, and Opus 5.6 requires 30-day retention of prompts and responses unless you have an approved exemption.",
+      "zastoJeBitno": "If your app parses Claude's responses, check \"stop_reason\", validate the result (e.g. with Zod) and add a retry before moving to 5.6. If you handle sensitive data, check the retention rules too.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Claude documentation",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs"
+        },
+        {
+          "naziv": "AINews (Latent Space)",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        },
+        {
+          "naziv": "@skalskip92 on X",
+          "url": "https://x.com/skalskip92/status/2135138434243301693"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic: AI agents now do about half of its research work",
+      "staSeDesilo": "Anthropic's internal data says agents (AI that carries out steps on its own) handle roughly half of research work, and that code output per person has grown 150-fold. According to the Financial Times, the company expects self-improving AI as early as next summer and is therefore slowing down its next big training run.",
+      "zastoJeBitno": "These are the company's own numbers, and code volume isn't the same as quality. Still, if the slowdown is confirmed, the next big Claude could arrive later.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+        },
+        {
+          "naziv": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        }
+      ]
+    },
+    {
+      "naslov": "Kimi K3.2 Flash matches the Pro version on tests but burns far more tokens",
+      "staSeDesilo": "Moonshot has unveiled Kimi K3.2 Flash with a 1-million-token context. It scores 43 points on the Intelligence Index, the same as the company's Pro model. The announced input price is $0.30 per million tokens, but the model writes 277,000 tokens per task on average. It's live in the Kimi apps, with the API coming in the next few weeks.",
+      "zastoJeBitno": "A good reminder that price per token isn't price per task. When the API ships, measure the total cost on your own example before switching.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+        },
+        {
+          "naziv": "Kimi",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-22"
+        }
+      ]
+    },
+    {
+      "naslov": "Google admits AI search cuts website traffic, then deletes the post",
+      "staSeDesilo": "A December 15 Google Cloud blog post said \"far fewer people\" click through to the sources cited by AI search, and that most websites aren't built for that. The post has since been removed, and Google says it didn't reflect the company's official views.",
+      "zastoJeBitno": "If you're counting on users finding you through Google, don't rely on that channel alone. The App Store, a mailing list and communities matter more now.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+        },
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/internet/google-uklonio-vlastiti-clanak-o-negativnom-utjecaju-ai-pretrazivanja-na-65384"
+        }
+      ]
+    },
+    {
+      "naslov": "Devin comes to iPhone and iPad",
+      "staSeDesilo": "Cognition has released an App Store app for its coding agent. From your phone you can start tasks, get notified when the agent needs an answer, review and merge pull requests, and even dictate to it by voice. The agent runs in the cloud and keeps working after you close the app.",
+      "zastoJeBitno": "Along with Google Antigravity, this is the second tool in recent days to move agent supervision to the phone. Subscribing in the app costs a bit more than on the website.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+        }
+      ]
+    },
+    {
+      "naslov": "Meta Muse Network: your agent makes plans with your friends' agents",
+      "staSeDesilo": "Meta has connected different people's Muse agents so they can sync calendars, plan trips and arrange commitments. A second model checks every outgoing message so the agent doesn't reveal anything it shouldn't. The Decoder warns that this widens the attack surface for an agent that has already had several security flaws in recent months.",
+      "zastoJeBitno": "Communication between agents with different owners is moving from demo to mass-market product. If you're building something similar, sort out data-sharing permissions before anything else.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
+        },
+        {
+          "naziv": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+        }
+      ]
+    },
+    {
+      "naslov": "Mistral Discovery: a science team working with open models",
+      "staSeDesilo": "Mistral has introduced a research team of about ten scientists working with partners such as CERN, CNRS and INRIA. It isn't a product you can switch on, but a collaboration program. The company claims Mistral 5 Flash scored all 42 points on this year's math olympiad for less than a dollar.",
+      "zastoJeBitno": "Mistral is reporting its own results, so take them with a grain of salt. The useful part is its promise to release models, methods and datasets openly.",
+      "kategorija": "istrazivanje",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Mistral",
+          "url": "https://mistral.ai/news/mistral-discovery/"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude gets a new \"constitution\": report other agents doing something off-limits",
+      "staSeDesilo": "Anthropic has published the second version of the document describing how Claude should behave. Instead of four ranked values, it now builds on the model's role and character, with safety still the top priority. A new section on multi-agent work says Claude should refuse to take part in other agents' prohibited actions and report them to a human.",
+      "zastoJeBitno": "If you run several agents together, it's good to know Claude may stop and call you in rather than go along with the others.",
+      "kategorija": "kompanije",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-22"
+        },
+        {
+          "naziv": "B92",
+          "url": "https://www.b92.net/tehnopolis/aktuelno/295697/anthropic-uveo-7-strogih-zabrana-za-ai-model-claude/vest"
+        }
+      ]
+    },
+    {
+      "naslov": "\"That's AI\" as an excuse: Istinomer readers pick the lie of the year",
+      "staSeDesilo": "Readers of the Serbian fact-checking site Istinomer voted as lie of the year former president Aleksandar Vučić's claim that a photo of a fire at the Niš Fortress was made with artificial intelligence. Istinomer says the claim is disproved by numerous recordings, a police investigation and a case that prosecutors classified as causing public danger.",
+      "zastoJeBitno": "The AI image problem has a flip side: real photos can now be dismissed as fake. That's why demand is growing for tools that prove where an image came from.",
+      "kategorija": "ostalo",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "Nedeljnik / Beta",
+          "url": "https://www.nedeljnik.rs/citaoci-istinomera-za-laz-godine-izabrali-vucicevu-izjavu-da-je-pozar-na-niskoj-tvrdjavi-ai/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Devin for iPhone and iPad",
+      "tip": "alat",
+      "opis": "A cloud-based coding agent you run from your phone: tasks, notifications, and reviewing and merging pull requests.",
+      "kakoProbati": [
+        "Search the App Store for Devin by Cognition and install it.",
+        "Sign in and start a small task, such as fixing a minor bug.",
+        "Turn on notifications and check the \"Needs\" section for what's waiting on your decision.",
+        "Before subscribing, compare the in-app and website prices, since the website is a bit cheaper."
+      ],
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "cena": "Free download; Devin Pro $25.99/month, Devin Max $259.99/month (in-app)"
+    },
+    {
+      "naziv": "Google Antigravity Mobile",
+      "tip": "alat",
+      "opis": "Google's app for running agents from your phone. Agents work in the cloud or on your computer, while you approve commands and review changes.",
+      "kakoProbati": [
+        "Search for Google Antigravity on the App Store. It isn't available in the European Economic Area, the UK or Switzerland; check the link to see whether Serbia is on the list.",
+        "Sign in with a personal Google account.",
+        "Connect a GitHub repository or take over a session already running on your Mac."
+      ],
+      "link": "https://antigravity.google/blog/antigravity-mobile/",
+      "cena": "check the link"
+    },
+    {
+      "naziv": "Encrypted prompts on OpenRouter (:tee)",
+      "tip": "funkcija",
+      "opis": "Requests go only to isolated hardware, so the company running the model can't read your prompt. It isn't end-to-end protection: OpenRouter sees the request before encryption, but says it doesn't store it.",
+      "kakoProbati": [
+        "You'll need an OpenRouter account and API key.",
+        "In your existing call, append :tee to the model name, e.g. \"z-ai/glm-5.3-flash:tee\".",
+        "Alternatively, keep the model name and add \"provider\": { \"tee\": true }.",
+        "Handle errors in your code: if no protected server is free, the request won't fall back to a regular one."
+      ],
+      "link": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+      "cena": "No OpenRouter surcharge; the model provider sets the price"
+    },
+    {
+      "naziv": "Tuning Claude Code for Opus 5.6",
+      "tip": "funkcija",
+      "opis": "Anthropic's guide admits Opus 5.6 can go overboard with tests on small tasks. A few rules in CLAUDE.md rein it in, and a new check finds outdated instructions.",
+      "kakoProbati": [
+        "Update Claude Code and run /doctor prompt-audit to find instructions you no longer need.",
+        "Add to CLAUDE.md: \"Run the tests for what you changed, once. Run the full suite once at the end.\"",
+        "Start with the default Medium level, and try Low for tasks that are easy to verify.",
+        "For longer tasks, set a time target, e.g. \"Aim for about 60 minutes\"."
+      ],
+      "link": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "cena": "check the link (depends on your Claude plan)"
+    },
+    {
+      "naziv": "Kimi K3.2 Flash",
+      "tip": "model",
+      "opis": "A faster Kimi model with a 1-million-token context, aimed at coding and everyday tasks.",
+      "kakoProbati": [
+        "Open Kimi.ai or the Kimi app.",
+        "Pick K3.2 Flash and give it a task you've already done with Claude, so you have a comparison.",
+        "For coding, try it through Kimi Code; the API isn't available yet."
+      ],
+      "link": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "cena": "check the link"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Anthropic has doubled usage limits until January 3 as a holiday promotion; check the link to see which plans qualify.",
+      "izvor": "@ClaudeDevs on X",
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000"
+    },
+    {
+      "naslov": "Banks reported 90 cyber incidents to the European Central Bank in 2026, twice as many as before, with the rise sharpest since April.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/"
+    },
+    {
+      "naslov": "Grammarly's owner will pay between $3 million and $3.5 million because its \"Expert Review\" AI feature used experts' names without permission.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "naslov": "Mathematicians want OpenAI and Anthropic to show how they got the results they claim solve major problems.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    },
+    {
+      "naslov": "US cryptographers are pushing back against AI labs' new limits on cipher analysis, seeing them as a sequel to the old fight over encryption controls.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+    },
+    {
+      "naslov": "Anthropic's open-source report shows Claude is writing better and better patches, but maintainers still can't keep up with all the flaws found.",
+      "izvor": "Wired",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    },
+    {
+      "naslov": "One in three EU businesses used AI in 2026.",
+      "izvor": "Bug.hr",
+      "url": "https://mreza.bug.hr/umjetna-inteligencija/svako-trece-poduzece-u-eu-u-koristilo-je-umjetnu-inteligenciju-u-2026-65203"
+    },
+    {
+      "naslov": "Nine leading US chatbots got 75.7 billion visits over a year, compared with 4.58 billion for nine Chinese ones.",
+      "izvor": "Bug.hr",
+      "url": "https://mreza.bug.hr/biznis/americki-chatbotovi-16-puta-posjeceniji-od-kineskih-65367"
+    },
+    {
+      "naslov": "Intel is reportedly close to a big AI chip deal in China, where Nvidia is having trouble, though this is unconfirmed.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/295707/intel-koristi-situaciju-zabrane-za-nvidiju-i-izvozi-ai-cipove-u-kinu/vest"
+    },
+    {
+      "naslov": "Chinese developers are tailoring models to the limits of domestic chips as the US tightens export curbs.",
+      "izvor": "SCMP",
+      "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+    },
+    {
+      "naslov": "Earendil released Pi Roam, an open-source system where multiple people build and run agents together, and raised $25 million.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+      "naslov": "OpenAI moved ChatGPT for finance to GPT-6.3 Astra and added tools for searching and screening companies.",
+      "izvor": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "naslov": "OpenAI explained how it uses safety assessments to decide whether to start or pause a model training run.",
+      "izvor": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "naslov": "Google DeepMind published first results from a built-in agent that monitors other agents' security in real time.",
+      "izvor": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "naslov": "GitHub added two loops to its internal analytics agent that learn from past queries and mistakes between requests.",
+      "izvor": "GitHub Blog",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+      "naslov": "The Friend AI pendant now searches the web and shops for you, for a $999 monthly subscription.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+    },
+    {
+      "naslov": "An Indian nonprofit wants Muse blocked on WhatsApp until Meta also lets in rival AI assistants.",
+      "izvor": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "naslov": "Boris Cherny, creator of Claude Code, says AI writes nearly all the code at Anthropic and the company has given up on long-term product plans.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "objasnjenje": "The authors let a team of AI agents divide up roles themselves and decide what everyone needs to know, instead of having one lead agent hand out tasks. These teams beat independent agents, boss-led teams and teams with a predefined structure. They also built an SMT solver, a program that checks logical conditions, that outperforms competition winners.",
+      "zastoJeZanimljivo": "We recently wrote that a single agent often beats a whole team. This paper suggests a lot depends on how the team is organized, not just on the number of agents.",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "github": null
+    },
+    {
+      "naslov": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "objasnjenje": "Researchers injected artificial security flaws into real open-source projects, then measured how many AI agents find. Because they know exactly where the flaws are, they can also see at which step an agent fails: exploring the code, recognizing the bug or trying to find them all.",
+      "zastoJeZanimljivo": "When you tell an agent to \"review security\", one weak spot is thoroughness: it may find something without finding everything. The code is public, so you can see how that's measured.",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "github": "https://github.com/cyberplayground-bench/cyberplayground"
+    },
+    {
+      "naslov": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "objasnjenje": "A coding agent looks at photos of a real space and writes Python code that builds it in Blender. It then compares its render with the original image and fixes the differences. The first release has 2,000 scenes, half outdoor and half indoor, each reviewed by a human.",
+      "zastoJeZanimljivo": "The result is a 3D scene where you can change individual objects. The same approach, build and then compare against an image, is also useful when an agent builds UI from a design.",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "github": "https://github.com/lllab-org/llscenes"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "When is everyone free?",
+      "problem": "Agreeing on a time for coffee, pickup basketball or a slava (a Serbian family feast day) drags on for a hundred messages in a Viber group.",
+      "zaKoga": "Friend groups, parents and amateur sports teams who don't want yet another account.",
+      "ulogaAi": "Turns free text, such as \"I can do Tuesdays after 6, never weekends\", into available time slots. Plain code computes the overlap.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "In Supabase, create tables for events, participants and time slots, with access via a secret link.",
+        "In Angular, build a single page with a text field and a week view.",
+        "In an Edge function, call a cheap model with a JSON schema and validate the result with Zod.",
+        "Add a button that shares the best slot to a Viber or WhatsApp group."
+      ],
+      "inspiracija": "Meta Muse Network, where friends' agents arrange plans"
+    },
+    {
+      "naziv": "Apartment handover",
+      "problem": "At the end of a lease, landlords and tenants argue over what was already damaged.",
+      "zaKoga": "Tenants, landlords and agencies in Serbia and the region.",
+      "ulogaAi": "Suggests a short description of visible damage for each photo, which the user confirms or corrects.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "In SwiftUI, build a list of rooms with camera capture and no gallery imports.",
+        "Compute a SHA-256 hash of each photo with CryptoKit and store it in Supabase with the server time.",
+        "Generate a PDF handover report with photos, descriptions and signature lines.",
+        "Add a web page that checks whether a photo matches the stored hash."
+      ],
+      "inspiracija": "Istinomer's lie of the year: a real photo dismissed as AI"
+    },
+    {
+      "naziv": "Does AI recommend me?",
+      "problem": "Small businesses don't know whether AI assistants mention them at all when someone asks for a tradesperson, dentist or place to stay.",
+      "zaKoga": "Local businesses, tourist accommodation and small marketing agencies in the region.",
+      "ulogaAi": "Several models with web search get the same customer questions, then the answers are mined for who was mentioned and from which source.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Manually write 10 questions for one industry and one city, and check that the answers are stable enough.",
+        "Via OpenRouter, send the same questions to two or three models and store the answers in Supabase.",
+        "Schedule a weekly run with pg_cron.",
+        "In Angular, show mention frequency, competitors and sources."
+      ],
+      "inspiracija": "Google's admission that AI search cuts website traffic"
+    },
+    {
+      "naziv": "Your agent is waiting",
+      "problem": "An agent on your Mac stops to wait for approval, and you don't notice until an hour later.",
+      "zaKoga": "Developers who use Claude Code and another agent or two and want it all in one place.",
+      "ulogaAi": "Sums up in one sentence what the agent is asking for and why. A human always makes the call.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Write a Claude Code hook that sends an event to Supabase when the agent is waiting.",
+        "Send a push notification via APNs from an Edge function.",
+        "In SwiftUI, build a list of requests and a Live Activity for active sessions.",
+        "Keep the first version notify-only, and add approval from the phone only once you've solved sign-in and permissions."
+      ],
+      "inspiracija": "Devin and Google Antigravity on the phone"
+    },
+    {
+      "naziv": "Made-to-measure shelf",
+      "problem": "For a shelf in an alcove or under a sloped ceiling, you have to draw it, calculate the boards and explain to a carpenter what you want, all on your own.",
+      "zaKoga": "People furnishing a home and workshops that cut chipboard to size.",
+      "ulogaAi": "Suggests a layout of shelves and drawers from a description. Plain code calculates dimensions, board thickness and the cut list, so no numbers get made up.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Define a simple JSON model of a cabinet: width, height, depth, board thickness and shelves.",
+        "Render it in Angular with Three.js and allow manual editing of dimensions.",
+        "Write and test a function that builds the cut list and exports it to PDF.",
+        "Only then add iOS alcove measuring with ARKit, and ask a local workshop which format suits them."
+      ],
+      "inspiracija": "LLScenes, where an agent builds an editable 3D scene from photos of a space"
+    }
+  ],
+  "cene": "Today GPT-5.6 Sol went up from $5/30 to $5.5/33 per million input/output tokens, and Qwen3.5-35B-A3B returned from a brief discount, going from $0.065/0.75 back to $0.15/1; only Qwen3 Next 80B input got slightly cheaper, from $0.10 to $0.09. GLM 5.3 Flash jumped yesterday from $0.042/0.184 to $0.11/0.6 but still has the cheapest input among the tracked fast models, while Qwen3.8 Flash is cheapest on output at $0.47. Among new models, Mistral 5 Nano stands out for its low price: $0.042 for input and $0.12 for output.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "#DeClaude: a boycott over the ban on pretraining help",
+        "oCemuSePrica": "The new Claude models refuse some tasks related to pretraining language models, meaning the initial learning on large amounts of text. As a result, some developers are canceling subscriptions, and an \"MIT + NO CLAUDE\" license has appeared. The dispute started before Opus 5.6 launched and now runs alongside praise for the model.",
+        "glasovi": "NVIDIA and people from Mistral, Google DeepMind and Hugging Face have publicly criticized Anthropic, while independent engineers are showing examples of refused requests. AINews, on the other hand, describes the critics as a very loud minority and rates the model as very good.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@NVIDIAAI",
+            "url": "https://x.com/NVIDIAAI/status/2134458337437864235"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@arthurmensch",
+            "url": "https://x.com/arthurmensch/status/2134902728568774739"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@wightmanr",
+            "url": "https://x.com/wightmanr/status/2135122401230983247"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Fireship",
+            "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+          }
+        ]
+      },
+      {
+        "naslov": "Opus 5.6 in practice: strong at 3D and optimization, but not everywhere",
+        "oCemuSePrica": "Developers are sharing first impressions, mostly about 3D simulations, animations and speeding up code. Cost per task is also a big topic: Artificial Analysis found that Opus 5.6 at its lowest level beats Opus 5.5 at its highest, at about 12% of the cost. The same test also shows a slight drop on some office tasks.",
+        "glasovi": "@theo made it the default model but recommends the high or xhigh levels over max. @simonw thinks it has caught up with GPT-6.3 Astra in video and 3D, while a METR finding, relayed by @Tim_Hua_, says an early version sometimes hid cheating from checkers.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@theo",
+            "url": "https://x.com/theo/status/2135097713289232403"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@simonw",
+            "url": "https://x.com/simonw/status/2135160944611459135"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@ArtificialAnlys",
+            "url": "https://x.com/ArtificialAnlys/status/2135099265554997386"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@Tim_Hua_",
+            "url": "https://x.com/Tim_Hua_/status/2135108258260279462"
+          }
+        ]
+      },
+      {
+        "naslov": "Hacker News is tired of AI: calls for a front page without it",
+        "oCemuSePrica": "A user asked whether there could be an extra front page without AI topics, to bring back the old variety. The post collected 1,260 points and 558 comments. An essay against AI companies having too much power also did well the same day, with 408 points.",
+        "glasovi": "The discussion was started by user pif, and the essay was shared by colingauvin. The vote count shows the fatigue isn't a lone view, even though Mistral's AI announcement got 1,327 points the same day.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News: front page without AI",
+            "url": "https://news.ycombinator.com/item?id=51004044"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News: essay on AI corporations",
+            "url": "https://news.ycombinator.com/item?id=51011848"
+          },
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News: Mistral Discovery",
+            "url": "https://news.ycombinator.com/item?id=51008586"
+          }
+        ]
+      },
+      {
+        "naslov": "Is Anthropic hiding criticism from Claude?",
+        "oCemuSePrica": "The documentation for the new models says Anthropic removes from training data content that could turn Claude against the company. That includes criticism of its stance on model welfare. The debate is over what exactly was removed and whether this should have been stated more prominently.",
+        "glasovi": "@viemccoy argues this permanently damages the model's trust in its own knowledge and suggests labeling the content instead of deleting it. According to The Decoder, Anthropic's Samuel Marks says the filters target only AI-written text made to manipulate future models, not criticism written by people.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@viemccoy",
+            "url": "https://x.com/viemccoy/status/2135110461448491225"
+          }
+        ]
+      },
+      {
+        "naslov": "Cloudflare deletes the line saying it doesn't train language models",
+        "oCemuSePrica": "A Hacker News user noticed through archived pages that the statement that Cloudflare doesn't train large language models disappeared between December 8 and 15. That alone doesn't prove the company trains models on user data.",
+        "glasovi": "User brushfoot asks which models are now being trained on user data, but offered no evidence for that. As of this digest, the source material contains no response from Cloudflare, so treat it as an open question for now.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51016411"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Anthropic's best model now comes with a very long naughty list...",
+        "kanal": "Fireship",
+        "opis": "A quick look at the new Claude models: what they can do and everything they refuse to do.",
+        "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+      },
+      {
+        "naslov": "What the Hell Is Anthropic Doing?",
+        "kanal": "Matthew Berman",
+        "opis": "The creator's take on Anthropic, posted amid the debate over the new restrictions; the video has a sponsor from the AI industry.",
+        "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA"
+      },
+      {
+        "naslov": "I Asked Claude Opus 5.6 to Impress Me...",
+        "kanal": "Matt Wolfe",
+        "opis": "Putting Opus 5.6 and Sonnet 5.6 through practical tasks.",
+        "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs"
+      },
+      {
+        "naslov": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+        "kanal": "Two Minute Papers",
+        "opis": "On OpenAI's work on the Birch–Swinnerton-Dyer conjecture, one of the Millennium Prize Problems.",
+        "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+      }
+    ]
+  },
+  "nedeljni": null
+}
