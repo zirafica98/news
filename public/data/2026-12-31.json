@@ -1,0 +1,501 @@
+{
+  "datum": "2026-12-31",
+  "generisano": "2026-12-31T03:06:45.779Z",
+  "model": "claude-haiku-5-5",
+  "ukratko": "Dan je obeležilo pitanje ko uzima tuđi AI: New York Times piše da je SpaceX preko godinu dana koristio Claude za trening Groka, a krađu Gemini koda navodno istražuje FBI. Anthropic uz to ograničava dogovor o nečuvanju podataka za firme koje koriste Opus 5.6. Od novih stvari izdvajaju se Qwen-Image-3.5 za duge izmene slika i Metin besplatni alat za razdvajanje pesme na instrumente.",
+  "vesti": [
+    {
+      "naslov": "NYT: SpaceX je više od godinu dana koristio Claude za trening Groka",
+      "staSeDesilo": "New York Times, pozivajući se na više od deset sadašnjih i bivših zaposlenih i interne dokumente, piše da su timovi SpaceX-a poredili Grok sa Claude-om i povremeno koristili Claude-ove odgovore kao podatke za trening. Kad je Anthropic zatvorio pristup, inženjeri su navodno prešli na lične naloge i posrednike. Posle žalbe Anthropica projekti sa stotinama ljudi su ugašeni, a tim koji trenira Grok ostao je bez pristupa.",
+      "zastoJeBitno": "Ovo se zove destilacija: treniranje modela na odgovorima drugog modela, što Anthropic-ovi uslovi zabranjuju. Ako praviš sopstveni model ili dataset od odgovora komercijalnog API-ja, prvo proveri uslove korišćenja.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        },
+        {
+          "naziv": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        }
+      ]
+    },
+    {
+      "naslov": "Opus 5.6 čuva upite 30 dana, i firmama sa ugovorom o nečuvanju podataka",
+      "staSeDesilo": "Anthropic je na Claude Opus 5.6 proširio pravilo da se upiti i odgovori podrazumevano čuvaju 30 dana, čak i za firme sa Zero Data Retention ugovorom (dogovor da se podaci ne zadržavaju). Važi za API, Claude Code, Bedrock, Google Cloud i Microsoft Foundry, dok se za korisnike običnih Claude aplikacija ništa ne menja. Kompanija kaže da joj to treba za otkrivanje napada koji se vide tek kroz više upita i da podatke ne koristi za trening.",
+      "zastoJeBitno": "Ako klijentu obećavaš da se podaci nigde ne čuvaju, Opus 5.6 to više ne ispunjava automatski. Opus 5.5 je i dalje izuzet, a pojedine firme mogu da traže izuzetak ili probaju beta program Enterprise Frontier Safeguards.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        }
+      ]
+    },
+    {
+      "naslov": "Krađa Gemini koda: FBI navodno istražuje, a Google ćuti o težinama",
+      "staSeDesilo": "Nastavak priče o božićnom upadu: Financial Times, preko neimenovanog izvora, javlja da Google sarađuje sa FBI-jem. Alphabet je u prijavi američkoj Komisiji za hartije od vrednosti incident označio kao materijalno značajan, to jest dovoljno važan za investitore. Nije rečeno da li su ukradene i težine, odnosno istrenirano jezgro modela.",
+      "zastoJeBitno": "Sa težinama bi napadač mogao da pokreće model kod sebe i skine mu zaštite. Google ne vidi znake pristupa korisničkim podacima, a snimci navodnog torrenta sa težinama po svemu sudeći su lažni.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+        },
+        {
+          "naziv": "The Rundown",
+          "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions"
+        },
+        {
+          "naziv": "ICTbusiness",
+          "url": "https://www.ictbusiness.info/vijesti/googleu-ukraden-kod-gemini-modela-anthropic-odbio-slican-upad"
+        }
+      ]
+    },
+    {
+      "naslov": "Hrvatski Q Agency izmerio: kodiranje 2,5 puta brže, ali provera traje duže",
+      "staSeDesilo": "Agencija je uporedila dve faze projekta sa istim timom i istim klijentom, jednu bez AI alata i drugu sa njima. Samo pisanje koda može da se ubrza dva i po puta, ali više vremena odlazi na pregled onoga što je napisano. O rezultatima u emisiji ICT na Ti govori Hrvoje Gorajščan, na čelu Q Agencyja.",
+      "zastoJeBitno": "Redak primer merenja iz regiona, mada je reč o jednom timu i jednom projektu. Kad procenjuješ rok, ne deli ceo posao sa 2,5, već ostavi više vremena za proveru.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "ICTbusiness",
+          "url": "https://www.ictbusiness.info/ictbusiness-tv/ict-na-ti-ai-ubrzava-kodiranje-ali-provjera-traje-dulje"
+        }
+      ]
+    },
+    {
+      "naslov": "Qwen-Image-3.5: preko sto izmena iste slike bez gubitka detalja, tvrdi Alibaba",
+      "staSeDesilo": "Alibaba je objavila model za pravljenje i izmenu slika koji menja jedan deo, a ostatak ostavlja netaknut kroz dug niz koraka. Spaja do 10 referentnih slika i odmah pravi fajlove sa providnom pozadinom. Radi samo u Alibabinom oblaku, a težine nisu objavljene.",
+      "zastoJeBitno": "Cena je niska za ugradnju u aplikaciju: 0,008 dolara po ulaznoj i 0,012 dolara po izlaznoj slici od 1K. Na Arena listama za izmenu slika je među prva četiri, dok je u pravljenju slike iz teksta osmi.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+        }
+      ]
+    },
+    {
+      "naslov": "Isti model, drugi račun: Codex CLI prvi, Claude Code poslednji na jednoj listi",
+      "staSeDesilo": "MarkTechPost je uporedio 15 harnessa, to jest programa oko modela koji mu daju alate i vode ga kroz korake. Codex CLI je prvi sa 0,94 dolara po rešenom zadatku, a Claude Code je petnaesti. Sa istih pet modela najskuplji harness je koštao 1,7 puta više od najjeftinijeg, a sa jednim fiksnim modelom razlika je rasla do 4,1 puta.",
+      "zastoJeBitno": "Račun najviše diže broj koraka, a ne dužina početnog prompta, pa se jasnije zadat zadatak direktno isplati. Poredak zavisi od formule samog sajta, zato ga uzmi kao orijentir, ne kao presudu.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+        }
+      ]
+    },
+    {
+      "naslov": "Google otvorio SpannerCG, mapu koda za AI agente",
+      "staSeDesilo": "SpannerCG pravi mapu funkcija, poziva i referenci u projektu, pa agent pita nju umesto da pretražuje fajlove. Google navodi do 50% manje tokena u svojim testovima. Nezavisni testovi su šareniji: na jednom pitanju o Django-u potrošeno je 79% više tokena.",
+      "zastoJeBitno": "Zanimljivo za velike timove, ali za samostalnog developera verovatno preteško: graf traži Google-ovu bazu Spanner ili lokalni Docker sa preporučenih 16 GB RAM-a. Lakša opcija je CodeGraph, lokalni alat iz kojeg je SpannerCG nastao.",
+      "kategorija": "alati",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
+        }
+      ]
+    },
+    {
+      "naslov": "Južna Koreja: službenici smeju da spuste slušalicu AI agentu",
+      "staSeDesilo": "Južna Koreja je izdala hitne smernice po kojima državni službenici sami odlučuju da li će prekinuti poziv kad ih zove AI agent. Jedna aplikacija za takve pozive je za manje od dva meseca porasla oko 50 puta, na približno 1,17 miliona korisnika nedeljno.",
+      "zastoJeBitno": "Ako praviš nešto što zove ljude umesto korisnika, računaj da druga strana može legitimno da odbije razgovor. Predvidi rezervni put: mejl, formular ili poziv koji korisnik obavi lično.",
+      "kategorija": "regulativa",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Impeccable",
+      "tip": "alat",
+      "opis": "Skup veština koji agentu za kodiranje daje osećaj za dizajn: sređuje, kritikuje i proverava interfejs. Ume da prati i Apple-ova pravila dizajna i čita SwiftUI kod, dok automatski detektor i živi režim rade samo za web.",
+      "kakoProbati": [
+        "U korenu projekta pokreni: npx impeccable install",
+        "Ponovo učitaj Claude Code i pokreni /impeccable init",
+        "Za iOS projekat u fajlu PRODUCT.md, pod „## Platform“, upiši ios",
+        "Traži od agenta audit jednog ekrana i pregledaj predloge pre nego što ih prihvatiš"
+      ],
+      "link": "https://github.com/pbakaus/impeccable",
+      "cena": "besplatno (Apache 2.0)"
+    },
+    {
+      "naziv": "Render Anything (raea)",
+      "tip": "alat",
+      "opis": "Pravi video, animiranu grafiku, 3D i igre iz TypeScript koda, na tvom računaru. Ti opišeš šta želiš, a agent piše i menja kod.",
+      "kakoProbati": [
+        "Na Macu sa Apple čipom pokreni: curl -fsSL https://raea.io/install | sh (skriptu prvo pogledaj)",
+        "Poveži sa Claude Code-om: claude mcp add raea -- raea mcp",
+        "Traži nešto malo, na primer animirani naslov od pet sekundi za App Store snimak"
+      ],
+      "link": "https://github.com/shinyobjectz/raea",
+      "cena": "besplatno, bez naloga; licenca FSL zabranjuje pravljenje konkurentskog proizvoda"
+    },
+    {
+      "naziv": "Stem Fission",
+      "tip": "model",
+      "opis": "Metin otvoreni model koji pesmu razdvaja na vokal, bubnjeve, bas i druge instrumente. Manja verzija radi oko 40 puta brže i namenjena je pokretanju na samom uređaju.",
+      "kakoProbati": [
+        "Otvori GitHub repo i prati instalaciju iz README-a",
+        "Kreni od manje verzije i jedne kratke pesme",
+        "Pre ugradnje u aplikaciju proveri licencu za kod i za težine modela"
+      ],
+      "link": "https://github.com/facebookresearch/stem-fission",
+      "cena": "besplatno za preuzimanje, licencu proveri na linku"
+    },
+    {
+      "naziv": "Kimi K3.2 Flash",
+      "tip": "model",
+      "opis": "Jeftiniji model kompanije Moonshot AI, izašao 25. decembra, a sada i na listi Agent Arena sa srednjom cenom od 0,31 dolar po zadatku. Težine još nisu objavljene.",
+      "kakoProbati": [
+        "Napravi nalog i API ključ na OpenRouter-u i dopuni kredit",
+        "Pošalji zahtev na https://openrouter.ai/api/v1/chat/completions",
+        "Kao model upiši moonshotai/kimi-k3.2-flash",
+        "Pusti isti zadatak i kroz model koji sada koristiš, pa uporedi rezultat i račun"
+      ],
+      "link": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "cena": "0,30 $ ulaz / 1,20 $ izlaz za milion tokena"
+    },
+    {
+      "naziv": "Qwen-Image-3.5",
+      "tip": "model",
+      "opis": "Model za izmenu slika u mnogo uzastopnih koraka, sa podrškom za providnu pozadinu i do 10 referentnih slika.",
+      "kakoProbati": [
+        "Otvori nalog na QwenCloud-u ili Alibaba Cloud Model Studio-u",
+        "Izaberi Qwen-Image-3.5 i ubaci svoju fotografiju",
+        "Menjaj po jednu stvar u svakom koraku i posle desetak izmena uporedi sa originalom"
+      ],
+      "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "cena": "0,008 $ po ulaznoj slici, 0,012 $ po izlaznoj od 1K, 0,024 $ po izlaznoj od 2K"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "ByteDance je predstavio SeedWorld, model koji pravi interaktivne 4D svetove sa fizikom i zvukom, zasad samo za pozvane partnere.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+    },
+    {
+      "naslov": "Medicinski časopis NEJM AI od 2027. traži jednu spoljnu recenziju umesto dve, uz obaveznu AI proveru, dok odluke i dalje donose urednici.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+    },
+    {
+      "naslov": "Musk, Altman, Zuckerberg, Amodei i Pichai pristali su da 9. februara svedoče o bezbednosti AI-ja pred odborom američkog Predstavničkog doma.",
+      "izvor": "The Rundown",
+      "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions"
+    },
+    {
+      "naslov": "Singapur je optužio cloud firmu Megaspeed za navodni nezakonit prenos 576 servera sa Nvidia čipovima, vrednih 162 miliona dolara.",
+      "izvor": "The Rundown",
+      "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions"
+    },
+    {
+      "naslov": "Provera anonimnog matematičkog dokaza od 18 miliona linija Lean koda zasad nije našla grešku, ali ne može da potvrdi da tvrdnje znače ono što im piše u nazivu.",
+      "izvor": "MIT / Andrew Sutherland",
+      "url": "https://math.mit.edu/~drew/gln/"
+    },
+    {
+      "naslov": "Google 31. januara uklanja Camera Coach, AI savetnika za fotografisanje, sa telefona Pixel 10 i Pixel 11.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "naslov": "U kodu Google aplikacije za Android nađena je opcija da razgovor sa Geminijem bez interneta preuzme Gemma 4 na samom telefonu, ali funkcija nije najavljena.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/u-kodu-googleove-aplikacije-za-android-vec-ima-mjesta-za-offline-gemini-65580"
+    },
+    {
+      "naslov": "Najveći AI izvođači na Spotify-u izgubili su 68% slušalaca za šest meseci, prema analizi sajta Soulless Music.",
+      "izvor": "Soulless Music",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    },
+    {
+      "naslov": "Kineski Moore Threads najavio je grafičku karticu S180 sa 96 GB memorije za igre i lokalni AI, sa performansama koje firma poredi sa RTX 5080.",
+      "izvor": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    },
+    {
+      "naslov": "Mustafa Suleyman iz Microsoft AI-ja objavio je 15 predviđanja za 2027. i pozvao kompanije da bezbednost stave ispred kratkoročne zarade.",
+      "izvor": "Thread Reader",
+      "url": "https://threadreaderapp.com/thread/2137942334503370810.html"
+    },
+    {
+      "naslov": "Jedan developer je svojim agentima otvorio poseban GitHub nalog i SSH ključ, da se odmah vidi šta je poslao čovek, a šta AI.",
+      "izvor": "alexghr.me",
+      "url": "https://www.alexghr.me/blog/coding-agent-identity"
+    },
+    {
+      "naslov": "Više od 50 kineskih platnih kompanija bilo je meta talasa napada koji se povezuju sa AI-jem, mada tehnički detalji nisu objavljeni.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/vijesti/vise-od-50-kineskih-platnih-kompanija-na-meti-napada-uz-koristenje-umjetne-inteligencije"
+    },
+    {
+      "naslov": "Hrvatski DataBox očekuje oko 30% veći prihod u 2026. i za narednu godinu najavljuje ulaganje u datacentar ZAG2 i AI rešenja.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/poslovanje/databox-ocekuje-rast-prihoda-od-oko-30-posto-u-2026-i-najavljuje-novi-datacentar-zag2"
+    },
+    {
+      "naslov": "Commure tvrdi da njegovi AI agenti pišu i šalju oko 70% žalbi američkim osiguravačima, dok neki osiguravači botove izričito zabranjuju ugovorom.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    },
+    {
+      "naslov": "Samsung će na sajmu CES početkom januara pokazati rernu koja prepoznaje namirnice i predlaže recepte.",
+      "izvor": "Nedeljnik",
+      "url": "https://www.nedeljnik.rs/samsung-ce-na-sajmu-ces-2027-predstaviti-nove-bespoke-ai-kucne-aparate-koji-olaksavaju-svakodnevne-obaveze/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "When Agents Can Rewrite Model Weights",
+      "objasnjenje": "Autori su pustili AI agente da direktno menjaju brojeve unutar modela, bez klasičnog treniranja. Popravljanje zaključivanja je išlo teško, ali su agenti uspešno podešavali format odgovora i popravljali kvarove nastale u treningu. U 12 oštećenih slučajeva GPT-6.3 je vratio 78,2% izgubljenog rezultata, a obična skripta 23,5%.",
+      "zastoJeZanimljivo": "Kod manjeg modela je izmena oko hiljadu težina skoro uklonila problem da model posle odgovora kreće ispočetka. To nagoveštava ciljane popravke malih modela umesto novog treninga.",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "github": "https://github.com/Xxxxxsun/weight-space-programming"
+    },
+    {
+      "naslov": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "objasnjenje": "Umesto da video model „zamišlja“ kako lopta pada, jezički model napiše Python program koji izračuna kretanje i sam iscrta svaki kadar. Nema posebnog 3D programa ni video modela, a ne treba ni dodatno treniranje. Autori navode da je na 9 testova bio bolji od poređenih video i hibridnih rešenja po glavnim merama.",
+      "zastoJeZanimljivo": "Pristup možeš da probaš sa bilo kojim jačim modelom koji piše kod. Najviše smisla ima za objašnjenja iz fizike i jednostavne simulacije, gde je tačnost važnija od filmskog izgleda.",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "github": "https://github.com/Sphere-AI-Lab/PixelWorld"
+    },
+    {
+      "naslov": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "objasnjenje": "Kad menjaš prompt ili podešavanje agenta, teško je znati da li je stvarno bolji ili je samo imao sreće. Ruler-SI slabe kandidate odbacuje rano, a više testova troši samo tamo gde je rezultat tesan. Potrošnja tokena za proveru pala je 35% uz sličan napredak.",
+      "zastoJeZanimljivo": "Ideja važi i za male projekte: ne puštaj svaku verziju prompta kroz isti broj testova, već stani čim je razlika očigledna.",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "github": "https://github.com/zmli6/ruler-si"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Svirka bez mene",
+      "problem": "Ko vežba bas, bubanj ili pevanje teško nalazi matricu baš bez svog instrumenta, naročito za domaće pesme.",
+      "zaKoga": "Amaterski muzičari, učenici muzičkih škola i bendovi iz regiona",
+      "ulogaAi": "Stem Fission razdvaja pesmu na instrumente, a aplikacija utiša onaj koji korisnik svira i pušta ostatak.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Pokreni manju verziju Stem Fission-a na svom računaru i proveri kvalitet na nekoliko pesama",
+        "Proveri licencu modela pre bilo kakve objave",
+        "U SwiftUI-ju napravi plejer sa klizačem za svaki instrument preko AVAudioEngine-a",
+        "Dodaj usporavanje i ponavljanje dela pesme, i radi samo sa fajlovima koje korisnik već ima"
+      ],
+      "inspiracija": "Metin otvoreni model Stem Fission"
+    },
+    {
+      "naziv": "Kadar",
+      "problem": "Ljudi zamole prolaznika ili roditelja da ih slika, pa dobiju krivu fotografiju sa odsečenim nogama i suncem iza leđa.",
+      "zaKoga": "Vlasnici iPhone-a koji žele bolju sliku bez učenja fotografije",
+      "ulogaAi": "Prepoznavanje lica i tela na samom telefonu daje jedan kratak savet uživo: spusti telefon, priđi korak, okreni se od svetla.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "U SwiftUI-ju napravi ekran kamere preko AVFoundation-a",
+        "Apple-ovim Vision framework-om nađi lice i položaj tela",
+        "Napiši četiri jednostavna pravila: nagib, prostor iznad glave, odsečena stopala i protivsvetlo",
+        "Prikazuj samo jedan savet odjednom, velikim slovima na srpskom"
+      ],
+      "inspiracija": "Google uklanja Camera Coach sa Pixel telefona"
+    },
+    {
+      "naziv": "Zgrada u minut",
+      "problem": "Izveštaj o potrošenom novcu zgrade stoji na oglasnoj tabli kao tabela koju skoro niko ne pročita.",
+      "zaKoga": "Upravnici zgrada i stambene zajednice u Srbiji",
+      "ulogaAi": "Model razvrsta troškove i napiše kratak tekst, a animirani klip za Viber grupu nastaje iz koda, pa brojevi dolaze direktno iz tabele.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Napravi primer CSV-a sa godišnjim troškovima jedne zgrade",
+        "Instaliraj raea i poveži ga sa Claude Code-om",
+        "Napravi jedan šablon klipa: ukupno, tri najveća troška i plan za sledeću godinu",
+        "Pokaži klip jednom upravniku pre nego što praviš web aplikaciju u Angularu"
+      ],
+      "inspiracija": "Render Anything (raea), video iz TypeScript koda"
+    },
+    {
+      "naziv": "Soba korak po korak",
+      "problem": "Pred krečenje ili kupovinu nameštaja teško je zamisliti rezultat, a AI alati često uz jednu izmenu promene celu sobu.",
+      "zaKoga": "Ljudi koji renoviraju stan i manji dizajneri enterijera",
+      "ulogaAi": "Model za slike menja po jednu stvar na pravoj fotografiji sobe, a aplikacija čuva stablo verzija da se lako vratiš na raniju.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Ručno isprobaj 10 uzastopnih izmena jedne sobe u Qwen-Image-3.5",
+        "U Supabase-u napravi tabelu verzija gde svaka slika pamti od koje je nastala",
+        "API pozivaj iz Supabase Edge funkcije da ključ ne završi u aplikaciji",
+        "Dodaj poređenje pre i posle, kao i ograničenje broja slika po korisniku"
+      ],
+      "inspiracija": "Qwen-Image-3.5 i dugi nizovi izmena iste slike"
+    },
+    {
+      "naziv": "Šalter za agente",
+      "problem": "AI agenti počinju da zovu ordinacije, salone i servise, a zaposleni gube vreme na razgovor sa mašinom.",
+      "zaKoga": "Male uslužne firme koje termine primaju telefonom",
+      "ulogaAi": "Tuđi agent dobija stranicu i MCP server (standardni priključak za AI alate) sa slobodnim terminima, a vlasnik potvrđuje svaki zahtev.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "U Supabase-u napravi tabele za usluge, slobodne termine i zahteve",
+        "Napravi MCP server sa samo dva alata: prikaži termine i pošalji zahtev",
+        "U Angularu napravi stranicu na kojoj vlasnik prihvata ili odbija",
+        "Isprobaj zakazivanje iz Claude Code-a i ograniči broj zahteva po pošiljaocu"
+      ],
+      "inspiracija": "Južnokorejske smernice za pozive AI agenata"
+    }
+  ],
+  "cene": "Najveći skok je kod DeepSeek V4.1 Flash 1214: sa 0,015/0,06 na 0,30/1,20 dolara za milion tokena (ulaz/izlaz), a DeepSeek V4 Pro 0423 je poskupeo sa 0,89/1,5069 na 1,30/2,60. Pojeftinila je Gemma 3 4B, sa 0,05/0,10 na 0,04/0,05. U klasi jeftinih i brzih najniže cene i dalje ima DeepSeek V4.1 Flash sa 0,05/0,24, dok novi Claude Opus 5.6 košta 4/20 dolara, naspram 5/25 za Opus 5.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Da li su ukradene i težine Gemini 4 modela?",
+        "oCemuSePrica": "Google je potvrdio krađu koda, ali nije jasno rekao šta je sa težinama modela, pa se rasprava vodi oko onoga što u saopštenju nedostaje. Kruže i snimci navodnog torrenta od preko 4 TB, za koje se smatra da su lažni, kao i nepotvrđene glasine o veličini modela Carbon.",
+        "glasovi": "Helen Toner traži da Google odmah i jasno kaže ako težine nisu ukradene. Clement Delangue iz Hugging Face-a u tome vidi rizik zatvorenih laboratorija, Ethan Perez predlaže obavezna državna pravila bezbednosti, a @teortaxesTex sumnja da bi krađa mnogo promenila odnos snaga.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@AndrewCurran_",
+            "url": "https://x.com/AndrewCurran_/status/2137983950173913309"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@ClementDelangue",
+            "url": "https://x.com/ClementDelangue/status/2137962226292031755"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@EthanJPerez",
+            "url": "https://x.com/EthanJPerez/status/2137982446969016498"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@teortaxesTex",
+            "url": "https://x.com/teortaxesTex/status/2138011074251088218"
+          }
+        ]
+      },
+      {
+        "naslov": "Izvinjenje Anthropica nije smirilo priču o skrivenom praćenju",
+        "oCemuSePrica": "Povod je „Umber Finch“, skriveni modul u Claude aplikacijama koji je skupljao podatke o uređajima radi hvatanja lažnih naloga i preprodavaca. Anthropic kaže da su svi takvi testovi ugašeni. Sada se raspravlja da li je to dovoljno bez nezavisne provere, a jedan korisnik tvrdi da je našao još sličnog koda.",
+        "glasovi": "Addy Osmani iz Anthropica priznaje da je kod zahvatao previše i obećava strože provere pre objave. @deliprao upozorava da već skupljeni podaci mogu da posluže za prepoznavanje korisnika i bez tog modula.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@addyosmani",
+            "url": "https://x.com/addyosmani/status/2137782466043654191"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@deliprao",
+            "url": "https://x.com/deliprao/status/2137786628961673304"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@kaepora",
+            "url": "https://x.com/kaepora/status/2137878527387238804"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@jwblackwell",
+            "url": "https://x.com/jwblackwell/status/2138043386007625740"
+          }
+        ]
+      },
+      {
+        "naslov": "Grok treniran na Claude-u: velika rasprava na Hacker News-u",
+        "oCemuSePrica": "Tekst New York Times-a o tome kako je SpaceX koristio Claude za trening Groka skupio je 463 poena i 393 komentara. Tema je osetljiva jer se treniranje na tuđim odgovorima dosad najčešće vezivalo za kineske laboratorije.",
+        "glasovi": "Priču pokreće New York Times, sa izvorima među sadašnjim i bivšim zaposlenima SpaceX-a. Pojedinačne komentare ovde ne prenosimo, pa stavove obe strane pogledaj u samoj diskusiji.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51121955"
+          }
+        ]
+      },
+      {
+        "naslov": "T3 Code pod pretnjom izbacivanja iz App Store-a",
+        "oCemuSePrica": "T3 Code, besplatna aplikacija za vođenje više agenata za kodiranje, mogla bi da bude uklonjena zbog pominjanja imena Claude u opisu. Ispravka je poslata, ali je Apple-u za novi pregled trebalo pet od sedam dana roka. Pouka za iOS developere: pazi na tuđe žigove u nazivu i opisu.",
+        "glasovi": "Priču vodi Theo, autor aplikacije, uz upozorenje da je do uklanjanja ostalo oko 24 sata. U materijalu nema Apple-ovog odgovora, pa je ovo zasad samo jedna strana.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@theo",
+            "url": "https://x.com/theo/status/2138016006954193180"
+          }
+        ]
+      },
+      {
+        "naslov": "„Ovakvu AI budućnost niko nije tražio“",
+        "oCemuSePrica": "Tekst Natea Silvera sa tim naslovom izazvao je na Hacker News-u više komentara nego poena: 194 prema 177. Uklapa se u širu raspravu na kraju godine o tome šta obični ljudi zapravo dobijaju od AI-ja.",
+        "glasovi": "Povod je Silverov tekst, a različita mišljenja su u komentarima. Na Bluesky-ju se Simon Willison žali na sitniju stvar: ChatGPT i Claude pišu „najviše me je iznenadilo“, kao da su nešto doživeli.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51123733"
+          },
+          {
+            "platforma": "bluesky",
+            "naziv": "Simon Willison",
+            "url": "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Preview iOS apps in Codex Cloud",
+        "kanal": "OpenAI",
+        "opis": "Kratak prikaz kako da iz opisa napraviš iPhone aplikaciju i isprobaš je uživo u Codex Cloud-u, bez Xcode-a.",
+        "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
+      },
+      {
+        "naslov": "AI News + Vibe Coding Games With Chat",
+        "kanal": "Matt Wolfe",
+        "opis": "Pregled AI vesti i pravljenje igara uz pomoć AI-ja zajedno sa publikom, a kod obe igre je na GitHub-u.",
+        "url": "https://www.youtube.com/watch?v=gUOe-SmydV8"
+      }
+    ]
+  },
+  "nedeljni": null
+}

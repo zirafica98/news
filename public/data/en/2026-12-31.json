@@ -1,0 +1,502 @@
+{
+  "datum": "2026-12-31",
+  "generisano": "2026-12-31T03:06:45.779Z",
+  "model": "claude-haiku-5-5",
+  "prevod": "claude-sonnet-5-6",
+  "ukratko": "The day's big question was who's taking whose AI: the New York Times reports that SpaceX used Claude to train Grok for more than a year, and the FBI is reportedly investigating the theft of Gemini code. Anthropic is also limiting zero data retention for businesses using Opus 5.6. Among new releases, the standouts are Qwen-Image-3.5 for long chains of image edits and Meta's free tool for splitting a song into instruments.",
+  "vesti": [
+    {
+      "naslov": "NYT: SpaceX used Claude to train Grok for more than a year",
+      "staSeDesilo": "Citing more than ten current and former employees and internal documents, the New York Times reports that SpaceX teams benchmarked Grok against Claude and at times used Claude's answers as training data. When Anthropic cut off access, engineers reportedly switched to personal accounts and intermediaries. After Anthropic complained, projects involving hundreds of people were shut down, and the team training Grok lost access.",
+      "zastoJeBitno": "This is called distillation: training a model on another model's answers, which Anthropic's terms prohibit. If you're building your own model or dataset from a commercial API's responses, check the terms of use first.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        },
+        {
+          "naziv": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+        }
+      ]
+    },
+    {
+      "naslov": "Opus 5.6 keeps prompts for 30 days, even for companies with zero data retention agreements",
+      "staSeDesilo": "Anthropic has extended to Claude Opus 5.6 its rule that prompts and responses are retained for 30 days by default, even for companies with a Zero Data Retention agreement (a deal that their data won't be kept). It applies to the API, Claude Code, Bedrock, Google Cloud and Microsoft Foundry, while nothing changes for users of the regular Claude apps. The company says it needs this to detect attacks that only become visible across multiple prompts, and that it doesn't use the data for training.",
+      "zastoJeBitno": "If you promise a client that their data isn't stored anywhere, Opus 5.6 no longer meets that automatically. Opus 5.5 is still exempt, and some companies can request an exception or try the Enterprise Frontier Safeguards beta program.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+        }
+      ]
+    },
+    {
+      "naslov": "Gemini code theft: FBI reportedly investigating, Google silent on weights",
+      "staSeDesilo": "The latest on the Christmas break-in: the Financial Times, citing an unnamed source, reports that Google is working with the FBI. In a filing with the US Securities and Exchange Commission, Alphabet labeled the incident material, meaning important enough to matter to investors. It hasn't said whether the weights, the trained core of the model, were stolen too.",
+      "zastoJeBitno": "With the weights, an attacker could run the model on their own hardware and strip out its safeguards. Google sees no signs that user data was accessed, and videos of an alleged torrent containing the weights appear to be fake.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+        },
+        {
+          "naziv": "The Rundown",
+          "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions"
+        },
+        {
+          "naziv": "ICTbusiness",
+          "url": "https://www.ictbusiness.info/vijesti/googleu-ukraden-kod-gemini-modela-anthropic-odbio-slican-upad"
+        }
+      ]
+    },
+    {
+      "naslov": "Croatia's Q Agency measured it: coding 2.5x faster, but review takes longer",
+      "staSeDesilo": "The agency compared two phases of a project with the same team and the same client, one without AI tools and one with them. Writing the code itself can go two and a half times faster, but more time goes into reviewing what was written. Hrvoje Gorajščan, head of Q Agency, discusses the results on the show ICT na Ti.",
+      "zastoJeBitno": "A rare measurement from the region, though it covers just one team and one project. When estimating a deadline, don't divide the whole job by 2.5; leave more time for review.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "ICTbusiness",
+          "url": "https://www.ictbusiness.info/ictbusiness-tv/ict-na-ti-ai-ubrzava-kodiranje-ali-provjera-traje-dulje"
+        }
+      ]
+    },
+    {
+      "naslov": "Qwen-Image-3.5: over a hundred edits to one image without losing detail, Alibaba claims",
+      "staSeDesilo": "Alibaba has released an image generation and editing model that changes one part and leaves the rest untouched across a long series of steps. It combines up to 10 reference images and can directly produce files with transparent backgrounds. It runs only in Alibaba's cloud, and the weights haven't been released.",
+      "zastoJeBitno": "It's cheap to build into an app: $0.008 per input image and $0.012 per 1K output image. It ranks in the top four on the Arena image editing leaderboards, but eighth in text-to-image.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+        }
+      ]
+    },
+    {
+      "naslov": "Same model, different bill: Codex CLI first, Claude Code last in one ranking",
+      "staSeDesilo": "MarkTechPost compared 15 harnesses, the programs wrapped around a model that give it tools and guide it through the steps. Codex CLI came first at $0.94 per solved task, and Claude Code came fifteenth. With the same five models, the most expensive harness cost 1.7 times more than the cheapest, and with a single fixed model the gap grew to as much as 4.1 times.",
+      "zastoJeBitno": "The number of steps drives up the bill more than the length of the initial prompt, so a clearly specified task pays off directly. The ranking depends on the site's own formula, so treat it as a guide, not a verdict.",
+      "kategorija": "alati",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/"
+        }
+      ]
+    },
+    {
+      "naslov": "Google open-sources SpannerCG, a code map for AI agents",
+      "staSeDesilo": "SpannerCG builds a map of the functions, calls and references in a project, so the agent queries that instead of searching through files. Google reports up to 50% fewer tokens in its tests. Independent tests are more mixed: on one question about Django, it used 79% more tokens.",
+      "zastoJeBitno": "Interesting for large teams, but probably too heavy for a solo developer: the graph requires Google's Spanner database or a local Docker setup with a recommended 16 GB of RAM. A lighter option is CodeGraph, the local tool SpannerCG grew out of.",
+      "kategorija": "alati",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/"
+        }
+      ]
+    },
+    {
+      "naslov": "South Korea: officials may hang up on AI agents",
+      "staSeDesilo": "South Korea has issued urgent guidelines letting government officials decide for themselves whether to end a call when an AI agent phones them. One app for making such calls grew about 50-fold in less than two months, to roughly 1.17 million weekly users.",
+      "zastoJeBitno": "If you're building something that calls people on a user's behalf, expect that the other side can legitimately refuse to talk. Plan a fallback: email, a form, or a call the user makes themselves.",
+      "kategorija": "regulativa",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "Impeccable",
+      "tip": "alat",
+      "opis": "A set of skills that gives your coding agent a sense of design: it polishes, critiques and checks the interface. It can also follow Apple's design guidelines and read SwiftUI code, while the automatic detector and live mode work only for the web.",
+      "kakoProbati": [
+        "In the project root, run: npx impeccable install",
+        "Reload Claude Code and run /impeccable init",
+        "For an iOS project, write ios under \"## Platform\" in the PRODUCT.md file",
+        "Ask the agent to audit one screen and review its suggestions before accepting them"
+      ],
+      "link": "https://github.com/pbakaus/impeccable",
+      "cena": "free (Apache 2.0)"
+    },
+    {
+      "naziv": "Render Anything (raea)",
+      "tip": "alat",
+      "opis": "Creates video, motion graphics, 3D and games from TypeScript code, on your own computer. You describe what you want, and the agent writes and edits the code.",
+      "kakoProbati": [
+        "On a Mac with Apple silicon, run: curl -fsSL https://raea.io/install | sh (inspect the script first)",
+        "Connect it to Claude Code: claude mcp add raea -- raea mcp",
+        "Ask for something small, such as a five-second animated title for an App Store video"
+      ],
+      "link": "https://github.com/shinyobjectz/raea",
+      "cena": "free, no account needed; the FSL license prohibits building a competing product"
+    },
+    {
+      "naziv": "Stem Fission",
+      "tip": "model",
+      "opis": "Meta's open model that splits a song into vocals, drums, bass and other instruments. The smaller version runs about 40 times faster and is meant to run on-device.",
+      "kakoProbati": [
+        "Open the GitHub repo and follow the installation steps in the README",
+        "Start with the smaller version and one short song",
+        "Before building it into an app, check the license for both the code and the model weights"
+      ],
+      "link": "https://github.com/facebookresearch/stem-fission",
+      "cena": "free to download; check the license at the link"
+    },
+    {
+      "naziv": "Kimi K3.2 Flash",
+      "tip": "model",
+      "opis": "Moonshot AI's cheaper model, released on December 25 and now also on the Agent Arena leaderboard with a median cost of $0.31 per task. The weights haven't been released yet.",
+      "kakoProbati": [
+        "Create an OpenRouter account and API key, and add credit",
+        "Send a request to https://openrouter.ai/api/v1/chat/completions",
+        "Set the model to moonshotai/kimi-k3.2-flash",
+        "Run the same task through the model you use now, then compare the results and the bill"
+      ],
+      "link": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "cena": "$0.30 input / $1.20 output per million tokens"
+    },
+    {
+      "naziv": "Qwen-Image-3.5",
+      "tip": "model",
+      "opis": "A model for editing images over many consecutive steps, with support for transparent backgrounds and up to 10 reference images.",
+      "kakoProbati": [
+        "Open an account on QwenCloud or Alibaba Cloud Model Studio",
+        "Select Qwen-Image-3.5 and upload your own photo",
+        "Change one thing per step, and after a dozen or so edits compare it with the original"
+      ],
+      "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "cena": "$0.008 per input image, $0.012 per 1K output image, $0.024 per 2K output image"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "ByteDance unveiled SeedWorld, a model that creates interactive 4D worlds with physics and sound, for now only for invited partners.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+    },
+    {
+      "naslov": "Starting in 2027, the medical journal NEJM AI will require one external review instead of two, plus a mandatory AI check, with editors still making the decisions.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+    },
+    {
+      "naslov": "Musk, Altman, Zuckerberg, Amodei and Pichai have agreed to testify on AI safety before a US House committee on February 9.",
+      "izvor": "The Rundown",
+      "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions"
+    },
+    {
+      "naslov": "Singapore has charged cloud company Megaspeed over the alleged illegal transfer of 576 servers with Nvidia chips, worth $162 million.",
+      "izvor": "The Rundown",
+      "url": "https://therundownai.beehiiv.com/p/grading-our-2026-ai-predictions"
+    },
+    {
+      "naslov": "A check of an anonymous mathematical proof spanning 18 million lines of Lean code has found no errors so far, but it can't confirm that the statements mean what their names say.",
+      "izvor": "MIT / Andrew Sutherland",
+      "url": "https://math.mit.edu/~drew/gln/"
+    },
+    {
+      "naslov": "On January 31, Google will remove Camera Coach, its AI photography advisor, from Pixel 10 and Pixel 11 phones.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+      "naslov": "Code in the Google app for Android reveals an option for on-device Gemma 4 to take over a Gemini conversation when there's no internet, though the feature hasn't been announced.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/umjetna-inteligencija/u-kodu-googleove-aplikacije-za-android-vec-ima-mjesta-za-offline-gemini-65580"
+    },
+    {
+      "naslov": "The biggest AI artists on Spotify lost 68% of their listeners in six months, according to an analysis by Soulless Music.",
+      "izvor": "Soulless Music",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    },
+    {
+      "naslov": "China's Moore Threads announced the S180, a graphics card with 96 GB of memory for gaming and local AI, with performance the company compares to the RTX 5080.",
+      "izvor": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    },
+    {
+      "naslov": "Microsoft AI's Mustafa Suleyman published 15 predictions for 2027 and urged companies to put safety ahead of short-term profit.",
+      "izvor": "Thread Reader",
+      "url": "https://threadreaderapp.com/thread/2137942334503370810.html"
+    },
+    {
+      "naslov": "One developer gave their agents a separate GitHub account and SSH key, so it's immediately clear what was pushed by a human and what by AI.",
+      "izvor": "alexghr.me",
+      "url": "https://www.alexghr.me/blog/coding-agent-identity"
+    },
+    {
+      "naslov": "More than 50 Chinese payment companies were targeted in a wave of attacks linked to AI, though technical details haven't been released.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/vijesti/vise-od-50-kineskih-platnih-kompanija-na-meti-napada-uz-koristenje-umjetne-inteligencije"
+    },
+    {
+      "naslov": "Croatia's DataBox expects about 30% higher revenue in 2026 and has announced investments in the ZAG2 data center and AI solutions for next year.",
+      "izvor": "ICTbusiness",
+      "url": "https://www.ictbusiness.info/poslovanje/databox-ocekuje-rast-prihoda-od-oko-30-posto-u-2026-i-najavljuje-novi-datacentar-zag2"
+    },
+    {
+      "naslov": "Commure says its AI agents write and send about 70% of appeals to US insurers, while some insurers explicitly ban bots in their contracts.",
+      "izvor": "Latent Space",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    },
+    {
+      "naslov": "At CES in early January, Samsung will show an oven that recognizes ingredients and suggests recipes.",
+      "izvor": "Nedeljnik",
+      "url": "https://www.nedeljnik.rs/samsung-ce-na-sajmu-ces-2027-predstaviti-nove-bespoke-ai-kucne-aparate-koji-olaksavaju-svakodnevne-obaveze/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "When Agents Can Rewrite Model Weights",
+      "objasnjenje": "The authors let AI agents directly change the numbers inside a model, without conventional training. Improving reasoning proved difficult, but the agents successfully adjusted response formatting and repaired faults introduced during training. Across 12 damaged cases, GPT-6.3 recovered 78.2% of the lost score, compared with 23.5% for a simple script.",
+      "zastoJeZanimljivo": "In a smaller model, changing about a thousand weights almost eliminated a problem where the model started over after answering. That hints at targeted fixes for small models instead of retraining.",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "github": "https://github.com/Xxxxxsun/weight-space-programming"
+    },
+    {
+      "naslov": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "objasnjenje": "Instead of having a video model \"imagine\" how a ball falls, a language model writes a Python program that calculates the motion and draws every frame itself. There's no separate 3D software or video model, and no extra training is needed. The authors report that on 9 tests it beat the video and hybrid solutions it was compared with on the main metrics.",
+      "zastoJeZanimljivo": "You can try the approach with any reasonably strong code-writing model. It makes the most sense for physics explainers and simple simulations, where accuracy matters more than a cinematic look.",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "github": "https://github.com/Sphere-AI-Lab/PixelWorld"
+    },
+    {
+      "naslov": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "objasnjenje": "When you change an agent's prompt or settings, it's hard to know whether it's really better or just got lucky. Ruler-SI drops weak candidates early and spends more tests only where the result is close. Token use for validation fell 35% with similar gains.",
+      "zastoJeZanimljivo": "The idea applies to small projects too: don't run every prompt version through the same number of tests; stop as soon as the difference is obvious.",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "github": "https://github.com/zmli6/ruler-si"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Band Minus Me",
+      "problem": "People practicing bass, drums or vocals have a hard time finding a backing track without their own part, especially for Serbian and regional songs.",
+      "zaKoga": "Amateur musicians, music school students and bands from the region",
+      "ulogaAi": "Stem Fission splits a song into instruments, and the app mutes the one the user plays and plays the rest.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Run the smaller version of Stem Fission on your computer and check the quality on a few songs",
+        "Check the model's license before releasing anything",
+        "Build a SwiftUI player with a slider for each instrument using AVAudioEngine",
+        "Add slow-down and section looping, and work only with files the user already has"
+      ],
+      "inspiracija": "Meta's open Stem Fission model"
+    },
+    {
+      "naziv": "Frame",
+      "problem": "People ask a passerby or a parent to take their picture, then get a crooked photo with their legs cut off and the sun behind them.",
+      "zaKoga": "iPhone owners who want better photos without learning photography",
+      "ulogaAi": "On-device face and body detection gives one short live tip: lower the phone, step closer, turn away from the light.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build a camera screen in SwiftUI using AVFoundation",
+        "Use Apple's Vision framework to find the face and body position",
+        "Write four simple rules: tilt, headroom, cut-off feet and backlight",
+        "Show only one tip at a time, in large letters, in Serbian"
+      ],
+      "inspiracija": "Google removing Camera Coach from Pixel phones"
+    },
+    {
+      "naziv": "Building in a Minute",
+      "problem": "The report on how a residential building's money was spent hangs on the notice board as a spreadsheet hardly anyone reads.",
+      "zaKoga": "Building managers and residents' associations in Serbia",
+      "ulogaAi": "A model categorizes the expenses and writes a short summary, and an animated clip for the Viber group is generated from code, so the numbers come straight from the spreadsheet.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Make a sample CSV with one building's annual expenses",
+        "Install raea and connect it to Claude Code",
+        "Create one clip template: the total, the three biggest expenses and next year's plan",
+        "Show the clip to one building manager before building a web app in Angular"
+      ],
+      "inspiracija": "Render Anything (raea), video from TypeScript code"
+    },
+    {
+      "naziv": "Room by Step",
+      "problem": "Before painting or buying furniture it's hard to picture the result, and AI tools often change the whole room when asked for one edit.",
+      "zaKoga": "People renovating their homes and small interior designers",
+      "ulogaAi": "An image model changes one thing at a time in a real photo of the room, and the app keeps a version tree so you can easily go back to an earlier one.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Manually try 10 consecutive edits of one room in Qwen-Image-3.5",
+        "In Supabase, create a versions table where each image records which one it came from",
+        "Call the API from a Supabase Edge function so the key doesn't end up in the app",
+        "Add a before-and-after comparison and a per-user image limit"
+      ],
+      "inspiracija": "Qwen-Image-3.5 and long chains of edits to the same image"
+    },
+    {
+      "naziv": "Front Desk for Agents",
+      "problem": "AI agents are starting to call clinics, salons and repair shops, and staff are losing time talking to a machine.",
+      "zaKoga": "Small service businesses that take appointments by phone",
+      "ulogaAi": "Outside agents get a page and an MCP server (a standard plug for AI tools) with open slots, and the owner confirms every request.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "In Supabase, create tables for services, open slots and requests",
+        "Build an MCP server with just two tools: show slots and send a request",
+        "Build a page in Angular where the owner accepts or declines",
+        "Try booking from Claude Code and limit the number of requests per sender"
+      ],
+      "inspiracija": "South Korea's guidelines on calls from AI agents"
+    }
+  ],
+  "cene": "The biggest jump is DeepSeek V4.1 Flash 1214, from $0.015/$0.06 to $0.30/$1.20 per million tokens (input/output), while DeepSeek V4 Pro 0423 went up from $0.89/$1.5069 to $1.30/$2.60. Gemma 3 4B got cheaper, from $0.05/$0.10 to $0.04/$0.05. In the cheap-and-fast class, DeepSeek V4.1 Flash still has the lowest prices at $0.05/$0.24, while the new Claude Opus 5.6 costs $4/$20, versus $5/$25 for Opus 5.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Were the Gemini 4 model weights stolen too?",
+        "oCemuSePrica": "Google has confirmed the code theft but hasn't clearly said what happened with the model weights, so the debate centers on what the statement leaves out. Videos of an alleged torrent of more than 4 TB are also circulating and are believed to be fake, along with unconfirmed rumors about the size of the Carbon model.",
+        "glasovi": "Helen Toner wants Google to say promptly and clearly if the weights weren't stolen. Hugging Face's Clement Delangue sees it as a risk of closed labs, Ethan Perez proposes mandatory government safety rules, and @teortaxesTex doubts the theft would change the balance of power much.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@AndrewCurran_",
+            "url": "https://x.com/AndrewCurran_/status/2137983950173913309"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@ClementDelangue",
+            "url": "https://x.com/ClementDelangue/status/2137962226292031755"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@EthanJPerez",
+            "url": "https://x.com/EthanJPerez/status/2137982446969016498"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@teortaxesTex",
+            "url": "https://x.com/teortaxesTex/status/2138011074251088218"
+          }
+        ]
+      },
+      {
+        "naslov": "Anthropic's apology hasn't quieted the hidden tracking story",
+        "oCemuSePrica": "At issue is \"Umber Finch\", a hidden module in the Claude apps that collected device data to catch fake accounts and resellers. Anthropic says all such tests have been shut down. The debate now is whether that's enough without independent verification, and one user claims to have found more similar code.",
+        "glasovi": "Anthropic's Addy Osmani admits the code collected too much and promises stricter pre-release checks. @deliprao warns that data already collected could be used to identify users even without the module.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@addyosmani",
+            "url": "https://x.com/addyosmani/status/2137782466043654191"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@deliprao",
+            "url": "https://x.com/deliprao/status/2137786628961673304"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@kaepora",
+            "url": "https://x.com/kaepora/status/2137878527387238804"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@jwblackwell",
+            "url": "https://x.com/jwblackwell/status/2138043386007625740"
+          }
+        ]
+      },
+      {
+        "naslov": "Grok trained on Claude: a big debate on Hacker News",
+        "oCemuSePrica": "The New York Times story on how SpaceX used Claude to train Grok drew 463 points and 393 comments. It's a touchy subject because training on others' outputs has until now mostly been associated with Chinese labs.",
+        "glasovi": "The story comes from the New York Times, with sources among current and former SpaceX employees. We don't relay individual comments here, so see the discussion itself for both sides' views.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51121955"
+          }
+        ]
+      },
+      {
+        "naslov": "T3 Code faces removal from the App Store",
+        "oCemuSePrica": "T3 Code, a free app for managing multiple coding agents, could be pulled for mentioning the name Claude in its description. A fix has been submitted, but Apple took five of the seven-day window to get to a new review. The lesson for iOS developers: watch out for other companies' trademarks in your app name and description.",
+        "glasovi": "The story is being driven by Theo, the app's author, who warned that about 24 hours remained before removal. The source material includes no response from Apple, so for now this is only one side.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@theo",
+            "url": "https://x.com/theo/status/2138016006954193180"
+          }
+        ]
+      },
+      {
+        "naslov": "\"Nobody asked for this AI future\"",
+        "oCemuSePrica": "Nate Silver's piece with that headline drew more comments than points on Hacker News: 194 to 177. It fits into a broader year-end debate about what ordinary people actually get from AI.",
+        "glasovi": "Silver's piece sparked it, and the differing opinions are in the comments. On Bluesky, Simon Willison has a smaller gripe: ChatGPT and Claude write \"what surprised me most\", as if they had experienced something.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51123733"
+          },
+          {
+            "platforma": "bluesky",
+            "naziv": "Simon Willison",
+            "url": "https://bsky.app/profile/simonwillison.net/post/3n5vxeavfns2z"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "Preview iOS apps in Codex Cloud",
+        "kanal": "OpenAI",
+        "opis": "A short demo of how to build an iPhone app from a description and try it live in Codex Cloud, without Xcode.",
+        "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
+      },
+      {
+        "naslov": "AI News + Vibe Coding Games With Chat",
+        "kanal": "Matt Wolfe",
+        "opis": "An AI news roundup plus AI-assisted game building with the audience, with the code for both games on GitHub.",
+        "url": "https://www.youtube.com/watch?v=gUOe-SmydV8"
+      }
+    ]
+  },
+  "nedeljni": null
+}
