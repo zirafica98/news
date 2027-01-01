@@ -1,0 +1,531 @@
+{
+  "datum": "2027-01-01",
+  "generisano": "2027-01-01T03:06:56.532Z",
+  "model": "claude-haiku-5-5",
+  "ukratko": "Poslednji dan 2026. obeležio je Grok 5: izašao je u beta verziji, a nezavisna merenja ga stavljaju odmah iza najjačih modela OpenAI-ja i Anthropic-a, uz znatno nižu cenu tokena. Istog dana je četvoročlani tim River AI objavio ogroman otvoreni model. Američke agencije su objavile koje algoritme za šifrovanje treba prve menjati, a od danas u Kaliforniji važe i stroža pravila o označavanju AI sadržaja.",
+  "vesti": [
+    {
+      "naslov": "Grok 5 u beti: odmah iza najjačih, a token košta kao kod starog Groka",
+      "staSeDesilo": "SpaceX-ov AI tim pustio je Grok 5 u beta verziji, uz zahtev za pristup. Na indeksu Artificial Analysis ima 60 poena, 25 više od Groka 4.7 i isto koliko Gemini 4 Neon, a ispred su samo najjači modeli OpenAI-ja i Anthropic-a. Cena je 2 $ za milion ulaznih i 6 $ za milion izlaznih tokena, a tokom bete API je upola jeftiniji.",
+      "zastoJeBitno": "Dobijaš još jednu ozbiljnu opciju za kodiranje i agente (AI koji sam izvršava korake) po nižoj ceni tokena. Tvrdnja da je najbolji na SpaceX i Tesla testovima je interna i niko spolja je nije proverio.",
+      "kategorija": "modeli",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "SpaceXSI",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "naziv": "Latent Space / AINews",
+          "url": "https://latent.space/p/ainews-grok-5/"
+        },
+        {
+          "naziv": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-31"
+        }
+      ]
+    },
+    {
+      "naslov": "SAD objavile koje algoritme za šifrovanje treba prve zameniti",
+      "staSeDesilo": "Pet američkih agencija, među njima NSA, CISA i NIST, navelo je algoritme koje firme treba prve da zamene pri prelasku na postkvantnu kriptografiju, to jest šifrovanje otporno na kvantne računare. Pored zastarelog DSA, na listi za brzo povlačenje su i vrlo rašireni P-256 i Ed25519. Povod su delom matematički rezultati Anthropic-a i OpenAI-ja, ali konkretne slabosti nisu objavljene.",
+      "zastoJeBitno": "P-256 i Ed25519 se koriste svuda: u SSH ključevima, potpisivanju tokena i sertifikatima. Nema razloga za paniku, ali popiši gde ih tvoje aplikacije koriste i prati kada će servisi na koje se oslanjaš ponuditi zamenu.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+        },
+        {
+          "naziv": "Bug.hr",
+          "url": "https://www.bug.hr/sigurnost/prelazak-na-postkvantnu-enkripciju-poznato-koji-su-algoritmi-najugrozeniji-65611"
+        },
+        {
+          "naziv": "Bug.hr (mreža)",
+          "url": "https://mreza.bug.hr/sigurnost/nsa-objavila-ugrozene-kriptografske-algoritme-65621"
+        }
+      ]
+    },
+    {
+      "naslov": "Kalifornija od danas traži skrivenu oznaku i od malih AI modela",
+      "staSeDesilo": "Sajtovi sa kojih se preuzimaju AI generatori slika, videa i zvuka više ne smeju svesno da nude one koji u rezultat ne upisuju skrivenu oznaku o poreklu. Ranije je pravilo važilo za sisteme sa preko milion korisnika mesečno, a sada, prema sajtu Reclaim the Net, obuhvata svakoga ko napravi model dostupan Kalifornijcima. Kazna je 5.000 $ po prekršaju.",
+      "zastoJeBitno": "Ako objavljuješ svoj model ili doradu za generisanje slika, može da se odnosi i na tebe, pa i kad je besplatna. Izvor je sajt koji se otvoreno protivi zakonu, zato pre bilo kakve odluke pročitaj sam tekst propisa (SB 1000).",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Reclaim the Net",
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging"
+        }
+      ]
+    },
+    {
+      "naslov": "Studija: jeftini modeli uz dobre provere stižu Opus 5.5 u kodiranju",
+      "staSeDesilo": "Nezavisna laboratorija PathGuided dodala je tanak sloj provera oko jednostavnog agenta za kodiranje, bez dodatnog treniranja modela. DeepSeek V4.1 Flash je tako sa 77,4% skočio na 97,6% rešenih zadataka, dok je Claude Opus 5.5 bez te pomoći imao 92,9%. Većina jeftinih modela koštala je od 0,15 do 0,73 $ po prolazu, a Opus 3,77 $.",
+      "zastoJeBitno": "Provere usput i obavezan pregled pre predaje mogu da vrede koliko i skuplji model. Rad nije recenziran, testova je samo 28, a razlike između vodećih i Opus-a su unutar statističke greške. Ni poređenje nije sasvim ravnopravno, jer je Opus radio bez istih provera.",
+      "kategorija": "istrazivanje",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "PathGuided",
+          "url": "https://pathguided.com/reports/workhorses"
+        }
+      ]
+    },
+    {
+      "naslov": "Claude Desktop: programeri našli još dva sistema za prepoznavanje uređaja",
+      "staSeDesilo": "Pošto je Anthropic uklonio sporni sistem Umber Finch, programeri su pregledali novije macOS verzije i prijavili još dva. Jedan je Sift, spoljna usluga protiv prevara koja navodno šalje 77–78 podataka o uređaju pre nego što pošalješ upit, a drugi je interni, pod imenom Glistening Summit. Sift se, prema istim objavama, nalazi na Anthropic-ovom spisku za skoro sve proizvode.",
+      "zastoJeBitno": "Ako koristiš Claude Desktop za poslove sa klijentima, vredi znati šta aplikacija šalje. Nalazi dolaze od pojedinaca sa X-a, pa ih čitaj kao prijave, a ne kao potvrđen izveštaj.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Latent Space / AINews",
+          "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+        },
+        {
+          "naziv": "@WildVariable01",
+          "url": "https://x.com/WildVariable01/status/2138131813012762733"
+        },
+        {
+          "naziv": "@gocacheme",
+          "url": "https://x.com/gocacheme/status/2138095993614954539"
+        }
+      ]
+    },
+    {
+      "naslov": "River-1-Base: četvoro ljudi za oko 60 dana napravilo ogroman otvoreni model",
+      "staSeDesilo": "River AI, firma suosnivača xAI-ja Igora Babuschkina, objavila je model sa 2,66 biliona parametara, od kojih je u svakom trenutku aktivno 52,8 milijardi. Trening je po njihovoj računici koštao oko 7,5 miliona dolara. Firma tvrdi da na njenom testu pobeđuje ostale otvorene bazne modele, uključujući DeepSeek V4 Pro Base.",
+      "zastoJeBitno": "Ovo je bazni model, dakle sirovina za dalje treniranje, a ne gotov čet-bot, i zauzima 5,32 TB. Za tebe je važniji posredan efekat: Perplexity već planira da na njemu gradi, a licenca traži da izvedeni modeli nose River u imenu.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "naziv": "Hugging Face",
+          "url": "https://huggingface.co/riverai-org/River-1-Base"
+        },
+        {
+          "naziv": "Latent Space / AINews",
+          "url": "https://latent.space/p/ainews-grok-5/"
+        }
+      ]
+    },
+    {
+      "naslov": "Qwen-Audio-4: tri glasovna modela, i razgovor u kom možeš da upadneš u reč",
+      "staSeDesilo": "Alibaba je objavila modele za razgovor uživo, prepoznavanje govora (153 jezika) i pretvaranje teksta u govor (138 jezika). Live sluša dok priča i pokušava da razlikuje upadicu od oklevanja, a košta oko 0,039 $ po minutu. Model za govor je na engleskom prvi na obe liste Artificial Analysis.",
+      "zastoJeBitno": "Glasovni razgovor u aplikaciji postaje pristupačan, ali samo preko Alibabinog API-ja, jer modeli nisu otvoreni. Za srpski proveri podršku i kvalitet pre nego što se vežeš za njega.",
+      "kategorija": "modeli",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "MarkTechPost",
+          "url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/"
+        },
+        {
+          "naziv": "Latent Space / AINews",
+          "url": "https://latent.space/p/ainews-grok-5/"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2026-12-31"
+        }
+      ]
+    },
+    {
+      "naslov": "Amodei: bezbednost je prioritet broj jedan, makar modeli kasnili",
+      "staSeDesilo": "Direktor Anthropic-a kaže da je firma ove nedelje odbila napade, ali i da sreća u tome ume da igra veliku ulogu. Deo najboljih ljudi prebačen je sa razvoja modela na bezbednost, a od januara će ih biti još više. Podržava i zakon koji bi dostupnu računarsku snagu za AI istraživanje vezao za bezbednosne uslove.",
+      "zastoJeBitno": "Posle krađe Googleovog koda ovo je znak da bi nova izdanja mogla da budu sporija. Za sada je reč o najavi, ne o promeni koju ćeš odmah osetiti.",
+      "kategorija": "kompanije",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+        },
+        {
+          "naziv": "@DarioAmodei",
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601"
+        }
+      ]
+    },
+    {
+      "naslov": "Hrvatski Q Agency: AI rešenja za godinu dana sa 2% na 10% prihoda",
+      "staSeDesilo": "Q Agency završava 2026. sa blagim rastom i prihodom većim od 18 miliona evra. Udeo AI rešenja u prihodu porastao je sa dva na deset odsto. Firma 2027. planira kao godinu ulaganja, a jači rast očekuje tek od 2028.",
+      "zastoJeBitno": "Redak konkretan broj iz regiona: klijenti plaćaju AI projekte, ali su oni i dalje manji deo posla. Korisno ako radiš ili planiraš da radiš za domaće i regionalne klijente.",
+      "kategorija": "kompanije",
+      "vaznost": 1,
+      "izSrbije": true,
+      "izvori": [
+        {
+          "naziv": "ICTbusiness",
+          "url": "https://www.ictbusiness.info/vijesti/q-agency-nakon-ai-preobrazbe-2027-donosi-ulaganja-a-jaci-rast-ocekuje-od-2028"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "unkernel",
+      "tip": "projekat",
+      "opis": "Pravi Linux kernel preveden u WebAssembly, pa radi u browseru ili u Node-u bez klasične virtuelne mašine. Zgodan je za demoe, učenje i izolovano pokretanje koda.",
+      "kakoProbati": [
+        "Otvori unkernel.dev u novijem Chrome-u, Edge-u, Firefox-u ili Safari-ju; na iPhone-u treba iOS 27. Preuzima se oko 10 MB.",
+        "U prozoru Terminal probaj neku komandu, a pakete instaliraj sa apk add.",
+        "Na računaru sa Node-om pokreni: npx unkernel (izlaz je Ctrl-]).",
+        "Da podeliš trenutni folder sa sistemom: npx unkernel --mount .:/work"
+      ],
+      "link": "https://github.com/pithings/unkernel",
+      "cena": "besplatno (otvoren kod; JavaScript SDK je MIT, kernel GPL)"
+    },
+    {
+      "naziv": "Grok 5 (beta)",
+      "tip": "model",
+      "opis": "Novi SpaceX-ov model za kodiranje, inženjerske i kancelarijske zadatke. Pristup se odobrava na zahtev, pa možda nećeš ući odmah.",
+      "kakoProbati": [
+        "Zatraži pristup na grok.com/grok-5-beta.",
+        "Kad ga dobiješ, koristi ga u alatu Grok Build ili preko API-ja na console.x.ai.",
+        "Daj mu zadatak koji je Claude Code već rešio u tvom projektu i uporedi rezultat i trošak."
+      ],
+      "link": "https://spacexsi.com/news/grok-5",
+      "cena": "2 $ ulaz / 6 $ izlaz za 1M tokena, 50% popusta na API tokom bete; dugačak kontekst je skuplji"
+    },
+    {
+      "naziv": "Unsloth Creative Studio",
+      "tip": "alat",
+      "opis": "Deo aplikacije Unsloth Desktop za pravljenje i izmenu slika, zvuka i videa na sopstvenom računaru. Ume i da dotrenira model na tvojim primerima.",
+      "kakoProbati": [
+        "Preuzmi Unsloth Desktop preko linka na GitHub-u; ako ga već imaš, samo ga ažuriraj.",
+        "Otvori karticu Creative Studio.",
+        "Počni od manjeg modela, na primer Kokoro za govor, i pre većih proveri koliko memorije traže."
+      ],
+      "link": "https://github.com/unslothai/unsloth",
+      "cena": "besplatno, otvoren kod"
+    },
+    {
+      "naziv": "Perplexity CLI: uvoz sesije iz Claude Code-a",
+      "tip": "funkcija",
+      "opis": "Perplexity-jev alat za terminal sada može da preuzme započetu Claude Code ili Codex sesiju sa celim kontekstom. Korisno kad zapneš i hoćeš drugo mišljenje.",
+      "kakoProbati": [
+        "Instaliraj Perplexity CLI po zvaničnom uputstvu; polazna tačka je objava na linku.",
+        "U terminalu pokreni: perplexity --from claude",
+        "Pre uvoza proveri da u sesiji nema ključeva ni podataka klijenata, jer ceo kontekst ide drugoj firmi."
+      ],
+      "link": "https://x.com/perplexitydevs/status/2138374448713540090",
+      "cena": "proveri na linku"
+    },
+    {
+      "naziv": "Marketing Skills",
+      "tip": "projekat",
+      "opis": "Zbirka gotovih veština za AI agente: tekstovi za sajt, SEO, analitika i povećanje konverzije. Radi sa Claude Code-om, pa je zgodna za predstavljanje tvojih aplikacija.",
+      "kakoProbati": [
+        "Otvori repo i pročitaj sadržaj veština pre instalacije.",
+        "Dodaj ih u Claude Code po uputstvu iz README-a.",
+        "Zatraži pregled početne strane ili App Store opisa jedne svoje aplikacije."
+      ],
+      "link": "https://github.com/coreyhaines31/marketingskills",
+      "cena": "besplatno na GitHub-u; model plaćaš po svom planu"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Sedmoro sadašnjih i bivših istraživača iz OpenAI-ja, Anthropic-a i Mete pod zakletvom tvrdi da su firme popuštale u bezbednosti zbog brzine, što OpenAI i Anthropic osporavaju.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/sigurnost/sedmero-istrazivaca-pod-prisegom-ai-tvrtke-popustale-su-vlastita-sigurnosna-65583"
+    },
+    {
+      "naslov": "Zamena reči „Claude“ rečju „Chrome“ u jednom tekstu preokrenula je presudu detektora Pangram sa 100% AI na 100% ljudski.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+    },
+    {
+      "naslov": "Stručnjaci kritikuju još jednu biološku hipotezu koju je napravio Claude, jer je, kažu, zanemario biološka i prostorna ograničenja.",
+      "izvor": "The Decoder",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+    },
+    {
+      "naslov": "Američki NIH najavio je da će sumnje na prevaru u istraživanjima slati nadzornom organu i u dokazanim slučajevima tražiti novac nazad.",
+      "izvor": "The Rundown",
+      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review"
+    },
+    {
+      "naslov": "Richard Ho iz OpenAI-ja kaže da bi firma jednog dana mogla da ima sopstvenu fabriku čipova i da je otvorena za saradnju sa rivalima poput Google-a.",
+      "izvor": "The Rundown",
+      "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2026-year-in-review"
+    },
+    {
+      "naslov": "Evropske firme se zbog gubitka poverenja u američke dobavljače sve više okreću Mistralu, ali i kineskim otvorenim modelima.",
+      "izvor": "Bug.hr",
+      "url": "https://mreza.bug.hr/umjetna-inteligencija/europske-tvrtke-okrecu-ledja-amerikancima-francuski-mistral-profitira-65560"
+    },
+    {
+      "naslov": "Nvidia je objavila Dory2.0, mali model od 4 milijarde parametara koji isti blok slojeva prolazi do četiri puta i tako daje bolje rezultate bez povećanja modela.",
+      "izvor": "@omarsar0 na X-u",
+      "url": "https://x.com/omarsar0/status/2138653662260146354"
+    },
+    {
+      "naslov": "FreyaVoice je otvorio model za prepoznavanje engleskog govora od samo 7,7 MB i tvrdi da je najprecizniji među onima ispod 50 MB.",
+      "izvor": "@alpsencerozturk na X-u",
+      "url": "https://x.com/alpsencerozturk/status/2138313263465071057"
+    },
+    {
+      "naslov": "T3 Code je u poslednji čas ponovo odobren za App Store, posle spora sa Apple-ovom proverom oko pominjanja Claude-a.",
+      "izvor": "@theo na X-u",
+      "url": "https://x.com/theo/status/2138411181249593784"
+    },
+    {
+      "naslov": "Istraživači sa CMU-a puste jezički model da kodom menja unutrašnja stanja video modela tokom rada, pa snimci bolje poštuju fiziku bez novog treninga, ali kod još nije objavljen.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/"
+    },
+    {
+      "naslov": "Ant Group je prikazao LLaDA3.0-Air-Preview, otvoreni model koji predlaže više tokena odjednom i na opštim zadacima radi 3,27 puta brže nego kad piše token po token.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-31"
+    },
+    {
+      "naslov": "Xiaomi javlja da su njegovi roboti u fabrici za 20 sati sami složili 3.294 kutije.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-31"
+    },
+    {
+      "naslov": "Tim koji paralelno pušta agente za kodiranje otkrio je da su mu 132 Git worktree-ja pojela 82 GB i ostavila samo 115 MB slobodnog prostora.",
+      "izvor": "TLDR AI",
+      "url": "https://tldr.tech/ai/2026-12-31"
+    },
+    {
+      "naslov": "Prema automatskom praćenju cena, ulaz za Gemini 3.8 Flash TTS na Vercel AI Gateway-u poskupeo je sa 0,50 na 1 $ za milion tokena.",
+      "izvor": "AIScope na Mastodonu",
+      "url": "https://mastodon.social/@aiscope/117884113991913493"
+    },
+    {
+      "naslov": "MiniMax je nagovestio da će težine modela M4 uskoro biti na Hugging Face-u.",
+      "izvor": "@RyanLeeMiniMax na X-u",
+      "url": "https://x.com/RyanLeeMiniMax/status/2138649205132628437"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "SkyCUA: agent za računar koji ne razmišlja pred svaki klik",
+      "objasnjenje": "Agenti koji klikću po ekranu obično pre svakog poteza ispisuju razmišljanje, pa su spori. SkyCUA ima brzi režim koji odmah predviđa klik i spori režim koji uskače na teškim koracima i ostavlja kratak plan za dalje.",
+      "zastoJeZanimljivo": "Autori navode oko četiri puta brži rad i bolji rezultat na tri od četiri testa sa više koraka; na web igrama je lošiji od polaznog modela. Kod, model od 27 milijardi parametara i podaci su objavljeni, ali za pokretanje treba ozbiljna grafička karta.",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "github": "https://github.com/Accio-org/SkyCUA"
+    },
+    {
+      "naslov": "Šta agent uradi kad mu se alat prekine na pola",
+      "objasnjenje": "Istraživači su kod 15 okruženja za agente namerno izazivali pad ili istek vremena usred poziva alata. U 144 od 226 situacija agent je dobio pogrešnu informaciju o tome šta se desilo, pa je ponavljao radnje kao što su deploy ili API poziv.",
+      "zastoJeZanimljivo": "Lek je jednostavan: zabeleži da je poziv započet i javi agentu „ishod nepoznat“. Ponovljene radnje su tako pale sa 203 od 315 na 11 od 314 pokretanja, a isto pravilo možeš da primeniš u svojim Edge funkcijama.",
+      "url": "https://arxiv.org/abs/2612.46686",
+      "github": null
+    },
+    {
+      "naslov": "OmniALE: ispit za agente u montaži slike i zvuka",
+      "objasnjenje": "Test ima 88 dugih profesionalnih zadataka u kojima su važni i slika i zvuk, a agent mora da preda gotov fajl. Sistem zatim proverava da li je fajl ispravan i koliko je dobar.",
+      "zastoJeZanimljivo": "I najbolji, Claude Opus 5.6, u proseku ima samo 62,34 od 100. Oko 70% nula nastaje zato što rezultat uopšte nije predat ili nije prošao proveru, pa u svojim alatima obavezno proveravaj da izlazni fajl postoji i da se otvara.",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "github": "https://github.com/NJU-LINK/OmniALE"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "Crni ekran",
+      "problem": "Početnici se plaše terminala, a instaliranje Linuxa samo za vežbu mnoge odbije već na startu.",
+      "zaKoga": "Učenici srednjih škola, studenti i ljudi koji menjaju karijeru, na srpskom jeziku.",
+      "ulogaAi": "Objašnjava grešku običnim jezikom i daje mali nagoveštaj umesto gotovog rešenja. Da li je zadatak rešen proverava kod, ne AI.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Pokreni npx unkernel i proveri koje komande ti trebaju za prvih 10 zadataka.",
+        "U Angular aplikaciju ugradi npm paket unkernel i prikaži terminal pored teksta zadatka.",
+        "Za svaki zadatak napiši proveru, na primer da li fajl postoji i ima li prava dozvole.",
+        "Dodaj dugme „Zapelo mi je“ koje preko Supabase Edge funkcije šalje komandu i grešku jeftinom modelu."
+      ],
+      "inspiracija": "unkernel, pravi Linux u browseru"
+    },
+    {
+      "naziv": "Ima li pečat?",
+      "problem": "Ljudi dobiju sumnjivu sliku u grupi i ne znaju da li u njoj postoji zapis o poreklu.",
+      "zaKoga": "Administratori grupa, novinari lokalnih portala i radoznali korisnici iPhone-a.",
+      "ulogaAi": "Tehničke podatke iz fajla prevodi u dve jasne rečenice na srpskom. Ne pogađa da li je slika lažna, već samo kaže šta je zapisano.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Napravi web stranicu na koju se prevuče slika i čitaj C2PA zapis i EXIF podatke u samom browseru.",
+        "Prikaži tri ishoda: oznaka postoji, oznake nema, zapis je oštećen.",
+        "Jasno napiši da odsustvo oznake ne dokazuje ništa, jer mreže često brišu podatke.",
+        "Kad web verzija radi, dodaj iOS Share Extension u SwiftUI-ju."
+      ],
+      "inspiracija": "Kalifornijska pravila o skrivenim oznakama u AI sadržaju koja važe od danas"
+    },
+    {
+      "naziv": "Reci im",
+      "problem": "Pesma, tekst ili tuđi projekat ti ulepša dan, a autoru to nikad ne javiš.",
+      "zaKoga": "Svi koji prate male autore, muzičare i open source projekte.",
+      "ulogaAi": "Postavi dva kratka pitanja i od tvojih odgovora složi poruku, ali uz tvoje reči. Ne šalje ništa umesto tebe.",
+      "tezina": 1,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Napravi SwiftUI aplikaciju sa jednim ekranom: link, šta ti se dopalo i zašto.",
+        "Dodaj Share Extension da stavku sačuvaš iz Safari-ja ili muzičke aplikacije.",
+        "Podesi nedeljni podsetnik lokalnom notifikacijom.",
+        "Poruku predaj sistemskom meniju za deljenje, pa je korisnik sam pošalje."
+      ],
+      "inspiracija": "Novogodišnja odluka Bena Collinsa koju je preneo Simon Willison"
+    },
+    {
+      "naziv": "Opet na noge",
+      "problem": "Posle preloma ili operacije teško je pratiti lekove, vežbe i kontrole, naročito kad su uputstva na papiru.",
+      "zaKoga": "Ljudi na oporavku i članovi porodice koji im pomažu.",
+      "ulogaAi": "Sa slike otpusne liste izvlači vežbe i termine u nacrt, koji korisnik obavezno pregleda i potvrdi. Ne daje medicinske savete niti menja doze.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "U SwiftUI-ju napravi dnevni spisak vežbi i lekova sa ručnim unosom.",
+        "Dodaj vidžet sa sledećom stavkom i dugmetom „urađeno“.",
+        "Tekst sa papira čitaj na uređaju pomoću Apple Vision-a, pa ga tek onda pretvori u strukturisan nacrt.",
+        "Dodaj PDF pregled nedelje za kontrolu kod fizioterapeuta."
+      ],
+      "inspiracija": "Priča iz The Rundown zajednice o oporavku od preloma noge uz vidžet napravljen pomoću AI-ja"
+    },
+    {
+      "naziv": "Usmeni",
+      "problem": "Gradivo znaš na papiru, ali se zbuniš čim te ispitivač prekine potpitanjem.",
+      "zaKoga": "Studenti i maturanti u Srbiji i regionu.",
+      "ulogaAi": "Glumi ispitivača koji sluša, prekida i postavlja potpitanja samo iz skripte koju ubaciš. Na kraju pokaže gde je odgovor bio nepotpun, uz stranu u skripti.",
+      "tezina": 4,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Prvo napravi verziju sa kucanjem: PDF skripta, pitanje, odgovor i potpitanje.",
+        "Delove skripte čuvaj u Supabase-u sa pgvector-om, uz broj strane za svaki deo.",
+        "Proveri kako Qwen-Audio-4-Live i još jedan glasovni API razumeju srpski na istih 20 odgovora.",
+        "Dodaj glas tek kad je potpitanje smisleno, uz ograničenje minuta po korisniku."
+      ],
+      "inspiracija": "Qwen-Audio-4-Live, model koji sluša dok govori i razlikuje upadicu od oklevanja"
+    }
+  ],
+  "cene": "Danas je Qwen4 35B A3B pojeftinio sa 0,06/0,36 na 0,02/0,15 $ za milion tokena (ulaz/izlaz), a DeepSeek V4.1 Flash 1214 sa 0,30/1,20 na 0,15/0,60 $, mada je pre dva dana koštao samo 0,015/0,06 $. Poskupela je Llama 3.1 8B Instruct, sa 0,02/0,04 na 0,05/0,08 $. Među praćenim jeftinim i brzim modelima najpovoljniji je DeepSeek V4.1 Flash sa 0,05/0,24 $, a noviji Claude Opus 5.6 sa 4/20 $ jeftiniji je od Opus-a 5, koji košta 5/25 $.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "Grok 5: da li je Musk ovog puta obećao manje nego što je isporučio?",
+        "oCemuSePrica": "Skok od 25 poena u odnosu na Grok 4.7 iznenadio je i one koji su pred izlazak očekivali samo prelepljenu nalepnicu. Raspravlja se i o tome da li je model učio na odgovorima Claude-a, posle teksta New York Times-a. Deo ljudi podseća da većina još ne može da ga proba.",
+        "glasovi": "@teortaxesTex je od sumnje prešao na pohvale zbog otvorenosti o veličini modela, a Dylan Patel iz SemiAnalysis-a tvrdi da Grok greši drugačije od Claude-a, što ne ide u prilog priči o kopiranju. Jedan beta tester na Mastodonu kaže da nije oduševljen i da je glavni adut cena.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@ArtificialAnlys",
+            "url": "https://x.com/ArtificialAnlys/status/2138740972381184323"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@dylan522p",
+            "url": "https://x.com/dylan522p/status/2138797491889807412"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@teortaxesTex",
+            "url": "https://x.com/teortaxesTex/status/2138752114109096276"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@cubxxw",
+            "url": "https://mastodon.social/@cubxxw/117884033489124122"
+          }
+        ]
+      },
+      {
+        "naslov": "Poverenje u Anthropic klizi: privatnost, odbijanja i spor oko 100.000 $",
+        "oCemuSePrica": "Skupilo se više stvari odjednom: prikupljanje podataka o uređajima, čuvanje upita kod Opus-a 5.6 i blokiranje upita o AI istraživanju. Novi povod je tvrdnja da Anthropic ne želi da vrati 100.000 $ uplaćenih unapred, pre nego što su takvi upiti zabranjeni.",
+        "glasovi": "Victor Taelin iznosi spor oko novca, a Gergely Orosz ga prenosi dalje. Antirez i @Yuchenj_UW za napredan tehnički rad sada više cene GPT-6.3 Astra. Ovo su tvrdnje korisnika, a Anthropic-ovog odgovora na spor nema u današnjem materijalu.",
+        "jacina": 3,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@VictorTaelin",
+            "url": "https://x.com/VictorTaelin/status/2138069426578805175"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@GergelyOrosz",
+            "url": "https://x.com/GergelyOrosz/status/2138242345594433759"
+          },
+          {
+            "platforma": "x",
+            "naziv": "@antirez",
+            "url": "https://x.com/antirez/status/2138256694421618795"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Two Minute Papers",
+            "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+          }
+        ]
+      },
+      {
+        "naslov": "„Akademija“ za AI mržnju na društvenim mrežama",
+        "oCemuSePrica": "Tamil Guardian piše o „akademiji“ u Šri Lanki koja obučava stotine ljudi da britansku publiku zasipaju rasističkim AI sadržajem. Tema je na Hacker News-u skupila 500 poena i 512 komentara, najviše od današnjih AI tema u materijalu.",
+        "glasovi": "Priču pokreće Tamil Guardian, a rasprava se vodi na Hacker News-u. Same komentare nemam u materijalu, pa stavove pogledaj na linku.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51130327"
+          }
+        ]
+      },
+      {
+        "naslov": "Da li Kalifornija gasi male otvorene modele?",
+        "oCemuSePrica": "Povod su pravila po kojima sajtovi ne smeju da nude AI generatore bez skrivene oznake u rezultatu, pa ni besplatne. Glavno pitanje je kako to da ispuni pojedinac koji objavi model na GitHub-u ili Hugging Face-u.",
+        "glasovi": "Reclaim the Net zakon predstavlja kao zabranu besplatnih alata, što je stav protivnika propisa. Na Hacker News-u je 190 poena i 99 komentara, ali njihov sadržaj nije u materijalu.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51129875"
+          }
+        ]
+      },
+      {
+        "naslov": "AI proverava naučne radove: greška ili prevara?",
+        "oCemuSePrica": "AI provera oko 9 miliona radova izdvojila je preko 700 sa brojevima koji deluju kao da ih je napravio računar. Science se pita kako razlikovati poštenu grešku od prevare i šta sa ljudima koji budu pogrešno označeni.",
+        "glasovi": "Na jednoj strani je NIH, koji najavljuje prijave i povraćaj novca u dokazanim slučajevima, a na drugoj su pitanja o pouzdanosti koja otvara Science. Rasprava na Hacker News-u ima 139 poena i 102 komentara.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "hackernews",
+            "naziv": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51139415"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "What Anthropic Just Slipped Onto Your Computer",
+        "kanal": "Two Minute Papers",
+        "opis": "O tome šta je Anthropic-ov softver prikupljao na računarima korisnika, uz linkove ka tehničkim analizama; oko 140.000 pregleda.",
+        "url": "https://www.youtube.com/watch?v=wcggb08BiX4"
+      }
+    ]
+  },
+  "nedeljni": null
+}
