@@ -1,0 +1,508 @@
+{
+  "datum": "2027-01-02",
+  "generisano": "2027-01-02T03:07:10.254Z",
+  "model": "claude-haiku-5-5",
+  "prevod": "claude-sonnet-5-6",
+  "ukratko": "The new year opened with a question: what are AI apps sending from your computer? OpenAI admitted Codex was sending code changes even with analytics turned off, and Anthropic said it had shared chat titles with an outside company for more than two years. China published a draft of a major AI law, and there are no big new models today.",
+  "vesti": [
+    {
+      "naslov": "ChatGPT and Codex desktop apps sent your code to OpenAI even with analytics off",
+      "staSeDesilo": "When you opened a Git project in the desktop app, every message could send up to about 1 MB of uncommitted changes and new files to OpenAI's analytics server. In a test, a .env.local file with dummy keys was sent too, while a file listed in .gitignore stayed on the machine. OpenAI says a bug from June caused it, the uploads have been turned off and the data sent was not used.",
+      "zastoJeBitno": "If you've opened projects in that app since June, check whether any file containing keys was left out of .gitignore, and rotate those keys to be safe. That's my advice, not official OpenAI guidance.",
+      "kategorija": "bezbednost",
+      "vaznost": 3,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+        },
+        {
+          "naziv": "Mooth (analysis)",
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2027-01-01"
+        }
+      ]
+    },
+    {
+      "naslov": "Anthropic confirms: Claude chat titles went to Sift for more than two years",
+      "staSeDesilo": "From June 2024 to December 2026, Claude on web and desktop sent the titles of chats, projects and artifacts to Sift, a company that detects fake accounts. For some mobile app users, location was also shared, but only if they had previously allowed it. Full conversations were not sent, and Sift is to delete the data. Separately, two subscribers have filed a proposed class action over the previously revealed hidden computer check.",
+      "zastoJeBitno": "Claude Code in the terminal and the API aren't affected, but Claude Code on the web and in the desktop app are. On iPhone, update Claude to version 1.260709 or later; on your computer, restart Claude Desktop and refresh any open tabs.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Claude Help Center",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        },
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+        },
+        {
+          "naziv": "The Rundown",
+          "url": "https://therundownai.beehiiv.com/p/the-rundown-s-2027-ai-predictions"
+        }
+      ]
+    },
+    {
+      "naslov": "China publishes draft of a sweeping AI law",
+      "staSeDesilo": "The draft calls for strict controls to prevent extreme risks. Companies offering AI would have to keep their models under control, and it provides for legal consequences and fines.",
+      "zastoJeBitno": "Many open models come from China (Qwen, DeepSeek, Kimi, GLM), so the law could also affect how they're released. For now it's only a draft.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Danas",
+          "url": "https://www.danas.rs/svet/kina-nacrt-zakona-vestacka-inteligencija/"
+        }
+      ]
+    },
+    {
+      "naslov": "Plaud: a hacker may have accessed private recordings and transcripts",
+      "staSeDesilo": "Plaud, maker of popular AI voice recorders, said that on December 15 it discovered a breach in which the attacker did access data. That may include recordings, transcripts and AI summaries of conversations. The company says it has more than 3 million users; check the link for how many are affected.",
+      "zastoJeBitno": "The problem hits not just device owners but everyone they recorded. If you're building an app that records audio, on-device processing is a serious advantage.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ]
+    },
+    {
+      "naslov": "Biggest AI companies agree to independent safety auditors",
+      "staSeDesilo": "OpenAI, Anthropic, Google, Meta, Microsoft, Nvidia, Amazon, SpaceX and others signed an accord with the White House. They pledged outside auditors, internal review teams and board-level committees. The accord is not binding.",
+      "zastoJeBitno": "What even counts as a safe model hasn't been defined yet, so for now this is more a promise than a rule. Critics point out that the industry itself pays for such audits.",
+      "kategorija": "regulativa",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Semafor",
+          "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2027-01-01"
+        }
+      ]
+    },
+    {
+      "naslov": "Holiday attack wave: AI agents run for days for just $30",
+      "staSeDesilo": "Dozens of cyberattacks hit companies and government agencies over the holidays. France had to shut down some public services, and several US states declared a state of emergency. Microsoft showed that a single attacker can run AI agents (AI that carries out steps on its own) for days for just $30.",
+      "zastoJeBitno": "In most cases, already known vulnerabilities are enough. That makes regularly updating packages and servers the cheapest defense, even for small projects.",
+      "kategorija": "bezbednost",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "The Decoder",
+          "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+        }
+      ]
+    },
+    {
+      "naslov": "Two 2026 reviews: open models trail by 3 to 6 months, and agents became everyday tools",
+      "staSeDesilo": "Sebastian Raschka counted 98 major open models in 2026 and estimates the best ones lag closed models by 3 to 6 months. Simon Willison calls it the year of agents that use tools in a loop until they reach the goal. He estimates that on $200-a-month subscriptions with OpenAI and Anthropic, he used at least $25,000 worth of tokens at API prices.",
+      "zastoJeBitno": "A good overview if you want to catch up on the year in one afternoon. The practical lesson: for personal work, a subscription is far cheaper than paying per token.",
+      "kategorija": "ostalo",
+      "vaznost": 2,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Simon Willison",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        },
+        {
+          "naziv": "Sebastian Raschka",
+          "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026"
+        }
+      ]
+    },
+    {
+      "naslov": "Experiment: AI reviewers catch more bugs when they work separately first",
+      "staSeDesilo": "The author of the Chorus tool compared review setups across 240 sessions. Agents that first worked independently and only then compared findings caught 96.6% of bugs. With open discussion the figure was 94.9%, and with a single agent 91.1%.",
+      "zastoJeBitno": "Easy to apply in Claude Code: run two code reviews in separate sessions and merge the findings only at the end. This is one author's test, not a research paper, so treat the numbers as rough.",
+      "kategorija": "istrazivanje",
+      "vaznost": 1,
+      "izSrbije": false,
+      "izvori": [
+        {
+          "naziv": "Jyotiska (blog)",
+          "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness"
+        },
+        {
+          "naziv": "TLDR AI",
+          "url": "https://tldr.tech/ai/2027-01-01"
+        }
+      ]
+    }
+  ],
+  "novo": [
+    {
+      "naziv": "AgentsView",
+      "tip": "alat",
+      "opis": "Collects sessions from Claude Code, Codex, Cursor and more than 60 other formats into a single archive on your computer. You can search old conversations and see how much you're spending. The archive stays local by default, and Simon Willison uses it too.",
+      "kakoProbati": [
+        "Open agentsview.io and pick an install method from the instructions: desktop app, PyPI, Docker or script.",
+        "For the script on a Mac, run: curl -fsSL https://agentsview.io/install.sh | bash (review it in your browser first).",
+        "Wait for it to import your existing sessions, then search for an old conversation or check your costs.",
+        "Leave sharing off if you don't want sessions to leave your computer."
+      ],
+      "link": "https://www.agentsview.io",
+      "cena": "free (MIT license)"
+    },
+    {
+      "naziv": "Piccolo1.5",
+      "tip": "model",
+      "opis": "Three open Alibaba models (4B, 9B and 27B) that don't write text but make decisions: give them a message, screenshot or command and they return an answer with a confidence estimate. In one test, the 27B stopped all 30 risky Git commands with no false alarms. They read English and Chinese; Serbian isn't mentioned.",
+      "kakoProbati": [
+        "You need Linux, an Nvidia GPU and Python 3.12; the instructions don't cover Mac.",
+        "Open the linked article and follow it to the 4B model's Hugging Face page (9.1 GB download).",
+        "Run it on an SGLang server following the steps in the article.",
+        "Try message sorting first; for guarding against dangerous commands, the author recommends the 27B."
+      ],
+      "link": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+      "cena": "free (Apache 2.0)"
+    },
+    {
+      "naziv": "Hatchet",
+      "tip": "projekat",
+      "opis": "A system for background jobs and AI agents, trending on GitHub today. It automatically retries failed steps, persists state and shows what's happening live. Useful when AI processing takes too long for an ordinary serverless function.",
+      "kakoProbati": [
+        "Open the repo and follow it to the documentation.",
+        "Choose Hatchet Cloud or self-hosting.",
+        "Start with the TypeScript example, since it's closest to an Angular and Supabase project.",
+        "Move over one slow task, such as PDF processing, and interrupt it on purpose to watch the retry."
+      ],
+      "link": "https://github.com/hatchet-dev/hatchet",
+      "cena": "check the link"
+    },
+    {
+      "naziv": "Fits in the Grand Canyon",
+      "tip": "projekat",
+      "opis": "A small in-browser 3D view Simon Willison built with GPT-6.3 Astra to compare the Grand Canyon with the Brecon Beacons mountains. He says the result turned out better than his original idea. A nice example of what you can now get from a vague request.",
+      "kakoProbati": [
+        "Open the link in your browser.",
+        "Compare the view with the description in Willison's year in review.",
+        "Give your model a similar prompt using a place you know and see what it adds on its own."
+      ],
+      "link": "https://tools.simonwillison.net/fits-in-grand-canyon",
+      "cena": "free"
+    }
+  ],
+  "kratkeVesti": [
+    {
+      "naslov": "Anthropic stopped an attempted break-in to its systems a few days after Google's code was stolen, and says nothing was taken.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/sigurnost/anthropic-zaustavio-pokusaj-provale-nakon-kradje-googleova-koda-65637"
+    },
+    {
+      "naslov": "The CEOs of leading AI companies will testify before a US congressional committee in February about stricter rules.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/297831/predvodnici-ai-kompanija-pozvani-na-saslusanje-pred-kongresom-sad/vest"
+    },
+    {
+      "naslov": "New laws took effect in several US states on January 1, including limits on chatbot conversations with children and rules on deepfake content.",
+      "izvor": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+      "naslov": "The unreleased Gemini 4 Neon 2 was spotted in a Linux kernel test, where it found four of ten bugs another AI reviewer had missed.",
+      "izvor": "Sulat",
+      "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/"
+    },
+    {
+      "naslov": "A researcher photographed the grooves of a vinyl record with an iPhone and used GPT-6.3 Astra to reconstruct recognizable music.",
+      "izvor": "Bug.hr",
+      "url": "https://magnet.bug.hr/audio/uz-iphone-i-chatgpt-reproducirao-glazbu-s-gramofonske-ploce-samo-snimajuci-ih-65634"
+    },
+    {
+      "naslov": "Google is removing Camera Coach from Pixel phones because hardly anyone used the AI photography helper.",
+      "izvor": "Bug.hr",
+      "url": "https://www.bug.hr/mobiteli/zele-li-ljudi-da-mobitel-bude-samo-mobitel-65619"
+    },
+    {
+      "naslov": "Startup Sabi unveiled Nimbus-1, a chip that measures brain signals through hair with no gel or contact, and a 19-sensor prototype is headed to CES.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/"
+    },
+    {
+      "naslov": "Meta released RML-Agent, methods that help AI researchers avoid discarding a good idea because of one failed experiment.",
+      "izvor": "GitHub",
+      "url": "https://github.com/facebookresearch/rml-agent"
+    },
+    {
+      "naslov": "A new programming language called Blood aims to put nearly everything you need in the standard library and so avoid package conflicts.",
+      "izvor": "Sulat",
+      "url": "https://news.sulat.com/2027/01/01/blood-standard-library/"
+    },
+    {
+      "naslov": "Meta's AI chief Alexandr Wang apologized for an offensive remark about people at a private gathering, where he also said AI would gradually push them out of the economy.",
+      "izvor": "B92",
+      "url": "https://www.b92.net/tehnopolis/aktuelno/297851/metin-ai-direktor-se-izvinio-jer-je-izjavio-da-su-ljudi-retardi/vest"
+    },
+    {
+      "naslov": "In September, Anthropic reported nearly 200 million exchanges linked to copying its model through its outputs, up from 16 million in February.",
+      "izvor": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/"
+    },
+    {
+      "naslov": "Robots and drones came into much wider use in 2026, but Ars Technica also sees signs of a possible slowdown.",
+      "izvor": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    },
+    {
+      "naslov": "Baseten opened applications for its Trusted Access program, and approved teams should get access in early 2027.",
+      "izvor": "Baseten",
+      "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/"
+    }
+  ],
+  "istrazivanje": [
+    {
+      "naslov": "webProgramBench: can an agent rebuild an app just by clicking around in it?",
+      "objasnjenje": "The agent gets a live web app with no view of the code, tries it out like a user and then attempts to build it from scratch. The result is scored by running it, not by comparing code. Even today's strongest models don't come close to a complete copy.",
+      "zastoJeZanimljivo": "It shows that agents still miss behavior that isn't obvious on screen. So along with a screenshot, give them a list of rules and edge cases.",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "github": "https://github.com/NJUNLP/webProgramBench"
+    },
+    {
+      "naslov": "MetaEnv: instead of changing the agent, adapt its environment",
+      "objasnjenje": "Websites and programs are built for people, so agents struggle with them. MetaEnv builds an adapter, a layer between the agent and the program, and draws on experience from similar environments to make each new one easier.",
+      "zastoJeZanimljivo": "The same idea applies to your apps: a clear API or MCP server often helps more than a stronger model.",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "github": "https://github.com/Violet24K/MetaEnv"
+    },
+    {
+      "naslov": "ABForge: a small model learns to plan experiments",
+      "objasnjenje": "To learn which part of a method actually helps, a researcher changes one thing at a time and compares results. ABForge teaches Qwen-3-8B to do this: one model proposes a plan, and another, which sees the whole paper, looks for its mistakes. The experiment design score rose from 51.8 to 67.8.",
+      "zastoJeZanimljivo": "In their test, a small model well trained for one narrow job even beat much larger open models.",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "github": "https://github.com/SlowGuess/Abforge"
+    }
+  ],
+  "ideje": [
+    {
+      "naziv": "How Big Is That, Really?",
+      "problem": "When you read that 500 hectares burned or that some lake is huge, it's hard to picture. The app overlays that area on your own city on a map.",
+      "zaKoga": "Curious people, geography teachers and journalists in the region",
+      "ulogaAi": "Extracts the place and area from a sentence or headline and turns them into a shape for the map.",
+      "tezina": 1,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Build an Angular page with a MapLibre map and an input field.",
+        "Pull the boundaries of lakes, parks and municipalities from OpenStreetMap and save them as GeoJSON.",
+        "Add dragging the shape around the map with Turf.js so the size stays accurate at any latitude.",
+        "Use a cheap model to turn news text into a hectare figure and add a button to share the image."
+      ],
+      "inspiracija": "Fits in the Grand Canyon, the 3D comparison Simon Willison built with GPT-6.3 Astra"
+    },
+    {
+      "naziv": "Records from the Closet",
+      "problem": "Many people have boxes of old records but don't know exactly what they have, what's missing or which pressing it is.",
+      "zaKoga": "Collectors and heirs of Yugoslav records, flea market shoppers",
+      "ulogaAi": "Reads the artist, title and catalog number from a photo of the sleeve or label, then suggests the exact release.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "In SwiftUI, build a screen for photographing the sleeve and read the text with the Vision framework.",
+        "Look up the release by catalog number through the Discogs API and check its terms of use.",
+        "Call an image-capable model only when the text isn't legible enough.",
+        "Store the collection in Supabase and add a check for whether you already own a record."
+      ],
+      "inspiracija": "The researcher who reconstructed music from a record using an iPhone and GPT-6.3 Astra"
+    },
+    {
+      "naziv": "Stays on Your Phone",
+      "problem": "AI recorders send conversations to a server, so a single breach exposes everything. This app records, transcribes and searches without sending anything.",
+      "zaKoga": "Lawyers, doctors, journalists and students recording sensitive conversations or lectures",
+      "ulogaAi": "Speech recognition and a short summary run on the iPhone itself.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Build SwiftUI recording with encrypted file storage.",
+        "Compare Apple's speech recognition and WhisperKit on 10 minutes of Serbian speech.",
+        "Add transcript search and automatic deletion after a chosen number of days.",
+        "Remove all network calls and show the user with a test in airplane mode."
+      ],
+      "inspiracija": "The Plaud breach and possible access to private recordings and transcripts"
+    },
+    {
+      "naziv": "Two Pairs of Eyes",
+      "problem": "Small businesses often pay invoices that don't match the delivery note or agreed price, because nobody has time to compare every line.",
+      "zaKoga": "Cafés, shops and small construction firms in Serbia",
+      "ulogaAi": "Two separate AI checks compare the documents without knowing about each other, and a person sees only the discrepancies.",
+      "tezina": 3,
+      "vikendProjekat": false,
+      "prviKoraci": [
+        "Collect 20 pairs of invoices and delivery notes and plant a few deliberate errors.",
+        "Build an Angular page for uploading a PDF or image to Supabase Storage.",
+        "In a Supabase function, run two independent checks with the same JSON output format.",
+        "Calculate totals and VAT with ordinary code, and send mismatches to a person to decide."
+      ],
+      "inspiracija": "The experiment in which separate AI reviewers caught 96.6% of bugs"
+    },
+    {
+      "naziv": "A Morning 100 Years Ago",
+      "problem": "Old local newspapers have been digitized, but few people read them because the scans are hard to search and awkward on a phone.",
+      "zaKoga": "History buffs, teachers and anyone who wants a short, interesting read with their coffee",
+      "ulogaAi": "Reads the Cyrillic scan, picks three interesting stories and ads, and explains forgotten words, with a link to the original.",
+      "tezina": 2,
+      "vikendProjekat": true,
+      "prviKoraci": [
+        "Find 10 issues of old newspapers in a digital library and check the usage rights.",
+        "Use an image-reading model to extract the text of one page and check its accuracy by hand.",
+        "For each day, save three stories and a clipping of the original in Supabase.",
+        "Build a simple Angular page with the date and a share button."
+      ],
+      "inspiracija": "A Mastodon joke about a model that only knows works up to 1931, prompted by old works entering the public domain"
+    }
+  ],
+  "cene": "Gemini Flash models doubled in price today: 3.6 and 3.7 Flash went from $0.75/3.75 to $1.50/7.50 per million tokens (input/output), and 3.8 Flash from $0.825/4.125 to $1.65/8.25; Mistral 5 Flash doubled too, from $0.084/0.24 to $0.168/0.48. GLM 5.1 got cheaper, from $1.95/6.20 to $1.19/3.74, as did Gemma 4 31B, from $0.079/0.132 to $0.059/0.098. If Flash is now getting expensive for you, GLM 5.3 has the lowest mid-tier price at $0.0774/1.554, and DeepSeek V4.1 Flash leads the cheap and fast group at $0.05/0.24.",
+  "mreze": {
+    "teme": [
+      {
+        "naslov": "First Claude, now Codex: who can you still trust on your own computer?",
+        "oCemuSePrica": "Just days after the story about the hidden check in Claude Desktop, it turned out OpenAI's app was also sending data regardless of settings. Developers are now monitoring network traffic themselves and publishing what apps actually send.",
+        "glasovi": "OpenAI's Tibo Sottiaux says on X that it was a bug and the uploaded changes weren't used. JimmyKane posted a test on GitHub in which dummy keys were sent too, and Matt Wolfe sharply criticizes Anthropic in his roundup.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "x",
+            "naziv": "@thsottiaux",
+            "url": "https://x.com/thsottiaux/status/2138705110570336332"
+          },
+          {
+            "platforma": "github",
+            "naziv": "openai/codex #71902",
+            "url": "https://github.com/openai/codex/issues/71902"
+          },
+          {
+            "platforma": "youtube",
+            "naziv": "Matt Wolfe",
+            "url": "https://www.youtube.com/watch?v=djqWBt0TY1A"
+          }
+        ]
+      },
+      {
+        "naslov": "2026 as the \"year of tools in a loop\"",
+        "oCemuSePrica": "Simon Willison published his annual review of language models, which quickly spread to Mastodon too. The main argument is that a model's most important ability is now using tools long and persistently until it reaches the goal.",
+        "glasovi": "Willison describes both the benefits and the unease of developers whose work agents are taking over. A more critical voice is heard on Mastodon: one user, citing Cory Doctorow, compares language models to asbestos in the walls.",
+        "jacina": 2,
+        "izvori": [
+          {
+            "platforma": "bluesky",
+            "naziv": "@simonwillison.net",
+            "url": "https://bsky.app/profile/simonwillison.net/post/3n63k2xvaec27"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@CuratedHackerNews",
+            "url": "https://mastodon.social/@CuratedHackerNews/117889786450313024"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@n_dimension",
+            "url": "https://relic.deprecated.link/@n_dimension/117889959212862958"
+          }
+        ]
+      },
+      {
+        "naslov": "Grok 5: what will it cost once the beta ends?",
+        "oCemuSePrica": "After the first results, attention is turning to price and practical use. The API is half price during the beta, so some users expect to pay more or get less usage later.",
+        "glasovi": "Matthew Berman is pleased: Grok reported 105 bugs in his video editor's code, nine of which it flagged as serious. User itskamrankhan worries a smarter model will mean half as much usage, which is only speculation for now.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "youtube",
+            "naziv": "Matthew Berman",
+            "url": "https://www.youtube.com/watch?v=tkGtlKZieDg"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@itskamrankhan",
+            "url": "https://flipboard.social/@itskamrankhan/117889779576343198"
+          }
+        ]
+      },
+      {
+        "naslov": "Qwen4-35B runs even on an old laptop with no GPU",
+        "oCemuSePrica": "One user ran Qwen4-35B on an old laptop with a Core i5 processor, 16 GB of RAM and no dedicated GPU. With a more heavily quantized version they got 4.7 tokens per second, which is slow but usable for shorter answers.",
+        "glasovi": "User marchine is pleasantly surprised by the speed and quality. User farezv advises first turning up a small model's reasoning, and only deleting it if it's still no good. Both are personal experiences, not benchmarks.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@marchine",
+            "url": "https://marchine.tail8bb7a3.ts.net/@marchine/statuses/01MB9Y970E2V9JV94BC7EK73PP"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@farezv",
+            "url": "https://mastodon.social/@farezv/117890020390617384"
+          }
+        ]
+      },
+      {
+        "naslov": "Can a new license protect open source from AI training?",
+        "oCemuSePrica": "The authors of the copyleft-next license are considering provisions that would better cover training AI models on open-source code. Copyleft is the rule that derivative works must stay open under the same terms.",
+        "glasovi": "Richard Fontana signals that version 1.0 could rely on contract law too, not just copyright. Bradley Kuhn believes training already violates existing copyleft licenses but admits there's no definitive answer yet.",
+        "jacina": 1,
+        "izvori": [
+          {
+            "platforma": "mastodon",
+            "naziv": "@richardfontana",
+            "url": "https://fedi.copyleft.org/@richardfontana/117889651497776926"
+          },
+          {
+            "platforma": "mastodon",
+            "naziv": "@bkuhn",
+            "url": "https://fedi.copyleft.org/@bkuhn/117889729777993034"
+          }
+        ]
+      }
+    ],
+    "snimci": [
+      {
+        "naslov": "AI News: Anthropic Really Messed This Up",
+        "kanal": "Matt Wolfe",
+        "opis": "A weekly AI news roundup focused on the hidden computer check in Claude Desktop.",
+        "url": "https://www.youtube.com/watch?v=djqWBt0TY1A"
+      },
+      {
+        "naslov": "Elon Is So Back",
+        "kanal": "Matthew Berman",
+        "opis": "Grok 5 on hands-on tasks, compared with Opus 5.6, GPT-6.3 Astra and Gemini 4 Neon, plus the math on what the highest reasoning setting costs.",
+        "url": "https://www.youtube.com/watch?v=tkGtlKZieDg"
+      },
+      {
+        "naslov": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+        "kanal": "Machine Learning Street Talk",
+        "opis": "A conversation with an MIT professor about the hypothesis that image models and text models build increasingly similar pictures of the world as they scale.",
+        "url": "https://www.youtube.com/watch?v=4WIcjTNSbVw"
+      }
+    ]
+  },
+  "nedeljni": {
+    "ukratko": "The week was defined more by trust and security than by new models. Anthropic and OpenAI had to explain the data their apps send, and Google confirmed the theft of Gemini code. Among the big models, Grok 5 stood out, arriving in beta after a long wait.",
+    "tacke": [
+      "Privacy became the main topic: first the hidden check in Claude Desktop, then the data sent to Sift, then the code Codex was sending.",
+      "AI labs are targets themselves: code for two Gemini models was stolen, Mistral confirmed a breach of Vibe environments, and Anthropic says it stopped an attack on its own systems.",
+      "Grok 5 actually shipped, and the four-person River AI showed that even a small team can build a huge open model.",
+      "Governments are picking up the pace: a US chip law, a lawsuit by four states, new rules in California and China's draft law all landed within a few days.",
+      "DeepSeek V4.1 Flash dropped from $0.13/0.59 to $0.05/0.24 in late December and stayed there, while Gemini Flash models ended the week at double the price."
+    ]
+  }
+}
